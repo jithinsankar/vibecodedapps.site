@@ -1,0 +1,48 @@
+{
+  "name": "Disc Xplorer",
+  "tagline": "Browse, extract and dump optical disc images without mounting them",
+  "description": "A disc image browser for Windows, macOS and Linux. Open an ISO, CUE/BIN, CHD, MDS, GDI, WBFS, RVZ or dozens of other formats and walk the filesystems inside — ISO 9660 with Joliet and Rock Ridge, UDF, HFS, Xbox, GameCube, Wii, Wii U and more — then extract files, play and export audio tracks, inspect raw sectors, or convert between formats. Physical discs are dumped with the bundled redumper.\n\nBuilt with Claude Code and Codex. What surprised us is that the method that caught the most bugs was not more unit tests but a second, independent view of the same disc: checking a CUE/BIN merge against binmerge byte for byte, or sweeping detection across our whole collection of about 2,700 images before and after a change. Those sweeps found bugs no test caught, including one the change itself had introduced.",
+  "url": "https://github.com/whatever-industries/disc-xplorer",
+  "repo": "https://github.com/whatever-industries/disc-xplorer",
+  "icon": "https://raw.githubusercontent.com/whatever-industries/disc-xplorer/main/src-tauri/icons/128x128@2x.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/whatever-industries/disc-xplorer/main/docs/screenshot.png"
+  ],
+  "category": "Utilities",
+  "replaces": [
+    {
+      "product": "IsoBuster",
+      "kind": "alternative",
+      "note": "Open source and cross-platform, reads console and compressed images like CHD, RVZ and WBFS, and dumps discs with redumper."
+    }
+  ],
+  "tags": [
+    "disc-images",
+    "iso",
+    "preservation",
+    "optical-media",
+    "extraction"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Codex"
+  ],
+  "stack": [
+    "Tauri",
+    "Rust",
+    "React",
+    "TypeScript"
+  ],
+  "maker": {
+    "name": "Whatever Industries",
+    "handle": "whatever-industries",
+    "url": "https://github.com/whatever-industries",
+    "avatar": "https://github.com/whatever-industries.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-04-27",
+  "stars": 99,
+  "featured": false,
+  "placeholder": false
+}
