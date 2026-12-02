@@ -508,5 +508,15 @@
     "summary": "Conversational answer engine with real-time web search and citation cards.",
     "gap": "Live citation grounding and streaming latency. A search clone that hallucinates dead links or takes ten seconds to start streaming loses the user.",
     "aliases": ["perplexity", "ai search", "answer engine", "search engine", "rag"]
+  },
+  {
+    "name": "IsoBuster",
+    "slug": "isobuster",
+    "vendor": "Smart Projects",
+    "section": "Utilities",
+    "homepage": "https://www.isobuster.com",
+    "summary": "The Windows tool people reach for when a disc or disc image has to give up its files.",
+    "gap": "Format breadth is the whole product, and it has to read the damaged discs too. A clone that only opens clean ISOs is a file manager with extra steps.",
+    "aliases": ["isobuster", "disc image", "iso extractor", "cue bin", "disc recovery", "optical media"]
   }
 ]
