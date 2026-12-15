@@ -59,36 +59,33 @@ async function readStats() {
 }
 
 function buildSvg({ apps, products, covered }) {
+  const pct = products > 0 ? Math.round((covered / products) * 100) : 0;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f4f1ea"/>
-  <rect width="1200" height="8" fill="#cf3a11"/>
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <rect x="24" y="24" width="1152" height="582" rx="24" fill="#fafafa" stroke="#e8e8ec" stroke-width="2"/>
 
-  <text x="84" y="112" font-family="Georgia, 'DejaVu Serif', serif"
-        font-size="34" font-weight="700" fill="#16150f" letter-spacing="-0.6">Vibecoded</text>
-  <text x="262" y="112" font-family="Georgia, 'DejaVu Serif', serif"
-        font-size="34" font-weight="700" fill="#cf3a11">.</text>
+  <rect x="84" y="80" width="44" height="44" rx="11" fill="#0f0f12"/>
+  <path d="M107.8 90.5 98.4 103.8h7.1l-1.2 10.2 9.5-13.2h-7.1l1.1-10.3Z" fill="#ffffff"/>
+  <text x="144" y="112" font-family="'Segoe UI', Arial, Helvetica, sans-serif"
+        font-size="30" font-weight="700" fill="#0f0f12" letter-spacing="-0.8">Vibecoded.</text>
 
-  <line x1="84" y1="152" x2="1116" y2="152" stroke="#16150f" stroke-opacity="0.3"/>
+  <text x="84" y="268" font-family="'Segoe UI', Arial, Helvetica, sans-serif"
+        font-size="64" font-weight="700" fill="#0f0f12" letter-spacing="-2.2">Discover real vibecoded</text>
+  <text x="84" y="344" font-family="'Segoe UI', Arial, Helvetica, sans-serif"
+        font-size="64" font-weight="700" fill="#0f0f12" letter-spacing="-2.2">apps &amp; clones.</text>
 
-  <text x="84" y="300" font-family="Georgia, 'DejaVu Serif', serif"
-        font-size="62" font-weight="700" fill="#16150f" letter-spacing="-1.6">Is there a vibecoded</text>
-  <text x="84" y="372" font-family="Georgia, 'DejaVu Serif', serif"
-        font-size="62" font-weight="700" fill="#16150f" letter-spacing="-1.6">clone of</text>
-  <text x="84" y="444" font-family="Georgia, 'DejaVu Serif', serif"
-        font-size="62" font-weight="700" font-style="italic" fill="#cf3a11" letter-spacing="-1.6">Photoshop?</text>
+  <text x="84" y="410" font-family="'Segoe UI', Arial, Helvetica, sans-serif"
+        font-size="26" fill="#52525b">Open-source alternatives to Photoshop, Premiere Pro, Procreate, Logic Pro &amp; more.</text>
 
-  <line x1="84" y1="510" x2="1116" y2="510" stroke="#16150f" stroke-opacity="0.3"/>
+  <line x1="84" y1="486" x2="1116" y2="486" stroke="#e8e8ec" stroke-width="2"/>
 
-  <text x="84" y="552" font-family="Consolas, 'DejaVu Sans Mono', monospace"
-        font-size="19" fill="#726c5c" letter-spacing="2.4">${escapeXml(
-          `${String(covered).padStart(3, '0')} OF ${String(products).padStart(
-            3,
-            '0',
-          )} PRODUCTS REPLACED / ${String(apps).padStart(3, '0')} LISTINGS`,
+  <text x="84" y="542" font-family="'Segoe UI', Arial, Helvetica, sans-serif"
+        font-size="22" font-weight="600" fill="#0f0f12">${escapeXml(
+          `${apps} curated apps  ·  ${covered} of ${products} products replaced (${pct}%)`,
         )}</text>
 
-  <text x="1116" y="552" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', monospace"
-        font-size="19" fill="#726c5c" letter-spacing="2.4">VIBECODEDAPPS.VERCEL.APP</text>
+  <text x="1116" y="542" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', monospace"
+        font-size="19" fill="#858594">vibecodedapps.vercel.app</text>
 </svg>`;
 }
 

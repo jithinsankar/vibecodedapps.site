@@ -298,35 +298,33 @@ const structuredData = [
     flex-direction: column;
     gap: var(--s4);
     padding-block-end: var(--s6);
-    border-block-end: 1px solid var(--ink);
+    border-block-end: 1px solid var(--rule-soft);
   }
 
   /* The answer. This is the sentence a search result should be able to quote. */
   .verdict {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
+    align-items: center;
     gap: var(--s3);
-    font-size: var(--step-1);
+    font-size: var(--step-0);
     padding: var(--s4) var(--s5);
-    border: 1px solid var(--ink);
-    background: var(--raised);
-    box-shadow: var(--shadow-hard);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: var(--sunken);
   }
 
   .verdict[data-answer='yes'] {
-    border-color: var(--accent);
-    box-shadow: var(--shadow-accent);
+    border-color: color-mix(in oklab, var(--ok) 30%, var(--rule));
+    background: var(--ok-soft);
   }
 
   .verdict__mark {
     font-family: var(--font-display);
-    font-size: var(--step-2);
-    font-weight: 620;
-    font-style: italic;
-    font-variation-settings: 'opsz' 90, 'SOFT' 30, 'WONK' 1;
+    font-size: var(--step-1);
+    font-weight: 700;
     letter-spacing: -0.02em;
-    color: var(--accent);
+    color: var(--ok);
     white-space: nowrap;
   }
 
@@ -352,9 +350,9 @@ const structuredData = [
     align-items: flex-start;
     gap: var(--s3);
     padding: var(--s6) var(--s5);
-    border: 1px solid var(--ink);
-    background: var(--accent-soft);
-    box-shadow: var(--shadow-hard);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: var(--sunken);
   }
 
   .callout h2 {

@@ -1,10 +1,8 @@
 ---
 /**
- * "Is there a vibecoded clone of ___?"
- *
- * The directory's whole premise as one control. The input sits inside the H1, the
- * results answer the question as you type, and the server-rendered fallback is
- * the most-replaced products, so it still reads correctly with JavaScript off.
+ * Mobbin-inspired centered hero search + brand icon pill strip.
+ * Keeps the above-the-fold experience airy, calm, and scannable while showing
+ * instant product replacement results as you type.
  */
 import Icon from './Icon.astro';
 import type { ProductView } from '../lib/apps';
@@ -17,10 +15,7 @@ interface Props {
 const { products, limit = 6 } = Astro.props;
 
 const covered = products.filter((product) => product.count > 0);
-const initial = (covered.length > 0 ? covered : products).slice(0, limit);
-const coveragePct = products.length > 0 ? Math.round((covered.length / products.length) * 100) : 0;
 
-// High-intent searches straight from Google Search Console data.
 const trendingSlugs = [
   'adobe-photoshop',
   'adobe-premiere-pro',
@@ -45,95 +40,70 @@ const index = products.map((product) => ({
 }));
 ---
 
-<h1 class="hero__title">
-  <span class="hero__ask">Is there a vibecoded clone of</span>
-  <span class="hero__blank">
-    <span class="hero__field">
+<div class="m-hero" data-product-finder>
+  <h1 class="m-hero__title">Discover real vibecoded apps &amp; clones</h1>
+  <p class="m-hero__sub">
+    An open-source directory of apps built with AI coding tools — curated by the software they replace.
+  </p>
+
+  <div class="m-search-wrap">
+    <div class="m-search">
+      <span class="m-search__icon" aria-hidden="true">
+        <Icon name="search" size={18} />
+      </span>
       <input
         id="product-q"
-        class="hero__input"
+        class="m-search__input"
         data-product-input
         type="search"
-        placeholder="Photoshop"
-        aria-label="Product to find a vibecoded replacement for"
+        placeholder="Is there a vibecoded clone of Photoshop, Premiere Pro, Procreate…"
+        aria-label="Search for a product to find a vibecoded clone"
         autocomplete="off"
         spellcheck="false"
         enterkeyhint="search"
       />
-    </span>
-    <span class="hero__qmark" aria-hidden="true">?</span>
-  </span>
-</h1>
+      <kbd class="m-search__kbd" aria-hidden="true">/</kbd>
+    </div>
 
-<div class="finder" data-product-finder>
-  <div class="finder__trending" aria-label="Popular searches">
-    <span class="eyebrow">Trending</span>
-    {
-      trending.map((item) => (
-        <a class="chip finder__pill" href={`/clone/${item.slug}/`}>
-          <img class="prod-icon" src={item.icon} alt="" width="16" height="16" loading="lazy" />
-          <span>{item.name}</span>
-          <span class="finder__pill-dot" data-yes={item.count > 0 ? 'true' : 'false'}>
-            {item.count > 0 ? item.count : '?'}
-          </span>
-        </a>
-      ))
-    }
-  </div>
-
-  <div class="finder__card">
-    <ul class="finder__list" data-product-results>
-      {
-        initial.map((product) => (
-          <li>
-            <a class="finder__item" href={`/clone/${product.slug}/`}>
-              <span class="finder__left">
-                <img class="prod-icon prod-icon--md" src={product.icon} alt="" width="22" height="22" loading="lazy" />
-                <span class="finder__name">{product.name}</span>
-              </span>
-              <span class="finder__vendor mono">
-                {product.vendor === product.name ? '' : product.vendor}
-              </span>
-              <span class="finder__verdict mono" data-yes={product.count > 0 ? 'true' : 'false'}>
-                {product.count > 0 ? `${product.count} ${product.count === 1 ? 'listing' : 'listings'}` : 'not yet'}
-              </span>
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-
-    <div class="finder__footer">
-      <div class="finder__meter" aria-hidden="true">
-        <div class="finder__meter-fill" style={`width: ${coveragePct}%`}></div>
-      </div>
-
-      <p class="finder__hint">
+    <div class="m-dropdown" data-product-dropdown hidden>
+      <ul class="m-dropdown__list" data-product-results></ul>
+      <div class="m-dropdown__foot">
         <span data-product-hint>
-          {covered.length} of {products.length} products ({coveragePct}%) have a vibecoded alternative.
+          {covered.length} of {products.length} products replaced
         </span>
         <a href="/clones/">
           Browse all {products.length} <Icon name="arrow-right" size={12} />
         </a>
-      </p>
+      </div>
     </div>
+  </div>
+
+  <div class="m-pills" aria-label="Popular software replacements">
+    {
+      trending.map((item) => (
+        <a class="chip m-pill" href={`/clone/${item.slug}/`}>
+          <img class="prod-icon" src={item.icon} alt="" width="16" height="16" loading="lazy" />
+          <span>{item.name}</span>
+          <span class="m-pill__count">{item.count}</span>
+        </a>
+      ))
+    }
+    <a class="chip m-pill m-pill--all" href="/clones/">
+      <span>All {products.length} products</span>
+      <Icon name="arrow-right" size={12} />
+    </a>
   </div>
 </div>
 
-{/*
-  Rows rendered by the client are cloned from this template. Astro scopes styles at
-  build time, so nodes built with createElement would arrive unstyled. Cloning a
-  template keeps the scope attribute and the markup in one place.
-*/}
 <template data-product-template>
   <li>
-    <a class="finder__item" href="/clones/">
-      <span class="finder__left">
+    <a class="m-result" href="/clones/">
+      <span class="m-result__left">
         <img class="prod-icon prod-icon--md" src="" alt="" width="22" height="22" loading="lazy" />
-        <span class="finder__name"></span>
+        <span class="m-result__name"></span>
+        <span class="m-result__vendor"></span>
       </span>
-      <span class="finder__vendor mono"></span>
-      <span class="finder__verdict mono"></span>
+      <span class="m-result__verdict"></span>
     </a>
   </li>
 </template>
@@ -141,216 +111,213 @@ const index = products.map((product) => ({
 <script type="application/json" data-product-index set:html={JSON.stringify(index)} />
 
 <style>
-  .hero__title {
+  .m-hero {
     display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0 var(--s3);
-    margin-block: var(--s2) var(--s5);
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--s4);
+    max-width: 820px;
+    margin-inline: auto;
   }
 
-  .hero__ask,
-  .hero__qmark {
+  .m-hero__title {
+    font-size: var(--step-4);
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    line-height: 1.06;
     color: var(--ink);
+    max-width: 18ch;
   }
 
-  /* The blank and its question mark travel together, so they never separate. */
-  .hero__blank {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 0.1em;
-    max-width: 100%;
+  .m-hero__sub {
+    font-size: var(--step-1);
+    line-height: 1.5;
+    color: var(--ink-2);
+    max-width: 50ch;
   }
 
-  /* A ruled slot to fill in, sized in the display face. */
-  .hero__field {
-    display: inline-flex;
-    align-items: baseline;
-    max-width: 100%;
-    border-block-end: 3px solid var(--accent);
+  .m-search-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin-block-start: var(--s2);
   }
 
-  .hero__input {
-    /*
-     * The no-JS width, and the width for the first paint. Sized in em, not ch:
-     * ch is the width of the digit zero and Fraunces has an unusually wide zero,
-     * so 12ch came out at 581px for a word that needs 343px. The surplus pushed
-     * the question mark away from the word it should hug and wrapped the heading
-     * onto two lines at every desktop width. The script refines this as you type.
-     */
-    width: 5em;
+  .m-search {
+    display: flex;
+    align-items: center;
+    gap: var(--s3);
+    height: 52px;
+    padding-inline: 1.15rem;
+    border-radius: var(--r-pill);
+    background: var(--sunken);
+    border: 1px solid transparent;
+    transition: background-color 0.16s var(--ease), border-color 0.16s var(--ease), box-shadow 0.16s var(--ease);
+  }
+
+  .m-search:hover {
+    border-color: var(--rule);
+  }
+
+  .m-search:focus-within {
+    background: var(--paper);
+    border-color: var(--ink);
+    box-shadow: 0 8px 28px -10px rgba(0, 0, 0, 0.12);
+  }
+
+  .m-search__icon {
+    color: var(--ink-3);
+    display: grid;
+    place-items: center;
+    flex: none;
+  }
+
+  .m-search__input {
+    flex: 1;
     min-width: 0;
-    max-width: 100%;
     border: 0;
-    padding: 0 0 0.06em;
     background: transparent;
-    color: var(--accent);
-    font-family: var(--font-display);
-    font-size: inherit;
-    font-weight: 620;
-    font-style: italic;
-    font-variation-settings: 'opsz' 144, 'SOFT' 30, 'WONK' 1;
-    letter-spacing: var(--tracking-display);
-    line-height: 1;
+    color: var(--ink);
+    font-size: var(--step-0);
     outline: none;
-    text-overflow: ellipsis;
   }
 
-  .hero__input::placeholder {
-    color: color-mix(in oklab, var(--accent) 42%, transparent);
+  .m-search__input::placeholder {
+    color: var(--ink-3);
   }
 
-  .hero__input::-webkit-search-cancel-button {
+  .m-search__input::-webkit-search-cancel-button {
     appearance: none;
   }
 
-  .finder {
-    display: flex;
-    flex-direction: column;
-    gap: var(--s4);
-    max-width: 780px;
+  .m-search__kbd {
+    flex: none;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 0.12rem 0.45rem;
+    font-size: 0.72rem;
+    color: var(--ink-3);
   }
 
-  .finder__card {
-    background: var(--raised);
+  .m-dropdown {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: calc(100% + 8px);
+    z-index: 40;
+    background: var(--paper);
     border: 1px solid var(--rule);
     border-radius: var(--r-lg);
+    box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.18);
     overflow: hidden;
-    box-shadow: var(--shadow-card);
+    text-align: left;
   }
 
-  .finder__trending {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--s2);
-  }
-
-  .finder__pill-dot {
-    font-size: 0.85em;
-    color: var(--ink-3);
-    font-family: var(--font-mono);
-  }
-
-  .finder__pill-dot[data-yes='true'] {
-    color: var(--accent-2);
-    font-weight: 600;
-  }
-
-  :root[data-theme='light'] .finder__pill-dot[data-yes='true'] {
-    color: var(--accent);
-  }
-
-  .finder__footer {
-    padding: var(--s3) var(--s4);
-    background: var(--sunken);
-    display: flex;
-    flex-direction: column;
-    gap: var(--s2);
-  }
-
-  .finder__meter {
-    height: 4px;
-    width: 100%;
-    border-radius: var(--r-pill);
-    background: var(--rule);
-    overflow: hidden;
-  }
-
-  .finder__meter-fill {
-    height: 100%;
-    border-radius: var(--r-pill);
-    background: var(--accent-grad);
-    transition: width 0.4s var(--ease);
-  }
-
-  .finder__list {
+  .m-dropdown__list {
     list-style: none;
-    padding: 0;
+    padding: var(--s2);
     margin: 0;
   }
 
-  .finder__item {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto auto;
+  .m-result {
+    display: flex;
     align-items: center;
-    gap: var(--s4);
-    padding: var(--s3) var(--s4);
-    border-block-end: 1px solid var(--rule-soft);
+    justify-content: space-between;
+    gap: var(--s3);
+    padding: 0.6rem 0.75rem;
+    border-radius: 10px;
     text-decoration: none;
-    transition: background-color 0.14s var(--ease), color 0.14s var(--ease);
+    transition: background-color 0.12s var(--ease);
   }
 
-  .finder__item:hover,
-  .finder__item:focus-visible {
-    background: var(--raised-hover);
-    color: var(--ink);
+  .m-result:hover,
+  .m-result:focus-visible {
+    background: var(--sunken);
   }
 
-  .finder__left {
+  .m-result__left {
     display: inline-flex;
     align-items: center;
     gap: var(--s3);
     min-width: 0;
   }
 
-  .finder__name {
-    font-family: var(--font-sans);
-    font-size: var(--step-0);
+  .m-result__name {
     font-weight: 600;
-    letter-spacing: -0.01em;
+    font-size: var(--step--1);
     color: var(--ink);
   }
 
-  .finder__vendor,
-  .finder__verdict {
+  .m-result__vendor {
     font-size: var(--step--2);
+    color: var(--ink-3);
+  }
+
+  .m-result__verdict {
+    font-size: var(--step--2);
+    font-weight: 500;
     color: var(--ink-3);
     white-space: nowrap;
   }
 
-  .finder__verdict[data-yes='true'] {
-    padding: 0.18rem 0.55rem;
+  .m-result__verdict[data-yes='true'] {
+    padding: 0.16rem 0.55rem;
     border-radius: var(--r-pill);
     background: var(--ok-soft);
     color: var(--ok);
-    font-weight: 500;
   }
 
-  .finder__hint {
+  .m-dropdown__foot {
     display: flex;
-    flex-wrap: wrap;
-    gap: var(--s3);
+    align-items: center;
     justify-content: space-between;
-    font-family: var(--font-mono);
+    gap: var(--s3);
+    padding: 0.65rem 1rem;
+    background: var(--sunken);
+    border-block-start: 1px solid var(--rule-soft);
     font-size: var(--step--2);
-    letter-spacing: 0.02em;
     color: var(--ink-3);
   }
 
-  .finder__hint a {
+  .m-dropdown__foot a {
     display: inline-flex;
     align-items: center;
-    gap: 0.35em;
+    gap: 0.3em;
+    color: var(--ink);
+    font-weight: 500;
     text-decoration: none;
-    white-space: nowrap;
   }
 
-  :global(.finder__empty) {
-    padding: var(--s3) var(--s2);
-    border-block-end: 1px solid var(--rule-soft);
+  .m-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-block-start: var(--s2);
+  }
+
+  .m-pill {
+    padding: 0.42rem 0.85rem;
+    font-size: var(--step--2);
+  }
+
+  .m-pill__count {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
     color: var(--ink-3);
-    font-size: var(--step--1);
   }
 
-  @media (max-width: 620px) {
-    .finder__item {
-      grid-template-columns: minmax(0, 1fr) auto;
-      row-gap: var(--s1);
-    }
-    .finder__vendor {
-      display: none;
-    }
+  .m-pill--all {
+    background: var(--sunken);
+    color: var(--ink);
+    border-color: transparent;
+  }
+
+  :global(.m-empty) {
+    padding: 0.85rem;
+    font-size: var(--step--1);
+    color: var(--ink-3);
   }
 </style>
 
@@ -369,12 +336,12 @@ const index = products.map((product) => ({
 
   if (finder && dataEl) {
     const products: ProductRecord[] = JSON.parse(dataEl.textContent ?? '[]');
-    const input = document.querySelector<HTMLInputElement>('[data-product-input]');
+    const input = finder.querySelector<HTMLInputElement>('[data-product-input]');
+    const dropdown = finder.querySelector<HTMLElement>('[data-product-dropdown]');
     const list = finder.querySelector<HTMLUListElement>('[data-product-results]');
     const hint = finder.querySelector<HTMLElement>('[data-product-hint]');
     const template = document.querySelector<HTMLTemplateElement>('[data-product-template]');
 
-    const covered = products.filter((product) => product.c > 0);
     const limit = 6;
 
     function score(product: ProductRecord, query: string): number {
@@ -393,11 +360,11 @@ const index = products.map((product) => ({
 
       if (matches.length === 0) {
         const empty = document.createElement('li');
-        empty.className = 'finder__empty';
-        empty.textContent = 'Not in the catalogue yet. ';
+        empty.className = 'm-empty';
+        empty.textContent = 'Not in the catalogue yet — ';
         const link = document.createElement('a');
         link.href = '/clones/';
-        link.textContent = 'See everything the directory covers';
+        link.textContent = 'browse all products';
         empty.append(link);
         list.append(empty);
         return;
@@ -405,13 +372,12 @@ const index = products.map((product) => ({
 
       for (const product of matches) {
         if (!template) continue;
-
         const node = template.content.cloneNode(true) as DocumentFragment;
-        const link = node.querySelector<HTMLAnchorElement>('.finder__item');
+        const link = node.querySelector<HTMLAnchorElement>('.m-result');
         const img = node.querySelector<HTMLImageElement>('.prod-icon');
-        const name = node.querySelector<HTMLElement>('.finder__name');
-        const vendor = node.querySelector<HTMLElement>('.finder__vendor');
-        const verdict = node.querySelector<HTMLElement>('.finder__verdict');
+        const name = node.querySelector<HTMLElement>('.m-result__name');
+        const vendor = node.querySelector<HTMLElement>('.m-result__vendor');
+        const verdict = node.querySelector<HTMLElement>('.m-result__verdict');
 
         if (!link || !name || !vendor || !verdict) continue;
 
@@ -421,7 +387,7 @@ const index = products.map((product) => ({
         vendor.textContent = product.v === product.n ? '' : product.v;
         verdict.dataset.yes = product.c > 0 ? 'true' : 'false';
         verdict.textContent =
-          product.c > 0 ? `${product.c} listing${product.c === 1 ? '' : 's'}` : 'not yet';
+          product.c > 0 ? `${product.c} ${product.c === 1 ? 'clone' : 'clones'}` : 'Not yet';
 
         list.append(node);
       }
@@ -429,27 +395,10 @@ const index = products.map((product) => ({
 
     function update() {
       const query = (input?.value ?? '').trim().toLowerCase();
-
-      /*
-       * Grow the ruled slot with the text, so long product names are not clipped.
-       *
-       * Sized in em, not ch. ch is the width of the digit zero, and Fraunces has
-       * an unusually wide zero, so ch over-allocated by nearly 70%: "Photoshop"
-       * needs 343px but was given 581px. That pushed the question mark away from
-       * the word it is meant to hug and forced the heading onto two lines at every
-       * desktop width, including 1920. A character in this face averages 0.5em.
-       */
-      if (input) {
-        const text = input.value || input.placeholder;
-        const width = Math.max(4, Math.min(24, (text.length + 1) * 0.5));
-        input.style.width = `${width}em`;
-      }
+      if (!dropdown) return;
 
       if (!query) {
-        render(covered.slice(0, limit));
-        if (hint) {
-          hint.textContent = `${covered.length} of ${products.length} products have a vibecoded alternative.`;
-        }
+        dropdown.hidden = true;
         return;
       }
 
@@ -461,44 +410,35 @@ const index = products.map((product) => ({
         .map((entry) => entry.product);
 
       render(matches);
+      dropdown.hidden = false;
 
       if (hint) {
         const hit = matches.filter((product) => product.c > 0).length;
-        hint.textContent = hit > 0 ? `${hit} with a replacement` : 'No replacement found for that yet';
+        hint.textContent = hit > 0 ? `${hit} with a vibecoded clone` : 'No clone listed yet';
       }
     }
 
     input?.addEventListener('input', update);
-    input?.addEventListener('keydown', (event) => {
-      if (event.key !== 'Enter') return;
-      const first = list?.querySelector<HTMLAnchorElement>('.finder__item');
-      if (first) {
-        event.preventDefault();
-        location.href = first.href;
+    input?.addEventListener('focus', update);
+
+    document.addEventListener('click', (event) => {
+      if (dropdown && !finder.contains(event.target as Node)) {
+        dropdown.hidden = true;
       }
     });
 
-    // Subtle animated placeholder cycling when the user hasn't typed yet.
-    const placeholders = [
-      'Photoshop',
-      'Premiere Pro',
-      'Logic Pro',
-      'Illustrator',
-      'Figma',
-      'Notion',
-      'Miro',
-    ];
-    let pIndex = 0;
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (input && !reduced) {
-      window.setInterval(() => {
-        if (document.activeElement === input || input.value.trim()) return;
-        pIndex = (pIndex + 1) % placeholders.length;
-        const next = placeholders[pIndex]!;
-        input.placeholder = next;
-        const width = Math.max(4, Math.min(24, (next.length + 1) * 0.5));
-        input.style.width = `${width}em`;
-      }, 2800);
-    }
+    input?.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && dropdown) {
+        dropdown.hidden = true;
+        input.blur();
+      }
+      if (event.key === 'Enter') {
+        const first = list?.querySelector<HTMLAnchorElement>('.m-result');
+        if (first) {
+          event.preventDefault();
+          location.href = first.href;
+        }
+      }
+    });
   }
 </script>

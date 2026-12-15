@@ -1,8 +1,7 @@
 ---
 /**
- * Spotlight card: the larger, editorial treatment used for paid placements and
- * editor's picks at the top of the directory. Visually distinct from the index
- * rows on purpose: nothing here is masquerading as an organic listing.
+ * Mobbin-inspired app card: pure white surface, generous padding, real app icon,
+ * 2-line description, subtle "Replaces" pill, and quiet metadata footer.
  */
 import AppTile from './AppTile.astro';
 import Icon from './Icon.astro';
@@ -10,222 +9,241 @@ import { type AppView } from '../lib/apps';
 
 interface Props {
   app: AppView;
+  filterable?: boolean;
 }
 
-const { app } = Astro.props;
+const { app, filterable = false } = Astro.props;
+
+const search = filterable
+  ? [
+      app.name,
+      app.tagline,
+      app.category,
+      app.maker.name,
+      app.maker.handle ?? '',
+      app.replacementLabel,
+      ...app.replacements.map((replacement) => replacement.keywords),
+      ...app.tags,
+      ...app.builtWith,
+      ...app.stack,
+    ]
+      .join(' ')
+      .toLowerCase()
+  : undefined;
 ---
 
-<article class:list={['spot', { 'spot--sponsored': app.sponsored }]}>
-
-  <a class="spot__hitbox" href={`/apps/${app.slug}/`}>
+<article
+  class:list={['m-card', { 'm-card--sponsored': app.sponsored }]}
+  data-app={filterable ? '' : undefined}
+  data-slug={filterable ? app.slug : undefined}
+  data-name={filterable ? app.name : undefined}
+  data-category={filterable ? app.category : undefined}
+  data-tools={filterable ? app.builtWith.join('|') : undefined}
+  data-launched={filterable ? app.launchedAt : undefined}
+  data-stars={filterable ? (app.stars ?? 0) : undefined}
+  data-search={search}
+>
+  <a class="m-card__hitbox" href={`/apps/${app.slug}/`}>
     <span class="visually-hidden">{app.name}, {app.tagline}</span>
   </a>
 
-  <div class="spot__top">
+  <div class="m-card__head">
     <AppTile name={app.name} initials={app.initials} icon={app.resolvedIcon} />
-    <div class="spot__head-copy">
-      <div class="spot__title-row">
-        <h3 class="spot__name">{app.name}</h3>
+    <div class="m-card__id">
+      <div class="m-card__title-row">
+        <h3 class="m-card__name">{app.name}</h3>
         {app.stars !== undefined && (
-          <span class="mono spot__stars">
-            <Icon name="star" size={12} />
+          <span class="m-card__stars">
+            <Icon name="star" size={11} />
             {app.stars >= 1000 ? `${(app.stars / 1000).toFixed(1)}k` : app.stars}
           </span>
         )}
       </div>
-      <span class="spot__meta">
-        <span class="mono muted small">{app.host}</span>
-        <span class="muted">·</span>
-        <span class="mono muted small">{app.category}</span>
-        {app.placeholder && <span class="badge">Sample</span>}
-      </span>
+      <p class="m-card__sub">
+        <span>{app.category}</span>
+        <span aria-hidden="true">·</span>
+        <span>{app.host}</span>
+      </p>
     </div>
   </div>
 
-  {!app.isOriginal && (
-    <div class="spot__replaces mono">
-      <Icon name="sparkle" size={12} />
-      <span>Replaces <strong>{app.replacementLabel}</strong></span>
-    </div>
-  )}
+  <p class="m-card__tagline">{app.tagline}</p>
 
-  <p class="spot__tagline">{app.tagline}</p>
+  <div class="m-card__foot">
+    {!app.isOriginal ? (
+      <span class="m-card__replaces" title={`Replaces ${app.replacementLabel}`}>
+        Replaces <strong>{app.replacements[0]!.product}</strong>
+      </span>
+    ) : (
+      <span class="m-card__replaces">Original</span>
+    )}
 
-  <div class="spot__foot">
-    <span class="mono muted small">
-      {app.builtWith.join(' · ')}
-    </span>
-    <a class="spot__visit mono" href={app.outbound} target="_blank" rel="noopener noreferrer">
-      Visit <Icon name="arrow-up-right" size={13} />
+    <span class="m-card__tool">{app.builtWith[0]}</span>
+
+    <a
+      class="m-card__visit"
+      href={app.outbound}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`Visit ${app.name} (opens in new tab)`}
+    >
+      <Icon name="arrow-up-right" size={14} />
     </a>
   </div>
 </article>
 
 <style>
-  .spot {
+  .m-card {
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: var(--s3);
-    padding: var(--s5);
+    gap: 1rem;
+    padding: 1.25rem;
     border: 1px solid var(--rule);
     border-radius: var(--r-lg);
     background: var(--raised);
     box-shadow: var(--shadow-card);
-    overflow: hidden;
     transition:
-      background-color 0.18s var(--ease),
-      border-color 0.18s var(--ease),
       transform 0.18s var(--ease),
-      box-shadow 0.18s var(--ease);
+      box-shadow 0.18s var(--ease),
+      border-color 0.18s var(--ease),
+      background-color 0.18s var(--ease);
   }
 
-  .spot::before {
-    content: '';
-    position: absolute;
-    inset-block-start: 0;
-    inset-inline: 0;
-    height: 2px;
-    background: var(--accent-grad);
-    opacity: 0.7;
-    transition: opacity 0.18s var(--ease);
-  }
-
-  .spot:hover,
-  .spot:focus-within {
-    background: var(--raised-hover);
-    border-color: rgba(255, 84, 38, 0.45);
-    transform: translateY(-3px);
+  .m-card:hover,
+  .m-card:focus-within {
+    transform: translateY(-2px);
+    border-color: var(--rule-strong);
     box-shadow: var(--shadow-hover);
   }
 
-  .spot:hover::before,
-  .spot:focus-within::before {
-    opacity: 1;
-  }
-
-  .spot__hitbox {
+  .m-card__hitbox {
     position: absolute;
     inset: 0;
     z-index: 1;
     text-decoration: none;
+    border-radius: var(--r-lg);
   }
 
-  .spot__hitbox:focus-visible {
-    outline-offset: -4px;
-  }
-
-  .spot__top {
+  .m-card__head {
     display: flex;
     align-items: center;
-    gap: var(--s3);
+    gap: 0.85rem;
   }
 
-  .spot__head-copy {
+  .m-card__id {
     min-width: 0;
     flex: 1;
   }
 
-  .spot__title-row {
+  .m-card__title-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--s2);
+    gap: 0.5rem;
   }
 
-  .spot__name {
-    font-family: var(--font-sans);
-    font-size: var(--step-1);
-    font-weight: 700;
+  .m-card__name {
+    font-size: 1.05rem;
+    font-weight: 600;
     letter-spacing: -0.02em;
     color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
-  .spot__meta {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    flex-wrap: wrap;
-    margin-block-start: 0.12rem;
-  }
-
-  .spot__stars {
+  .m-card__stars {
     display: inline-flex;
     align-items: center;
     gap: 0.25em;
-    padding: 0.16rem 0.48rem;
-    border-radius: var(--r-pill);
-    background: rgba(251, 191, 36, 0.12);
-    color: var(--star);
-    font-size: var(--step--2);
+    font-size: 0.74rem;
     font-weight: 500;
+    color: var(--ink-2);
     flex: none;
   }
 
-  .spot__replaces {
-    align-self: flex-start;
+  .m-card__stars :global(svg) {
+    color: var(--star);
+  }
+
+  .m-card__sub {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-block-start: 0.12rem;
+    font-size: 0.78rem;
+    color: var(--ink-3);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .m-card__tagline {
+    font-size: 0.88rem;
+    line-height: 1.52;
+    color: var(--ink-2);
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .m-card__foot {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-block-start: 0.85rem;
+    border-block-start: 1px solid var(--rule-soft);
+  }
+
+  .m-card__replaces {
     display: inline-flex;
     align-items: center;
-    gap: 0.4em;
-    padding: 0.24rem 0.62rem;
-    border: 1px solid rgba(255, 84, 38, 0.32);
-    background: var(--accent-soft);
+    gap: 0.3em;
+    padding: 0.22rem 0.6rem;
     border-radius: var(--r-pill);
-    font-size: var(--step--2);
-    color: var(--accent-2);
+    background: var(--sunken);
+    font-size: 0.74rem;
+    color: var(--ink-2);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 65%;
   }
 
-  :global(:root[data-theme='light']) .spot__replaces {
-    color: var(--accent);
-  }
-
-  .spot__replaces strong {
+  .m-card__replaces strong {
     font-weight: 600;
     color: var(--ink);
   }
 
-  .spot__tagline {
-    font-size: var(--step--1);
-    line-height: 1.55;
-    color: var(--ink-2);
-    flex: 1;
+  .m-card__tool {
+    margin-inline-start: auto;
+    font-size: 0.74rem;
+    color: var(--ink-3);
+    white-space: nowrap;
   }
 
-  .spot__foot {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--s3);
-    padding-block-start: var(--s3);
-    border-block-start: 1px solid var(--rule-soft);
-  }
-
-  .spot__visit {
+  .m-card__visit {
     position: relative;
     z-index: 2;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.3em;
-    padding: 0.28rem 0.65rem;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
     border-radius: var(--r-pill);
     border: 1px solid var(--rule);
-    background: var(--sunken);
-    color: var(--ink);
-    font-size: var(--step--2);
+    background: var(--paper);
+    color: var(--ink-2);
     text-decoration: none;
     flex: none;
-    transition: border-color 0.14s var(--ease), color 0.14s var(--ease), background-color 0.14s var(--ease);
+    transition: background-color 0.14s var(--ease), color 0.14s var(--ease), border-color 0.14s var(--ease);
   }
 
-  .spot__visit:hover {
-    border-color: var(--accent);
-    background: var(--accent-soft);
-    color: var(--accent-2);
-  }
-
-  .spot__foot > .mono {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+  .m-card__visit:hover {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
   }
 </style>
