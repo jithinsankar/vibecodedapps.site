@@ -85,11 +85,19 @@ export function websiteLd(): JsonLd {
     '@type': 'WebSite',
     '@id': SITE_ID,
     name: SITE.name,
-    alternateName: 'Vibecoded apps',
-    url: SITE.url,
+    alternateName: ['Vibecoded apps', 'Vibecoded Directory'],
+    url: `${SITE.url}/`,
     description: SITE.description,
     inLanguage: SITE.locale,
     publisher: { '@id': ORG_ID },
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: `${SITE.url}/?q={search_term_string}#directory`,
+      },
+      'query-input': 'required name=search_term_string',
+    },
   };
 }
 
@@ -162,6 +170,9 @@ interface SoftwareAppInput {
   screenshots?: string[];
   icon?: string;
   repo?: string;
+  tags?: string[];
+  builtWith?: string[];
+  replacements?: Array<{ product: string; kind: string; kindLabel: string }>;
   maker: { name: string; url?: string };
 }
 
@@ -169,18 +180,27 @@ export function softwareApplicationLd(app: SoftwareAppInput): JsonLd {
   const listingUrl = absolute(`/apps/${app.slug}/`);
   const image = app.screenshots?.[0] ?? app.icon;
   const offers = offersFor(app.pricing);
+  const primary = app.replacements?.[0];
+  const keywords = [
+    ...(app.tags ?? []),
+    ...(app.builtWith ?? []),
+    ...(app.replacements?.map((r) => `${r.product} alternative`) ?? []),
+  ];
 
   return {
     '@type': 'SoftwareApplication',
     '@id': `${listingUrl}#software`,
     name: app.name,
+    ...(primary ? { alternateName: `Vibecoded ${primary.product} ${primary.kindLabel.toLowerCase()}` } : {}),
     description: app.tagline,
     // The app's own homepage, not the listing. The listing is where this is
     // asserted, and `url` should point at the thing being described.
     url: app.url,
     applicationCategory: applicationCategoryFor(app.category),
-    operatingSystem: 'Web',
+    operatingSystem: 'Web, macOS, Windows, Linux',
+    isAccessibleForFree: app.pricing !== 'paid',
     datePublished: app.launchedAt,
+    ...(keywords.length ? { keywords: keywords.join(', ') } : {}),
     author: {
       '@type': 'Person',
       name: app.maker.name,

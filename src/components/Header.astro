@@ -4,19 +4,25 @@ import Icon from './Icon.astro';
 
 const nav = [
   { href: '/', label: 'Index' },
-  { href: '/clones', label: 'Replacements' },
-  { href: '/categories', label: 'Sections' },
-  { href: '/submit', label: 'Submit' },
-  { href: '/about', label: 'About' },
+  { href: '/clones/', label: 'Replacements' },
+  { href: '/categories/', label: 'Sections' },
+  { href: '/submit/', label: 'Submit' },
+  { href: '/about/', label: 'About' },
 ];
 
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+const isCurrent = (href: string) => {
+  const clean = href.replace(/\/$/, '') || '/';
+  return clean === '/' ? path === '/' : path.startsWith(clean);
+};
 ---
 
 <header class="site-header">
   <div class="container site-header__inner">
     <a class="brand" href="/">
+      <span class="brand__mark" aria-hidden="true">
+        <Icon name="zap" size={14} />
+      </span>
       <span class="brand__name">Vibecoded</span><span class="brand__stop" aria-hidden="true">.</span>
     </a>
 
@@ -38,7 +44,7 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
         <Icon name="github" size={15} />
       </a>
 
-      <a class="btn btn--sm" href="/submit">List an app</a>
+      <a class="btn btn--sm" href="/submit/">List an app</a>
     </div>
   </div>
 </header>
@@ -47,23 +53,37 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
   .site-header {
     position: sticky;
     inset-block-start: 0;
-    z-index: 20;
-    background: var(--paper);
-    border-block-end: 1px solid var(--ink);
+    z-index: 30;
+    background: color-mix(in oklab, var(--paper) 82%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-block-end: 1px solid var(--rule);
   }
 
   .site-header__inner {
     display: flex;
     align-items: center;
     gap: var(--s5);
-    min-height: 62px;
+    min-height: 66px;
   }
 
   .brand {
     display: inline-flex;
-    align-items: baseline;
+    align-items: center;
+    gap: 0.55rem;
     text-decoration: none;
     margin-inline-end: auto;
+  }
+
+  .brand__mark {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-grad);
+    color: #ffffff;
+    box-shadow: var(--accent-glow);
   }
 
   .brand__name {
@@ -133,26 +153,17 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
     color: var(--ink);
   }
 
-  /* The icons live in the Icon component, so they need :global() to match. */
+  /* Dark-first default: show sun in dark mode (click to go light), moon in light mode. */
   .theme-toggle :global(.icon-moon) {
     display: none;
   }
 
-  :global(:root[data-theme='dark']) .theme-toggle :global(.icon-sun) {
+  :global(:root[data-theme='light']) .theme-toggle :global(.icon-sun) {
     display: none;
   }
 
-  :global(:root[data-theme='dark']) .theme-toggle :global(.icon-moon) {
+  :global(:root[data-theme='light']) .theme-toggle :global(.icon-moon) {
     display: block;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    :global(:root:not([data-theme='light'])) .theme-toggle :global(.icon-sun) {
-      display: none;
-    }
-    :global(:root:not([data-theme='light'])) .theme-toggle :global(.icon-moon) {
-      display: block;
-    }
   }
 
   /* Shed the least important links first; Index and Replacements always stay. */
@@ -163,13 +174,13 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
     .nav {
       gap: var(--s3);
     }
-    .nav__link[href='/about'] {
+    .nav__link[href='/about/'] {
       display: none;
     }
   }
 
   @media (max-width: 820px) {
-    .nav__link[href='/categories'] {
+    .nav__link[href='/categories/'] {
       display: none;
     }
   }
@@ -207,17 +218,16 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
 
 <script>
   const root = document.documentElement;
-  const media = window.matchMedia('(prefers-color-scheme: dark)');
 
   document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]').forEach((button) => {
     button.addEventListener('click', () => {
-      const current = root.dataset.theme ?? (media.matches ? 'dark' : 'light');
-      const next = current === 'dark' ? 'light' : 'dark';
+      const current = root.dataset.theme ?? 'dark';
+      const next = current === 'light' ? 'dark' : 'light';
       root.dataset.theme = next;
       try {
         localStorage.setItem('theme', next);
       } catch {
-        /* private mode: the theme just will not persist */
+        /* private mode */
       }
     });
   });

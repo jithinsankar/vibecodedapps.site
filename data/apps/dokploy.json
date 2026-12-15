@@ -1,0 +1,30 @@
+{
+  "name": "Dokploy",
+  "tagline": "Open-source self-hosted deployment platform for web apps, databases and Docker compose stacks",
+  "description": "A clean, fast, self-hosted alternative to Vercel and Netlify that turns any VPS into a full PaaS with Git push deploys, preview branches, automatic SSL certificates, and one-click Postgres or Redis databases.\n\nGives indie hackers and teams predictable server bills without per-seat pricing or bandwidth surprises.",
+  "url": "https://dokploy.com",
+  "repo": "https://github.com/Dokploy/dokploy",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Vercel",
+      "kind": "alternative",
+      "note": "Git-push deployments, preview environments and managed databases on your own VPS with zero seat fees."
+    }
+  ],
+  "tags": ["vercel", "self-hosted", "docker", "devops", "paas"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["TypeScript", "Next.js", "Docker", "Traefik", "PostgreSQL"],
+  "maker": {
+    "name": "Dokploy Team",
+    "handle": "Dokploy",
+    "url": "https://github.com/Dokploy",
+    "avatar": "https://github.com/Dokploy.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-03-19",
+  "stars": 19600,
+  "featured": false,
+  "placeholder": false
+}

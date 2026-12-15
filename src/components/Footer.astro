@@ -10,9 +10,9 @@ const year = new Date().getFullYear();
 const projectLinks = [
   { href: SITE.repo, label: 'Source code', external: true },
   { href: `${SITE.repo}/blob/main/CONTRIBUTING.md`, label: 'Contributing', external: true },
-  { href: '/submit', label: 'Submit an app' },
-  { href: '/about', label: 'About' },
-  { href: '/sponsor', label: 'Sponsorship' },
+  { href: '/submit/', label: 'Submit an app' },
+  { href: '/about/', label: 'About' },
+  { href: '/sponsor/', label: 'Sponsorship' },
   { href: '/rss.xml', label: 'RSS' },
 ];
 ---
@@ -33,7 +33,7 @@ const projectLinks = [
           {
             topCategories.map((category) => (
               <li>
-                <a href={`/category/${category.slug}`}>
+                <a href={`/category/${category.slug}/`}>
                   {category.name}
                   <span class="muted numeric"> {category.count}</span>
                 </a>
@@ -41,7 +41,7 @@ const projectLinks = [
             ))
           }
           <li>
-            <a href="/clones">
+            <a href="/clones/">
               All replacements <span class="muted numeric">→</span>
             </a>
           </li>

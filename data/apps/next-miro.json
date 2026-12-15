@@ -2,7 +2,7 @@
   "name": "Board",
   "tagline": "Real-time collaborative whiteboard with sticky notes, shapes, and layer ordering",
   "description": "A snappy collaborative whiteboard built to replace heavy Miro boards. Supports custom shapes, sticky notes, pencil drawing, multiplayer pointers, and organization workspaces.\n\nVibecoded with Cursor and Liveblocks over a weekend sprint, using Convex for backend reactivity and Clerk for multi-tenant organizations.",
-  "url": "https://miro-clone-next14.vercel.app",
+  "url": "https://github.com/AntonioErdeljac/next14-miro-clone",
   "repo": "https://github.com/AntonioErdeljac/next14-miro-clone",
   "category": "Design",
   "replaces": [

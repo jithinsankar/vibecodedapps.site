@@ -45,7 +45,11 @@ const {
 } = Astro.props;
 
 const pageTitle = title === SITE.title ? title : `${title} · ${SITE.name}`;
-const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const normalizedPath =
+  Astro.url.pathname === '/' || /\.[a-z0-9]+$/i.test(Astro.url.pathname)
+    ? Astro.url.pathname
+    : `${Astro.url.pathname.replace(/\/+$/, '')}/`;
+const canonical = new URL(normalizedPath, SITE.url).href;
 const ogImage = new URL(image, SITE.url).href;
 
 /*
@@ -92,8 +96,7 @@ const categories = categoriesWithCounts(await getApps());
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="alternate" type="application/rss+xml" title={`${SITE.name}: newest apps`} href="/rss.xml" />
     <meta name="generator" content={Astro.generator} />
-    <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#09090d" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.name} />

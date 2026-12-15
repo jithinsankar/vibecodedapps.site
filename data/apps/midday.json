@@ -1,0 +1,35 @@
+{
+  "name": "Midday",
+  "tagline": "Open-source AI financial OS for freelancers and founders with invoicing, receipt matching and time tracking",
+  "description": "A sleek, open-source financial workspace built to replace clunky legacy bookkeeping tools like QuickBooks for solo founders, agencies, and freelancers. Automatically matches inbox receipts to bank transactions, tracks billable time, sends clean invoices, and exports accountant-ready ledgers.\n\nBuilt in the open with TypeScript, Next.js, and Supabase.",
+  "url": "https://midday.ai",
+  "repo": "https://github.com/midday-ai/midday",
+  "category": "Finance",
+  "replaces": [
+    {
+      "product": "QuickBooks",
+      "kind": "alternative",
+      "note": "Modern open-source bookkeeping, AI receipt matching and invoicing without legacy bloat."
+    },
+    {
+      "product": "Toggl Track",
+      "kind": "alternative",
+      "note": "Built-in project time tracking tied directly to client invoices."
+    }
+  ],
+  "tags": ["quickbooks", "bookkeeping", "invoicing", "finance", "open-source"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["TypeScript", "Next.js", "Supabase", "Tailwind CSS"],
+  "maker": {
+    "name": "Midday",
+    "handle": "midday-ai",
+    "url": "https://github.com/midday-ai",
+    "avatar": "https://github.com/midday-ai.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-05-25",
+  "stars": 7600,
+  "featured": false,
+  "placeholder": false
+}

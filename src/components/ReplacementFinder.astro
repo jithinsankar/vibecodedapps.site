@@ -18,12 +18,29 @@ const { products, limit = 6 } = Astro.props;
 
 const covered = products.filter((product) => product.count > 0);
 const initial = (covered.length > 0 ? covered : products).slice(0, limit);
+const coveragePct = products.length > 0 ? Math.round((covered.length / products.length) * 100) : 0;
+
+// High-intent searches straight from Google Search Console data.
+const trendingSlugs = [
+  'adobe-photoshop',
+  'adobe-premiere-pro',
+  'procreate',
+  'logic-pro',
+  'adobe-after-effects',
+  'adobe-illustrator',
+  'figma',
+  'notion',
+];
+const trending = trendingSlugs
+  .map((slug) => products.find((p) => p.slug === slug))
+  .filter((p): p is ProductView => Boolean(p));
 
 const index = products.map((product) => ({
   n: product.name,
   s: product.slug,
   v: product.vendor,
   c: product.count,
+  i: product.icon,
   k: [product.name, product.vendor, ...product.aliases].join(' ').toLowerCase(),
 }));
 ---
@@ -49,32 +66,58 @@ const index = products.map((product) => ({
 </h1>
 
 <div class="finder" data-product-finder>
-  <ul class="finder__list" data-product-results>
+  <div class="finder__trending" aria-label="Popular searches">
+    <span class="eyebrow">Trending</span>
     {
-      initial.map((product) => (
-        <li>
-          <a class="finder__item" href={`/clone/${product.slug}`}>
-            <span class="finder__name">{product.name}</span>
-            <span class="finder__vendor mono">
-              {product.vendor === product.name ? '' : product.vendor}
-            </span>
-            <span class="finder__verdict mono" data-yes={product.count > 0 ? 'true' : 'false'}>
-              {product.count > 0 ? `${product.count} ${product.count === 1 ? 'listing' : 'listings'}` : 'not yet'}
-            </span>
-          </a>
-        </li>
+      trending.map((item) => (
+        <a class="chip finder__pill" href={`/clone/${item.slug}/`}>
+          <img class="prod-icon" src={item.icon} alt="" width="16" height="16" loading="lazy" />
+          <span>{item.name}</span>
+          <span class="finder__pill-dot" data-yes={item.count > 0 ? 'true' : 'false'}>
+            {item.count > 0 ? item.count : '?'}
+          </span>
+        </a>
       ))
     }
-  </ul>
+  </div>
 
-  <p class="finder__hint">
-    <span data-product-hint>
-      {covered.length} of {products.length} products have a vibecoded alternative.
-    </span>
-    <a href="/clones">
-      Browse all {products.length} <Icon name="arrow-right" size={12} />
-    </a>
-  </p>
+  <div class="finder__card">
+    <ul class="finder__list" data-product-results>
+      {
+        initial.map((product) => (
+          <li>
+            <a class="finder__item" href={`/clone/${product.slug}/`}>
+              <span class="finder__left">
+                <img class="prod-icon prod-icon--md" src={product.icon} alt="" width="22" height="22" loading="lazy" />
+                <span class="finder__name">{product.name}</span>
+              </span>
+              <span class="finder__vendor mono">
+                {product.vendor === product.name ? '' : product.vendor}
+              </span>
+              <span class="finder__verdict mono" data-yes={product.count > 0 ? 'true' : 'false'}>
+                {product.count > 0 ? `${product.count} ${product.count === 1 ? 'listing' : 'listings'}` : 'not yet'}
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="finder__footer">
+      <div class="finder__meter" aria-hidden="true">
+        <div class="finder__meter-fill" style={`width: ${coveragePct}%`}></div>
+      </div>
+
+      <p class="finder__hint">
+        <span data-product-hint>
+          {covered.length} of {products.length} products ({coveragePct}%) have a vibecoded alternative.
+        </span>
+        <a href="/clones/">
+          Browse all {products.length} <Icon name="arrow-right" size={12} />
+        </a>
+      </p>
+    </div>
+  </div>
 </div>
 
 {/*
@@ -84,8 +127,11 @@ const index = products.map((product) => ({
 */}
 <template data-product-template>
   <li>
-    <a class="finder__item" href="/clones">
-      <span class="finder__name"></span>
+    <a class="finder__item" href="/clones/">
+      <span class="finder__left">
+        <img class="prod-icon prod-icon--md" src="" alt="" width="22" height="22" loading="lazy" />
+        <span class="finder__name"></span>
+      </span>
       <span class="finder__vendor mono"></span>
       <span class="finder__verdict mono"></span>
     </a>
@@ -161,46 +207,99 @@ const index = products.map((product) => ({
   .finder {
     display: flex;
     flex-direction: column;
-    gap: var(--s3);
-    max-width: 620px;
+    gap: var(--s4);
+    max-width: 780px;
+  }
+
+  .finder__card {
+    background: var(--raised);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+  }
+
+  .finder__trending {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s2);
+  }
+
+  .finder__pill-dot {
+    font-size: 0.85em;
+    color: var(--ink-3);
+    font-family: var(--font-mono);
+  }
+
+  .finder__pill-dot[data-yes='true'] {
+    color: var(--accent-2);
+    font-weight: 600;
+  }
+
+  :root[data-theme='light'] .finder__pill-dot[data-yes='true'] {
+    color: var(--accent);
+  }
+
+  .finder__footer {
+    padding: var(--s3) var(--s4);
+    background: var(--sunken);
+    display: flex;
+    flex-direction: column;
+    gap: var(--s2);
+  }
+
+  .finder__meter {
+    height: 4px;
+    width: 100%;
+    border-radius: var(--r-pill);
+    background: var(--rule);
+    overflow: hidden;
+  }
+
+  .finder__meter-fill {
+    height: 100%;
+    border-radius: var(--r-pill);
+    background: var(--accent-grad);
+    transition: width 0.4s var(--ease);
   }
 
   .finder__list {
     list-style: none;
     padding: 0;
     margin: 0;
-    border-block-start: 1px solid var(--rule);
   }
 
   .finder__item {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto auto;
-    align-items: baseline;
+    align-items: center;
     gap: var(--s4);
-    padding: var(--s3) var(--s2);
+    padding: var(--s3) var(--s4);
     border-block-end: 1px solid var(--rule-soft);
     text-decoration: none;
-    transition: background-color 0.12s var(--ease), color 0.12s var(--ease);
+    transition: background-color 0.14s var(--ease), color 0.14s var(--ease);
   }
 
   .finder__item:hover,
   .finder__item:focus-visible {
-    background: var(--ink);
-    color: var(--paper);
+    background: var(--raised-hover);
+    color: var(--ink);
   }
 
-  .finder__item:hover .finder__vendor,
-  .finder__item:hover .finder__verdict,
-  .finder__item:focus-visible .finder__vendor,
-  .finder__item:focus-visible .finder__verdict {
-    color: color-mix(in oklab, var(--paper) 72%, transparent);
+  .finder__left {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s3);
+    min-width: 0;
   }
 
   .finder__name {
-    font-family: var(--font-display);
-    font-size: var(--step-1);
+    font-family: var(--font-sans);
+    font-size: var(--step-0);
     font-weight: 600;
-    letter-spacing: -0.014em;
+    letter-spacing: -0.01em;
+    color: var(--ink);
   }
 
   .finder__vendor,
@@ -211,7 +310,11 @@ const index = products.map((product) => ({
   }
 
   .finder__verdict[data-yes='true'] {
-    color: var(--accent);
+    padding: 0.18rem 0.55rem;
+    border-radius: var(--r-pill);
+    background: var(--ok-soft);
+    color: var(--ok);
+    font-weight: 500;
   }
 
   .finder__hint {
@@ -226,6 +329,9 @@ const index = products.map((product) => ({
   }
 
   .finder__hint a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
     text-decoration: none;
     white-space: nowrap;
   }
@@ -254,6 +360,7 @@ const index = products.map((product) => ({
     s: string;
     v: string;
     c: number;
+    i: string;
     k: string;
   }
 
@@ -289,7 +396,7 @@ const index = products.map((product) => ({
         empty.className = 'finder__empty';
         empty.textContent = 'Not in the catalogue yet. ';
         const link = document.createElement('a');
-        link.href = '/clones';
+        link.href = '/clones/';
         link.textContent = 'See everything the directory covers';
         empty.append(link);
         list.append(empty);
@@ -301,13 +408,15 @@ const index = products.map((product) => ({
 
         const node = template.content.cloneNode(true) as DocumentFragment;
         const link = node.querySelector<HTMLAnchorElement>('.finder__item');
+        const img = node.querySelector<HTMLImageElement>('.prod-icon');
         const name = node.querySelector<HTMLElement>('.finder__name');
         const vendor = node.querySelector<HTMLElement>('.finder__vendor');
         const verdict = node.querySelector<HTMLElement>('.finder__verdict');
 
         if (!link || !name || !vendor || !verdict) continue;
 
-        link.href = `/clone/${product.s}`;
+        link.href = `/clone/${product.s}/`;
+        if (img) img.src = product.i;
         name.textContent = product.n;
         vendor.textContent = product.v === product.n ? '' : product.v;
         verdict.dataset.yes = product.c > 0 ? 'true' : 'false';
@@ -368,5 +477,28 @@ const index = products.map((product) => ({
         location.href = first.href;
       }
     });
+
+    // Subtle animated placeholder cycling when the user hasn't typed yet.
+    const placeholders = [
+      'Photoshop',
+      'Premiere Pro',
+      'Logic Pro',
+      'Illustrator',
+      'Figma',
+      'Notion',
+      'Miro',
+    ];
+    let pIndex = 0;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (input && !reduced) {
+      window.setInterval(() => {
+        if (document.activeElement === input || input.value.trim()) return;
+        pIndex = (pIndex + 1) % placeholders.length;
+        const next = placeholders[pIndex]!;
+        input.placeholder = next;
+        const width = Math.max(4, Math.min(24, (next.length + 1) * 0.5));
+        input.style.width = `${width}em`;
+      }, 2800);
+    }
   }
 </script>

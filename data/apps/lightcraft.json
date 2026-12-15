@@ -1,0 +1,30 @@
+{
+  "name": "LightCraft",
+  "tagline": "Pure-Rust non-destructive RAW photo editor and cataloguer built to replace Adobe Lightroom",
+  "description": "An open-source, scene-referred non-destructive photo editor and organizer from the ArtCraft suite. Processes RAW photography in a wide-gamut linear color pipeline with fast culling, batch adjustments, and zero cloud lock-in.\n\nVibecoded in pure Rust with Claude Code as a lightweight, subscription-free alternative to Adobe Lightroom.",
+  "url": "https://github.com/storytold/lightcraft",
+  "repo": "https://github.com/storytold/lightcraft",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Adobe Lightroom",
+      "kind": "clone",
+      "note": "Scene-referred wide-gamut RAW processing and local cataloguing in pure Rust with no subscription."
+    }
+  ],
+  "tags": ["lightroom", "artcraft", "raw-editing", "rust", "photography"],
+  "builtWith": ["Claude Code"],
+  "stack": ["Rust", "wgpu", "MCP"],
+  "maker": {
+    "name": "Brandon Thomas",
+    "handle": "storytold",
+    "url": "https://github.com/storytold",
+    "avatar": "https://github.com/storytold.png"
+  },
+  "status": "wip",
+  "pricing": "open-source",
+  "launchedAt": "2026-11-07",
+  "stars": 1600,
+  "featured": false,
+  "placeholder": false
+}

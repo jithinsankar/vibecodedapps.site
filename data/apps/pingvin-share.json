@@ -2,7 +2,7 @@
   "name": "Pingvin Share",
   "tagline": "Privacy-first self-hosted file sharing with expiring links and password locks",
   "description": "An open-source WeTransfer alternative that lets you upload large files and share them via clean, expiring links. Features password protection, download limits, reverse proxy support, and ClamAV scanning.\n\nVibecoded with Bolt.new and Claude Code to give users a zero-friction drag-and-drop experience without forcing recipients to create accounts.",
-  "url": "https://pingvin-share.dev",
+  "url": "https://github.com/stonith404/pingvin-share",
   "repo": "https://github.com/stonith404/pingvin-share",
   "category": "Utilities",
   "replaces": [

@@ -1,0 +1,30 @@
+{
+  "name": "Immich",
+  "tagline": "High-performance self-hosted photo and video backup with mobile sync and AI semantic search",
+  "description": "A fast, open-source replacement for Google Photos that backs up your entire camera roll straight to your own hardware. Includes automatic background uploads on iOS and Android, smart semantic search, face grouping, and shared albums.\n\nNo cloud storage quotas, no monthly fees, and your memories never leave your home server.",
+  "url": "https://immich.app",
+  "repo": "https://github.com/immich-app/immich",
+  "category": "Utilities",
+  "replaces": [
+    {
+      "product": "Google Photos",
+      "kind": "clone",
+      "note": "Self-hosted mobile photo backup with on-device ML search and zero cloud storage subscriptions."
+    }
+  ],
+  "tags": ["google-photos", "self-hosted", "photos", "backup", "ai-search"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Flutter", "SvelteKit", "PostgreSQL", "Python"],
+  "maker": {
+    "name": "Immich Contributors",
+    "handle": "immich-app",
+    "url": "https://github.com/immich-app",
+    "avatar": "https://github.com/immich-app.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-28",
+  "stars": 62000,
+  "featured": false,
+  "placeholder": false
+}

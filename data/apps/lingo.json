@@ -2,7 +2,7 @@
   "name": "Lingo",
   "tagline": "Gamified language learning platform with audio lessons, hearts, and leaderboards",
   "description": "A full-stack Duolingo clone designed to make learning languages engaging through sound effects, interactive character prompts, streak tracking, and quest achievements.\n\nBuilt over a 3-day sprint with Cursor and Claude Code, pairing Next.js 14 App Router with Drizzle ORM and Neon Postgres. What surprised the builder was how seamlessly AI voice synthesis slotted into the flashcard flow.",
-  "url": "https://duolingo-clone-next14.vercel.app",
+  "url": "https://github.com/AntonioErdeljac/next14-duolingo-clone",
   "repo": "https://github.com/AntonioErdeljac/next14-duolingo-clone",
   "category": "Education",
   "replaces": [

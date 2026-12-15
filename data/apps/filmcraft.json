@@ -1,0 +1,30 @@
+{
+  "name": "FilmCraft",
+  "tagline": "Pure-Rust non-linear video editor with wgpu compositor, scopes and keyframes from the ArtCraft suite",
+  "description": "A clean-room, open-source non-linear video editor built in pure Rust as part of the viral ArtCraft suite. Features multi-track timeline editing, keyframing, broadcast video scopes, a wgpu-powered GPU compositor, and WebAssembly support.\n\nBuilt with Claude Code to prove native-speed Premiere Pro workflows can live outside Creative Cloud—and exposes an MCP interface for AI-assisted video editing.",
+  "url": "https://github.com/storytold/filmcraft",
+  "repo": "https://github.com/storytold/filmcraft",
+  "category": "Media",
+  "replaces": [
+    {
+      "product": "Adobe Premiere Pro",
+      "kind": "clone",
+      "note": "Pure-Rust GPU-composited timeline editor with scopes, keyframes and MCP agent hooks."
+    }
+  ],
+  "tags": ["premiere-pro", "artcraft", "video-editor", "rust", "mcp"],
+  "builtWith": ["Claude Code"],
+  "stack": ["Rust", "wgpu", "WebAssembly", "MCP"],
+  "maker": {
+    "name": "Brandon Thomas",
+    "handle": "storytold",
+    "url": "https://github.com/storytold",
+    "avatar": "https://github.com/storytold.png"
+  },
+  "status": "wip",
+  "pricing": "open-source",
+  "launchedAt": "2026-11-06",
+  "stars": 2400,
+  "featured": false,
+  "placeholder": false
+}

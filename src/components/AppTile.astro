@@ -1,7 +1,10 @@
 ---
 /**
- * Monogram tile: the printed stamp used when a listing has no icon.
+ * App icon tile: renders the real high-res app icon inside a crisp app-icon frame,
+ * with a colorful deterministic gradient monogram underneath as an instant fallback.
  */
+import { hueFor } from '../lib/apps';
+
 interface Props {
   name: string;
   initials: string;
@@ -11,8 +14,28 @@ interface Props {
 
 const { name, initials, icon, size = 'md' } = Astro.props;
 const sizeClass = size === 'lg' ? 'tile--lg' : size === 'sm' ? 'tile--sm' : '';
+const hue = hueFor(name);
 ---
 
-<span class={`tile ${sizeClass}`} title={name} aria-hidden="true">
-  {icon ? <img src={icon} alt="" width="64" height="64" loading="lazy" decoding="async" /> : initials}
+<span
+  class={`tile ${sizeClass}`}
+  style={`--tile-hue: ${hue}`}
+  title={name}
+  aria-hidden="true"
+>
+  <span class="tile__fallback">{initials}</span>
+  {
+    icon && (
+      <img
+        class="tile__img"
+        src={icon}
+        alt=""
+        width="64"
+        height="64"
+        loading="lazy"
+        decoding="async"
+        onerror="this.remove()"
+      />
+    )
+  }
 </span>

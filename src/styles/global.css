@@ -62,42 +62,47 @@ textarea {
 /* --- Tokens --------------------------------------------------------------- */
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 
-  --paper: #f4f1ea;
-  --sunken: #eae5da;
-  --raised: #fbf9f5;
-  --ink: #16150f;
-  --ink-2: #4b473d;
-  --ink-3: #726c5c;
+  --paper: #09090d;
+  --sunken: #0e0e14;
+  --raised: #13131b;
+  --raised-hover: #191924;
+  --ink: #f5f5f7;
+  --ink-2: #b4b4c4;
+  --ink-3: #7c7c92;
 
-  /* Rules: opaque enough to read as printed hairlines, not wispy borders. */
-  --rule: color-mix(in oklab, var(--ink) 20%, transparent);
-  --rule-soft: color-mix(in oklab, var(--ink) 12%, transparent);
-  --rule-strong: color-mix(in oklab, var(--ink) 42%, transparent);
+  --rule: rgba(255, 255, 255, 0.11);
+  --rule-soft: rgba(255, 255, 255, 0.065);
+  --rule-strong: rgba(255, 255, 255, 0.22);
 
-  /* One accent. Vermilion, printed rather than "AI purple". */
-  --accent: #cf3a11;
-  --on-accent: #fdf7f2;
-  --accent-soft: color-mix(in oklab, var(--accent) 9%, transparent);
+  /* Electric vermilion + warm amber accent */
+  --accent: #ff5426;
+  --accent-2: #ff944d;
+  --accent-grad: linear-gradient(135deg, #ff5426 0%, #ff8c3a 100%);
+  --on-accent: #ffffff;
+  --accent-soft: rgba(255, 84, 38, 0.14);
+  --accent-glow: 0 0 36px -6px rgba(255, 84, 38, 0.45);
 
-  --ok: #2c6b45;
-  --warn: #8a5a00;
+  --ok: #34d399;
+  --ok-soft: rgba(52, 211, 153, 0.13);
+  --warn: #f59e0b;
+  --star: #fbbf24;
 
   --font-display: 'Fraunces Variable', 'Iowan Old Style', Georgia, ui-serif, serif;
   --font-sans: 'Inter Tight Variable', ui-sans-serif, system-ui, 'Segoe UI', sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
 
-  --step--2: 0.6875rem;
-  --step--1: 0.8125rem;
+  --step--2: 0.72rem;
+  --step--1: 0.84rem;
   --step-0: 1rem;
-  --step-1: 1.1875rem;
-  --step-2: 1.5rem;
+  --step-1: 1.16rem;
+  --step-2: 1.48rem;
   --step-3: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);
-  --step-4: clamp(2.5rem, 1.2rem + 4.6vw, 4.5rem);
+  --step-4: clamp(2.4rem, 1.3rem + 4vw, 4.1rem);
 
-  --tracking-display: -0.024em;
-  --tracking-mono: 0.14em;
+  --tracking-display: -0.028em;
+  --tracking-mono: 0.1em;
 
   --s1: 0.25rem;
   --s2: 0.5rem;
@@ -107,119 +112,55 @@ textarea {
   --s6: 2rem;
   --s7: 3rem;
   --s8: 4.5rem;
-  --s9: 7rem;
+  --s9: 6.5rem;
 
-  /* Shape: sharp. Nothing here is a friendly rounded SaaS card. */
-  --r: 2px;
-  --r-lg: 3px;
+  --r: 10px;
+  --r-lg: 16px;
+  --r-pill: 999px;
 
-  /* Column template shared by the index heading and every listing row. */
-  --row-grid: 2.75rem 2.5rem minmax(0, 1fr) 9.5rem 7.25rem 4.25rem 30px;
+  --row-grid: 2.5rem 2.75rem minmax(0, 1fr) 9.5rem 7.25rem 4.75rem 34px;
 
   --container: 1240px;
   --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --shadow-card: 0 8px 30px -12px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --shadow-hover: 0 18px 42px -12px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 84, 38, 0.45);
+  --shadow-hard: var(--shadow-card);
+  --shadow-accent: 0 12px 36px -10px rgba(255, 84, 38, 0.32);
 
-  /* --- Paper texture ------------------------------------------------------
-     Two seamless noise tiles, each drawn by two fixed overlays above the page
-     (see the "Paper" section below). Nothing else in the system knows they
-     exist.
-
-     Two details matter here, and both were arrived at by measuring rather than
-     guessing:
-
-     1. The tiles are forced opaque. feTurbulence also randomises the alpha
-        channel, so without the alpha row in feColorMatrix the texture arrives
-        semi-transparent and its strength becomes unpredictable.
-     2. Each tile is contrast-boosted around mid-grey by feComponentTransfer.
-        The slope is paired with intercept = 0.5 - 0.5 * slope, which pins
-        mid-grey to mid-grey. That is what lets the texture ride on
-        `soft-light`: soft-light treats mid-grey as a no-op, so the grain adds
-        tooth without darkening the sheet. (Multiply looked better at first but
-        pulled the paper from 247 to 226: the sheet went grey, not papery.)
-
-     Tune strength with --grain-opacity / --mottle-opacity, and coarseness with
-     the slope values. baseFrequency x tile size is a whole number in both tiles,
-     which is what makes stitchTiles seamless.
-
-     3. Each filter region is pinned to the tile size. This one is not obvious
-        and it was the cause of a visible grid of squares: <filter> defaults to a
-        region of -10% / -10% / 120% / 120% of the bounding box, and stitchTiles
-        stitches to that region. A 500px tile therefore stitched on a 600px
-        period, so the noise never met itself at the tile edge and every seam
-        showed. filterUnits='userSpaceOnUse' with x/y/width/height equal to the
-        tile makes the stitch period and the background-repeat period the same
-        number. */
-  --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g' x='0' y='0' width='180' height='180' filterUnits='userSpaceOnUse'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0 0 0 1 0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='3.2' intercept='-1.1'/%3E%3CfeFuncG type='linear' slope='3.2' intercept='-1.1'/%3E%3CfeFuncB type='linear' slope='3.2' intercept='-1.1'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E");
-
-  /* Broad unevenness in the tone of the sheet itself: the bit you notice when
-     it catches the light, not the bit you feel. */
-  --paper-mottle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500'%3E%3Cfilter id='m' x='0' y='0' width='500' height='500' filterUnits='userSpaceOnUse'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.01' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0 0 0 1 0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='1.8' intercept='-0.4'/%3E%3CfeFuncG type='linear' slope='1.8' intercept='-0.4'/%3E%3CfeFuncB type='linear' slope='1.8' intercept='-0.4'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='500' height='500' filter='url(%23m)'/%3E%3C/svg%3E");
-
-  --grain-opacity: 1;
-  --mottle-opacity: 0.75;
-  --paper-blend: soft-light;
-
-  /* How far the display type bleeds, as if printed on absorbent stock. Kept
-     sub-pixel on purpose: it should feel soft, never out of focus. */
-  --ink-blur: 0.4px;
+  --ink-blur: 0px;
 }
 
-:root[data-theme='dark'] {
-  color-scheme: dark;
+:root[data-theme='light'] {
+  color-scheme: light;
 
-  --paper: #131210;
-  --sunken: #0d0c0b;
-  --raised: #1a1917;
-  --ink: #f1eee6;
-  --ink-2: #b9b4a8;
-  --ink-3: #918b7d;
+  --paper: #f7f7f9;
+  --sunken: #efeff4;
+  --raised: #ffffff;
+  --raised-hover: #fcfcfd;
+  --ink: #111118;
+  --ink-2: #464657;
+  --ink-3: #6e6e84;
 
-  --rule: color-mix(in oklab, var(--ink) 22%, transparent);
-  --rule-soft: color-mix(in oklab, var(--ink) 13%, transparent);
-  --rule-strong: color-mix(in oklab, var(--ink) 44%, transparent);
+  --rule: rgba(17, 17, 24, 0.1);
+  --rule-soft: rgba(17, 17, 24, 0.06);
+  --rule-strong: rgba(17, 17, 24, 0.2);
 
-  --accent: #ff6134;
-  --on-accent: #180b06;
-  --accent-soft: color-mix(in oklab, var(--accent) 13%, transparent);
+  --accent: #e54316;
+  --accent-2: #f97316;
+  --accent-grad: linear-gradient(135deg, #e54316 0%, #f97316 100%);
+  --on-accent: #ffffff;
+  --accent-soft: rgba(229, 67, 22, 0.09);
+  --accent-glow: 0 8px 28px -6px rgba(229, 67, 22, 0.35);
 
-  --ok: #7fc79b;
-  --warn: #e0b055;
+  --ok: #15803d;
+  --ok-soft: rgba(21, 128, 61, 0.1);
+  --warn: #b45309;
+  --star: #d97706;
 
-  /* On a dark sheet the texture has to be added rather than subtracted, so it
-     runs through `overlay` at roughly half strength. Calibrated by measuring:
-     this holds the paper tone to within a few levels while keeping the grain as
-     visible as it is in the light theme. */
-  --grain-opacity: 0.6;
-  --mottle-opacity: 0.5;
-  --paper-blend: overlay;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    color-scheme: dark;
-
-    --paper: #131210;
-    --sunken: #0d0c0b;
-    --raised: #1a1917;
-    --ink: #f1eee6;
-    --ink-2: #b9b4a8;
-    --ink-3: #918b7d;
-
-    --rule: color-mix(in oklab, var(--ink) 22%, transparent);
-    --rule-soft: color-mix(in oklab, var(--ink) 13%, transparent);
-    --rule-strong: color-mix(in oklab, var(--ink) 44%, transparent);
-
-    --accent: #ff6134;
-    --on-accent: #180b06;
-    --accent-soft: color-mix(in oklab, var(--accent) 13%, transparent);
-
-    --ok: #7fc79b;
-    --warn: #e0b055;
-
-    --grain-opacity: 0.6;
-    --mottle-opacity: 0.5;
-    --paper-blend: overlay;
-  }
+  --shadow-card: 0 4px 20px -6px rgba(17, 17, 24, 0.07), 0 1px 3px rgba(17, 17, 24, 0.04);
+  --shadow-hover: 0 16px 36px -10px rgba(17, 17, 24, 0.14), 0 0 0 1px rgba(229, 67, 22, 0.4);
+  --shadow-hard: var(--shadow-card);
+  --shadow-accent: 0 12px 32px -10px rgba(229, 67, 22, 0.22);
 }
 
 /* --- Base ----------------------------------------------------------------- */
@@ -238,39 +179,35 @@ body {
   flex-direction: column;
 }
 
-/* --- Paper ---------------------------------------------------------------- */
+/* --- Ambient backdrop ----------------------------------------------------- */
 
-/*
- * The texture sits *above* the page rather than behind it, like a sheet lying on
- * the screen. That is deliberate: a background layer would be hidden by every
- * component that paints its own surface (the sticky header, cards, the footer),
- * leaving visible seams where the paper stops. As an overlay the grain runs
- * uninterrupted across the whole page, including over the type.
- *
- * Both layers are fixed, so the paper does not slide around as you scroll.
- */
-body::before,
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 48% at 50% -10%, rgba(255, 84, 38, 0.16), transparent 65%),
+    radial-gradient(ellipse 45% 32% at 88% 12%, rgba(255, 148, 77, 0.08), transparent 60%);
+}
+
 body::after {
   content: '';
   position: fixed;
   inset: 0;
-  z-index: 900;
+  z-index: 0;
   pointer-events: none;
-  mix-blend-mode: var(--paper-blend);
+  background-image: radial-gradient(var(--rule) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 10%, transparent 80%);
+  opacity: 0.65;
 }
 
-/* Fine tooth: what you feel with a fingertip. */
-body::before {
-  background-image: var(--paper-grain);
-  background-size: 180px 180px;
-  opacity: var(--grain-opacity);
-}
-
-/* Broad tonal unevenness: what you see when the sheet catches the light. */
-body::after {
-  background-image: var(--paper-mottle);
-  background-size: 500px 500px;
-  opacity: var(--mottle-opacity);
+:root[data-theme='light'] body::before {
+  background:
+    radial-gradient(ellipse 80% 45% at 50% -12%, rgba(229, 67, 22, 0.09), transparent 65%),
+    radial-gradient(ellipse 40% 30% at 85% 10%, rgba(249, 115, 22, 0.06), transparent 60%);
 }
 
 /* --- Soft ink ------------------------------------------------------------- */
@@ -492,149 +429,199 @@ pre code {
 .btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.55em;
-  padding: 0.72rem 1.15rem;
-  border: 1px solid var(--ink);
+  justify-content: center;
+  gap: 0.5em;
+  padding: 0.68rem 1.15rem;
+  border: 1px solid transparent;
   border-radius: var(--r);
-  background: var(--ink);
-  color: var(--paper);
-  font-family: var(--font-mono);
-  font-size: var(--step--2);
-  font-weight: 500;
-  letter-spacing: var(--tracking-mono);
-  text-transform: uppercase;
-  /* Long unbreakable tokens, such as an email address or a URL, must not push the
-     button wider than the column. */
+  background: var(--accent-grad);
+  color: var(--on-accent);
+  font-family: var(--font-sans);
+  font-size: var(--step--1);
+  font-weight: 600;
+  letter-spacing: -0.01em;
   max-width: 100%;
   overflow-wrap: anywhere;
   line-height: 1;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 0.14s var(--ease), color 0.14s var(--ease),
-    border-color 0.14s var(--ease);
+  box-shadow: var(--accent-glow);
+  transition: transform 0.14s var(--ease), box-shadow 0.14s var(--ease), opacity 0.14s var(--ease),
+    background-color 0.14s var(--ease), border-color 0.14s var(--ease);
 }
 
 .btn:hover {
-  background: var(--accent);
-  border-color: var(--accent);
+  transform: translateY(-1px);
   color: var(--on-accent);
+  opacity: 0.94;
 }
 
 .btn--accent {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--accent-grad);
   color: var(--on-accent);
 }
 
-.btn--accent:hover {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
-}
-
 .btn--ghost {
-  background: transparent;
+  background: var(--raised);
+  border-color: var(--rule-strong);
   color: var(--ink);
+  box-shadow: none;
 }
 
 .btn--ghost:hover {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+  background: var(--raised-hover);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .btn--sm {
-  padding: 0.5rem 0.8rem;
+  padding: 0.48rem 0.85rem;
+  font-size: var(--step--2);
 }
 
 .chip {
   display: inline-flex;
   align-items: center;
-  gap: 0.4em;
-  padding: 0.2rem 0.5rem;
+  gap: 0.45em;
+  padding: 0.3rem 0.68rem;
   border: 1px solid var(--rule);
-  border-radius: var(--r);
-  font-family: var(--font-mono);
+  border-radius: var(--r-pill);
+  font-family: var(--font-sans);
   font-size: var(--step--2);
-  letter-spacing: 0.02em;
+  font-weight: 500;
   color: var(--ink-2);
   text-decoration: none;
   white-space: nowrap;
-  background: transparent;
+  background: var(--raised);
+  transition: border-color 0.14s var(--ease), color 0.14s var(--ease), background-color 0.14s var(--ease),
+    transform 0.14s var(--ease);
 }
 
 a.chip:hover {
-  color: var(--accent);
+  color: var(--ink);
   border-color: var(--accent);
   background: var(--accent-soft);
+  transform: translateY(-1px);
 }
 
 .chip--accent {
-  border-color: var(--accent);
+  border-color: rgba(255, 84, 38, 0.38);
+  background: var(--accent-soft);
+  color: var(--accent-2);
+}
+
+:root[data-theme='light'] .chip--accent {
   color: var(--accent);
 }
 
 .badge {
   display: inline-flex;
   align-items: center;
-  gap: 0.4em;
-  padding: 0.18rem 0.42rem;
-  border: 1px solid var(--rule-strong);
-  border-radius: var(--r);
+  gap: 0.35em;
+  padding: 0.18rem 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-pill);
+  background: var(--sunken);
   font-family: var(--font-mono);
-  font-size: var(--step--2);
+  font-size: 0.66rem;
   font-weight: 500;
-  letter-spacing: var(--tracking-mono);
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-2);
   white-space: nowrap;
-  /* A nowrap badge is only as safe as the room it has. */
   max-width: 100%;
 }
 
 .badge--accent {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--accent-grad);
+  border-color: transparent;
   color: var(--on-accent);
 }
 
 .badge--outline-accent {
-  border-color: var(--accent);
+  border-color: rgba(255, 84, 38, 0.42);
+  background: var(--accent-soft);
+  color: var(--accent-2);
+}
+
+:root[data-theme='light'] .badge--outline-accent {
   color: var(--accent);
 }
 
-/* Monogram tile: a printed stamp, not a candy gradient. */
+/* App icon tile: real icon inside a macOS-style rounded-square frame with gradient fallback. */
 .tile {
-  --tile-size: 40px;
+  --tile-size: 44px;
+  position: relative;
   width: var(--tile-size);
   height: var(--tile-size);
   flex: none;
   display: grid;
   place-items: center;
   border: 1px solid var(--rule-strong);
-  border-radius: var(--r);
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--font-mono);
-  font-size: calc(var(--tile-size) * 0.32);
-  font-weight: 500;
-  letter-spacing: 0.02em;
+  border-radius: calc(var(--tile-size) * 0.24);
+  background: linear-gradient(
+    135deg,
+    hsl(var(--tile-hue, 18) 72% 48%) 0%,
+    hsl(calc(var(--tile-hue, 18) + 28) 68% 36%) 100%
+  );
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: calc(var(--tile-size) * 0.36);
+  font-weight: 700;
+  letter-spacing: -0.02em;
   overflow: hidden;
+  box-shadow: 0 4px 12px -4px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.22);
 }
 
-.tile img {
+.tile__fallback {
+  position: relative;
+  z-index: 1;
+  user-select: none;
+}
+
+.tile__img {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  background: var(--raised);
 }
 
 .tile--lg {
-  --tile-size: 64px;
+  --tile-size: 72px;
 }
 
 .tile--sm {
-  --tile-size: 30px;
-  font-size: calc(var(--tile-size) * 0.36);
+  --tile-size: 32px;
+  font-size: calc(var(--tile-size) * 0.38);
+}
+
+/* Crisp product brand favicon used in trending pills, finder, and replacement badges. */
+.prod-icon {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  object-fit: contain;
+  flex: none;
+  background: #ffffff;
+  padding: 1px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.prod-icon--md {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  padding: 2px;
+}
+
+.prod-icon--lg {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  padding: 4px;
 }
 
 /* --- Prose ---------------------------------------------------------------- */
@@ -749,4 +736,84 @@ a.chip:hover {
 
 .skip-link:focus {
   top: var(--s4);
+}
+
+/* --- Live dot & FAQ accordion --------------------------------------------- */
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.82);
+  }
+}
+
+.live-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  vertical-align: middle;
+  margin-inline-end: 0.45em;
+  animation: pulse-dot 2.2s ease-in-out infinite;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  border-block-start: 1px solid var(--rule);
+}
+
+.faq-item {
+  border-block-end: 1px solid var(--rule-soft);
+}
+
+.faq-item__q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+  padding: var(--s4) var(--s2);
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  transition: color 0.14s var(--ease);
+}
+
+.faq-item__q::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item__q::after {
+  content: '+';
+  font-family: var(--font-mono);
+  font-size: var(--step-0);
+  color: var(--accent);
+  flex: none;
+  transition: transform 0.16s var(--ease);
+}
+
+.faq-item[open] .faq-item__q::after {
+  content: '\2212';
+}
+
+.faq-item__q:hover {
+  color: var(--accent);
+}
+
+.faq-item__a {
+  padding: 0 var(--s2) var(--s4);
+  font-size: var(--step-0);
+  line-height: 1.62;
+  color: var(--ink-2);
+  max-width: 62ch;
 }

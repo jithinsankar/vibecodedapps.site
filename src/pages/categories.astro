@@ -45,7 +45,7 @@ const structuredData = [
     <div class="index">
       {
         categories.map((category, index) => (
-          <a class="cat" href={`/category/${category.slug}`}>
+          <a class="cat" href={`/category/${category.slug}/`}>
             <span class="cat__num numeric">{String(index + 1).padStart(2, '0')}</span>
             <span class="cat__name">{category.name}</span>
             <span class="cat__preview mono">{(previews.get(category.name) ?? []).join(' · ')}</span>

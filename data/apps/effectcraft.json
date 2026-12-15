@@ -1,0 +1,30 @@
+{
+  "name": "EffectCraft",
+  "tagline": "Pure-Rust motion graphics and compositing clone of Adobe After Effects with JSON & MCP control",
+  "description": "An open-source motion graphics, keyframe animation, and compositing tool from the ArtCraft ecosystem. Written from scratch in Rust with composition timelines, effect controls, and custom video/audio encoders.\n\nIncludes a scriptable JSON control channel and MCP server so AI coding agents can construct and animate motion graphics compositions directly.",
+  "url": "https://github.com/storytold/effectcraft",
+  "repo": "https://github.com/storytold/effectcraft",
+  "category": "Media",
+  "replaces": [
+    {
+      "product": "Adobe After Effects",
+      "kind": "clone",
+      "note": "Pure-Rust compositing timelines and keyframe motion graphics with scriptable JSON/MCP control."
+    }
+  ],
+  "tags": ["after-effects", "artcraft", "motion-graphics", "rust", "mcp"],
+  "builtWith": ["Claude Code"],
+  "stack": ["Rust", "wgpu", "MCP"],
+  "maker": {
+    "name": "Brandon Thomas",
+    "handle": "storytold",
+    "url": "https://github.com/storytold",
+    "avatar": "https://github.com/storytold.png"
+  },
+  "status": "wip",
+  "pricing": "open-source",
+  "launchedAt": "2026-11-08",
+  "stars": 1900,
+  "featured": false,
+  "placeholder": false
+}

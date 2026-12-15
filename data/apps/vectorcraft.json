@@ -1,0 +1,30 @@
+{
+  "name": "VectorCraft",
+  "tagline": "Fast pure-Rust vector illustration clone of Adobe Illustrator with exact curve booleans and SIMD rendering",
+  "description": "Part of the ArtCraft suite, VectorCraft is a clean-room open-source vector editor built in pure Rust with multi-threaded SIMD rendering, exact bezier curve boolean operations, and native SVG, PDF, and AI file support.\n\nDesigned as a fast, subscription-free Illustrator alternative that also supports programmatic editing via CLI and MCP.",
+  "url": "https://github.com/storytold/vectorcraft",
+  "repo": "https://github.com/storytold/vectorcraft",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Adobe Illustrator",
+      "kind": "clone",
+      "note": "Exact bezier booleans, SIMD rendering and native SVG/PDF/AI support in pure Rust."
+    }
+  ],
+  "tags": ["illustrator", "artcraft", "vector", "rust", "svg"],
+  "builtWith": ["Claude Code"],
+  "stack": ["Rust", "SIMD", "MCP"],
+  "maker": {
+    "name": "Brandon Thomas",
+    "handle": "storytold",
+    "url": "https://github.com/storytold",
+    "avatar": "https://github.com/storytold.png"
+  },
+  "status": "wip",
+  "pricing": "open-source",
+  "launchedAt": "2026-11-05",
+  "stars": 2100,
+  "featured": false,
+  "placeholder": false
+}

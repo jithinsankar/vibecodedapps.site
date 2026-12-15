@@ -1,0 +1,35 @@
+{
+  "name": "AFFiNE",
+  "tagline": "Local-first workspace combining markdown docs, infinite whiteboards and structured databases",
+  "description": "An open-source, privacy-first knowledge base that unifies the block-based documents of Notion, the local-first speed of Obsidian, and the spatial canvas of Miro in one workspace.\n\nKeep your notes stored locally on your machine with optional self-hosted sync, and switch any document into an edgeless whiteboard with a single click.",
+  "url": "https://affine.pro",
+  "repo": "https://github.com/toeverything/AFFiNE",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Obsidian",
+      "kind": "alternative",
+      "note": "Local-first knowledge base that pairs markdown docs with an infinite edgeless whiteboard."
+    },
+    {
+      "product": "Notion",
+      "kind": "alternative",
+      "note": "Open-source blocks and databases without cloud lock-in."
+    }
+  ],
+  "tags": ["obsidian", "notion", "local-first", "whiteboard", "notes"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "React", "Rust", "CRDT"],
+  "maker": {
+    "name": "ToEverything",
+    "handle": "toeverything",
+    "url": "https://github.com/toeverything",
+    "avatar": "https://github.com/toeverything.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-02-14",
+  "stars": 48500,
+  "featured": false,
+  "placeholder": false
+}

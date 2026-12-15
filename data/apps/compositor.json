@@ -1,9 +1,10 @@
 {
   "name": "Compositor",
-  "tagline": "Ultra-lightweight layer-based raster image editor designed to escape Adobe subscriptions",
-  "description": "A fast, lightweight layer-based image editor built as an antidote to Adobe's heavy Creative Cloud footprint. Features layers, selection tools, blend modes, adjustments, and instant export under 15MB.\n\nDesigned by Robbie Tilton and planned with GPT-6 Astra and Claude Code to prove that essential photo editing doesn't require a 6GB install or a monthly license.",
-  "url": "https://compositor.design",
+  "tagline": "Free vibecoded Photoshop clone — ultra-lightweight layer-based raster editor with no Adobe subscription",
+  "description": "A fast, lightweight layer-based photo editor built as a vibecoded Photoshop clone and antidote to Adobe's heavy Creative Cloud footprint. Features layers, masks, selection tools, blend modes, color adjustments, and instant export in a tiny under-15MB footprint.\n\nDesigned by Robbie Tilton and built with GPT-6 Astra and Claude Code to prove that essential Photoshop workflows don't require a 6GB install or a monthly Adobe license.",
+  "url": "https://github.com/robbietilton/compositor",
   "repo": "https://github.com/robbietilton/compositor",
+  "icon": "https://github.com/robbietilton.png?size=128",
   "category": "Design",
   "replaces": [
     {

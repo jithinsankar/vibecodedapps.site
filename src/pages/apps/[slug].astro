@@ -12,7 +12,7 @@ import {
   relatedApps,
   type AppView,
 } from '../../lib/apps';
-import { breadcrumbLd, softwareApplicationLd } from '../../lib/seo';
+import { breadcrumbLd, faqLd, softwareApplicationLd } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const apps = await getApps();
@@ -32,15 +32,15 @@ const paragraphs = (app.description ?? app.tagline)
   .map((paragraph) => paragraph.trim())
   .filter(Boolean);
 
-const statusLabel = { live: 'Live', beta: 'Beta', wip: 'Work in progress', archived: 'Archived' }[
-  app.status
-];
-const pricingLabel = { free: 'Free', freemium: 'Freemium', paid: 'Paid', 'open-source': 'Open source' }[
-  app.pricing
-];
+const statusLabel =
+  { live: 'Live', beta: 'Beta', wip: 'Work in progress', archived: 'Archived' }[app.status] ??
+  app.status;
+const pricingLabel =
+  { free: 'Free', freemium: 'Freemium', paid: 'Paid', 'open-source': 'Open source' }[app.pricing] ??
+  app.pricing;
 
 const facts = [
-  { label: 'Section', value: app.category, href: `/category/${categorySlug(app.category)}` },
+  { label: 'Section', value: app.category, href: `/category/${categorySlug(app.category)}/` },
   { label: 'Status', value: statusLabel },
   { label: 'Pricing', value: pricingLabel },
   { label: 'Launched', value: formatDate(app.launchedAt) },
@@ -51,15 +51,38 @@ const facts = [
 
 const editUrl = `${SITE.repo}/edit/main/data/apps/${app.slug}.json`;
 
-/*
- * The tagline is a full sentence, and pasting it into the title pushed these
- * pages to 90-110 characters, well past where search results truncate. The
- * replacement relationship is both shorter and closer to what someone types.
- */
 const primary = app.replacements[0];
+const pricePrefix = app.pricing === 'open-source' ? 'Free Open-Source' : app.pricing === 'free' ? 'Free' : pricingLabel;
 const title = primary
-  ? `${app.name} · ${primary.kindLabel} of ${primary.product}`
-  : app.name;
+  ? `${app.name} — ${pricePrefix} Vibecoded ${primary.product} ${primary.kindLabel}`
+  : `${app.name} — Vibecoded ${app.category} App`;
+
+const metaDescription = primary
+  ? `${app.name} is a ${pricingLabel.toLowerCase()} vibecoded ${primary.kindLabel.toLowerCase()} of ${primary.product} built with ${app.builtWith.join(', ')}. ${app.tagline}.`
+  : `${app.tagline}. Vibecoded with ${app.builtWith.join(', ')}.`;
+
+const appFaqs = [
+  ...(primary
+    ? [
+        {
+          question: `Is ${app.name} a free alternative to ${primary.product}?`,
+          answer: `${app.name} is listed as ${pricingLabel.toLowerCase()} (${statusLabel.toLowerCase()}) and serves as a ${primary.kindLabel.toLowerCase()} of ${primary.product}. ${primary.note ?? app.tagline}`,
+        },
+      ]
+    : []),
+  {
+    question: `How was ${app.name} vibecoded?`,
+    answer: `${app.name} was built using ${app.builtWith.join(', ')}${app.stack.length > 0 ? ` on a stack of ${app.stack.join(', ')}` : ''}.`,
+  },
+  ...(app.repo
+    ? [
+        {
+          question: `Is ${app.name} open source?`,
+          answer: `Yes, the source code for ${app.name} is publicly available on GitHub (${app.repo})${app.stars ? ` with ${app.stars.toLocaleString('en-US')} stars` : ''}.`,
+        },
+      ]
+    : []),
+];
 
 // Mirrors the visible breadcrumb below, so the two cannot drift apart.
 const structuredData = [
@@ -69,12 +92,13 @@ const structuredData = [
     { name: app.name, path: `/apps/${app.slug}/` },
   ]),
   softwareApplicationLd(app),
+  ...(appFaqs.length > 0 ? [faqLd(appFaqs)] : []),
 ];
 ---
 
 <BaseLayout
   title={title}
-  description={app.tagline}
+  description={metaDescription}
   image={app.screenshots?.[0] ?? app.icon}
   structuredData={structuredData}
 >
@@ -82,7 +106,7 @@ const structuredData = [
     <nav class="crumbs mono" aria-label="Breadcrumb">
       <a href="/">Index</a>
       <span aria-hidden="true">/</span>
-      <a href={`/category/${categorySlug(app.category)}`}>{app.category}</a>
+      <a href={`/category/${categorySlug(app.category)}/`}>{app.category}</a>
       <span aria-hidden="true">/</span>
       <span class="muted">{app.name}</span>
     </nav>
@@ -105,14 +129,14 @@ const structuredData = [
           <span class="badge badge--accent">{app.sponsorLabel}</span>
           <span>
             This is a paid placement and always carries a label. It does not change how organic
-            listings are ordered. <a href="/sponsor">How sponsorship works</a>
+            listings are ordered. <a href="/sponsor/">How sponsorship works</a>
           </span>
         </p>
       )
     }
 
     <header class="detail__head">
-      <AppTile name={app.name} initials={app.initials} icon={app.icon} size="lg" />
+      <AppTile name={app.name} initials={app.initials} icon={app.resolvedIcon} size="lg" />
 
       <div class="detail__id">
         <p class="eyebrow">
@@ -144,7 +168,7 @@ const structuredData = [
           <ul class="stands__list">
             {app.replacements.map((replacement) => (
               <li class="stands__item">
-                <a class="chip chip--accent" href={`/clone/${replacement.slug}`}>
+                <a class="chip chip--accent" href={`/clone/${replacement.slug}/`}>
                   {replacement.product} <span class="muted">{replacement.kindLabel}</span>
                 </a>
                 {replacement.note && <span class="small muted stands__note">{replacement.note}</span>}
@@ -203,6 +227,24 @@ const structuredData = [
             )
           }
         </section>
+
+        {
+          appFaqs.length > 0 && (
+            <section class="built">
+              <div class="head-rule">
+                <h2 class="head-rule__title">Quick answers</h2>
+              </div>
+              <div class="faq-list">
+                {appFaqs.map((item, i) => (
+                  <details class="faq-item" open={i === 0}>
+                    <summary class="faq-item__q">{item.question}</summary>
+                    <p class="faq-item__a">{item.answer}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )
+        }
       </article>
 
       <aside class="aside">
@@ -435,6 +477,11 @@ const structuredData = [
     flex-direction: column;
     gap: var(--s3);
     align-items: flex-start;
+    padding: var(--s5);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: var(--raised);
+    box-shadow: var(--shadow-card);
   }
 
   .facts {

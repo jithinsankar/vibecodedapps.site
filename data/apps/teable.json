@@ -1,0 +1,30 @@
+{
+  "name": "Teable",
+  "tagline": "Super-fast open-source Airtable alternative built on Postgres for million-row relational spreadsheets",
+  "description": "A real-time, no-code relational database disguised as a snappy spreadsheet. Switch seamlessly between grid, kanban, calendar, gallery, and form views over real PostgreSQL tables without hitting Airtable's record limits or per-seat pricing walls.\n\nSelf-host with Docker and connect AI agents or SQL queries straight to the underlying database.",
+  "url": "https://teable.io",
+  "repo": "https://github.com/teableio/teable",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Airtable",
+      "kind": "clone",
+      "note": "Spreadsheet-style relational database on real Postgres with instant views and zero row caps."
+    }
+  ],
+  "tags": ["airtable", "database", "spreadsheet", "postgres", "no-code"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Next.js", "NestJS", "PostgreSQL"],
+  "maker": {
+    "name": "Teable Team",
+    "handle": "teableio",
+    "url": "https://github.com/teableio",
+    "avatar": "https://github.com/teableio.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-06-02",
+  "stars": 16900,
+  "featured": false,
+  "placeholder": false
+}

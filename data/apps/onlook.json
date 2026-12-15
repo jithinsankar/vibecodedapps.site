@@ -1,0 +1,35 @@
+{
+  "name": "Onlook",
+  "tagline": "Open-source AI visual editor that lets you design live React & Tailwind apps like Webflow and Figma",
+  "description": "Often called 'Cursor for Designers', Onlook is a local-first visual editor that connects directly to your running React and Tailwind CSS codebase. Drag, style, tweak typography, and prompt AI changes visually while every edit writes clean, real JSX back to your files.\n\nReplaces throwaway Figma handoffs and locked-in Webflow exports with a two-way visual code canvas.",
+  "url": "https://onlook.com",
+  "repo": "https://github.com/onlook-dev/onlook",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Webflow",
+      "kind": "alternative",
+      "note": "Visual editing that writes clean React + Tailwind directly to your own git repo."
+    },
+    {
+      "product": "Figma",
+      "kind": "alternative",
+      "note": "Design directly in the real DOM instead of maintaining disconnected mockups."
+    }
+  ],
+  "tags": ["webflow", "figma", "visual-editor", "react", "tailwind"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["TypeScript", "Next.js", "React", "Tailwind CSS", "Electron"],
+  "maker": {
+    "name": "Onlook Team",
+    "handle": "onlook-dev",
+    "url": "https://github.com/onlook-dev",
+    "avatar": "https://github.com/onlook-dev.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-08-18",
+  "stars": 18200,
+  "featured": false,
+  "placeholder": false
+}

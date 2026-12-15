@@ -7,6 +7,7 @@ export const SITE_URL = 'https://vibecodedapps.vercel.app';
 
 export default defineConfig({
   site: SITE_URL,
+  trailingSlash: 'always',
   integrations: [
     sitemap({
       // The 404 page carries a noindex directive, so it must not be advertised.

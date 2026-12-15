@@ -1,0 +1,30 @@
+{
+  "name": "ProCraft",
+  "tagline": "Open-source Rust digital painting studio bringing a Procreate-like experience to Android, Windows and Linux",
+  "description": "A clean-room, pure-Rust raster painting studio with a custom GPU-accelerated renderer designed to bring Procreate's minimalist gestures and fluid brush feel beyond iPadOS.\n\nSupports pressure-sensitive brushes, importing native Procreate .brushset files, layers, clipping masks, blending modes, color adjustments, animation assist, and 3D painting—completely free and open source.",
+  "url": "https://github.com/bearcraft-studios/procraft",
+  "repo": "https://github.com/bearcraft-studios/procraft",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Procreate",
+      "kind": "clone",
+      "note": "Custom Rust GPU brush engine with .brushset import, layers and gestures on Android, Windows and Linux."
+    }
+  ],
+  "tags": ["procreate", "painting", "rust", "illustration", "brushes"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["Rust", "wgpu", "Android", "Linux", "Windows"],
+  "maker": {
+    "name": "BearCraft Studios",
+    "handle": "bearcraft-studios",
+    "url": "https://github.com/bearcraft-studios",
+    "avatar": "https://github.com/bearcraft-studios.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-10-12",
+  "stars": 1500,
+  "featured": true,
+  "placeholder": false
+}

@@ -9,9 +9,9 @@ export const SITE = {
   name: 'Vibecoded',
   domain: 'vibecodedapps.vercel.app',
   url: 'https://vibecodedapps.vercel.app',
-  title: 'Vibecoded: is there a vibecoded clone of it?',
+  title: 'Vibecoded — Free Vibecoded Clones of Photoshop, Premiere Pro, Logic Pro & More',
   description:
-    'An open-source directory of apps built with AI coding tools, organised by the product each one replaces. Every answer has a page.',
+    'Discover the best open-source and vibecoded apps built with AI coding tools — curated clones and free alternatives to Adobe Photoshop, Premiere Pro, Logic Pro, Figma, Notion, Miro and more.',
   locale: 'en',
   /** Open Graph wants language_TERRITORY, which is not what `locale` is for. */
   ogLocale: 'en_US',

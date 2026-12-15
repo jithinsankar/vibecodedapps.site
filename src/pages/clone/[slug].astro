@@ -42,15 +42,17 @@ const siblings = products
   .filter((other) => other.section === product.section && other.slug !== product.slug)
   .slice(0, 6);
 
+const year = new Date().getFullYear();
 const question = `Is there a vibecoded clone of ${product.name}?`;
+const topNames = product.apps.slice(0, 2).map((app) => app.name).join(' & ');
 
 const title = has
-  ? `Vibecoded clone of ${product.name}? Yes: ${product.count} ${product.count === 1 ? 'app' : 'apps'}`
-  : `Vibecoded clone of ${product.name}? Not yet`;
+  ? `Best Vibecoded ${product.name} Clone (${year}) — ${product.count} Free ${product.count === 1 ? 'Alternative' : 'Alternatives'}`
+  : `Vibecoded ${product.name} Clone? Not Yet — Build Spec`;
 
 const description = has
-  ? `Yes: ${product.count} vibecoded ${product.count === 1 ? 'alternative' : 'alternatives'} to ${product.name} (${product.vendor}). What each one does differently, who built it, and what it still cannot do.`
-  : `Not yet. Nobody in the vibecoded directory has replaced ${product.name}. Here is what a clone would have to get right, and how to submit one.`;
+  ? `Yes — try ${topNames}, ${product.count === 1 ? 'a free vibecoded alternative' : `${product.count} vibecoded alternatives`} to ${product.name} (${product.vendor}). Compare features, AI tools used, and open-source repos.`
+  : `Not yet. Nobody in the Vibecoded directory has shipped a ${product.name} clone yet. See what a replacement must get right and submit yours.`;
 
 const answerText = has
   ? `Yes. ${product.apps.length} ${product.apps.length === 1 ? 'app' : 'apps'} in the directory ${product.apps.length === 1 ? 'replaces' : 'replace'} ${product.name}: ${product.apps
@@ -65,29 +67,31 @@ const closest = has
       .filter((app) => app.category === product.section && app.replacements.length > 0)
       .slice(0, 3);
 
+const faqs = [
+  { question, answer: answerText },
+  {
+    question: `What would a vibecoded ${product.name} clone have to get right?`,
+    answer: product.gap,
+  },
+  ...(has
+    ? [
+        {
+          question: `Which vibecoded apps replace ${product.name}?`,
+          answer: product.apps
+            .map((app) => `${app.name}: ${app.tagline}. ${noteFor(app, product.slug) ?? ''}`.trim())
+            .join(' '),
+        },
+      ]
+    : []),
+];
+
 const structuredData = [
   breadcrumbLd([
     { name: 'Index', path: '/' },
     { name: 'Replacements', path: '/clones/' },
     { name: product.name, path: `/clone/${product.slug}/` },
   ]),
-  faqLd([
-    { question, answer: answerText },
-    {
-      question: `What would a vibecoded ${product.name} clone have to get right?`,
-      answer: product.gap,
-    },
-    ...(has
-      ? [
-          {
-            question: `Which vibecoded apps replace ${product.name}?`,
-            answer: product.apps
-              .map((app) => `${app.name}: ${app.tagline}. ${noteFor(app, product.slug) ?? ''}`.trim())
-              .join(' '),
-          },
-        ]
-      : []),
-  ]),
+  faqLd(faqs),
   ...(has
     ? [
         itemListLd(
@@ -100,20 +104,23 @@ const structuredData = [
 ---
 
 <BaseLayout title={title} description={description} structuredData={structuredData}>
-  <div class="container container--narrow">
+  <div class="container container--clone">
     <nav class="crumbs mono" aria-label="Breadcrumb">
       <a href="/">Index</a>
       <span aria-hidden="true">/</span>
-      <a href="/clones">Replacements</a>
+      <a href="/clones/">Replacements</a>
       <span aria-hidden="true">/</span>
       <span class="muted">{product.name}</span>
     </nav>
 
     <header class="head">
-      <p class="eyebrow ink-soft">
-        {product.section} · {product.vendor} ·{' '}
-        {has ? `${product.count} ${product.count === 1 ? 'listing' : 'listings'}` : 'no listings yet'}
-      </p>
+      <div class="head__brand">
+        <img class="prod-icon prod-icon--lg" src={product.icon} alt="" width="36" height="36" />
+        <p class="eyebrow ink-soft">
+          {product.section} · {product.vendor} ·{' '}
+          {has ? `${product.count} ${product.count === 1 ? 'listing' : 'listings'}` : 'no listings yet'}
+        </p>
+      </div>
       <h1 class="ink-soft">{question}</h1>
 
       <p class="verdict ink-soft" data-answer={has ? 'yes' : 'no'}>
@@ -196,7 +203,7 @@ const structuredData = [
               replaces and a maintainer will review it.
             </p>
             <div class="btn-row">
-              <a class="btn" href={`/submit?product=${product.slug}`}>
+              <a class="btn" href={`/submit/?product=${product.slug}`}>
                 Submit {/^[aeiou]/i.test(product.name) ? 'an' : 'a'} {product.name} alternative{' '}
                 <Icon name="arrow-right" size={14} />
               </a>
@@ -208,15 +215,30 @@ const structuredData = [
 
     <section class="section">
       <div class="head-rule">
+        <h2 class="head-rule__title">FAQ</h2>
+        <span class="head-rule__meta">{faqs.length} questions</span>
+      </div>
+      <div class="faq-list">
+        {faqs.map((item, i) => (
+          <details class="faq-item" open={i === 0}>
+            <summary class="faq-item__q">{item.question}</summary>
+            <p class="faq-item__a">{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="head-rule">
         <h2 class="head-rule__title">More in {product.section}</h2>
         <span class="head-rule__meta">
-          <a href={`/category/${categorySlug(product.section)}`}>See the section</a>
+          <a href={`/category/${categorySlug(product.section)}/`}>See the section</a>
         </span>
       </div>
       <div class="cluster">
         {
           siblings.map((other) => (
-            <a class="chip" href={`/clone/${other.slug}`}>
+            <a class="chip" href={`/clone/${other.slug}/`}>
               {other.name}{' '}
               <span class={other.count > 0 ? 'chip__yes' : 'muted'}>
                 {other.count > 0 ? `${other.count} ✓` : 'not yet'}
@@ -234,6 +256,23 @@ const structuredData = [
 </BaseLayout>
 
 <style>
+  .container--clone {
+    max-width: 960px;
+  }
+
+  .head .lede a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25em;
+    white-space: nowrap;
+  }
+
+  .head__brand {
+    display: flex;
+    align-items: center;
+    gap: var(--s3);
+  }
+
   .crumbs {
     display: flex;
     flex-wrap: wrap;
@@ -269,6 +308,15 @@ const structuredData = [
     align-items: baseline;
     gap: var(--s3);
     font-size: var(--step-1);
+    padding: var(--s4) var(--s5);
+    border: 1px solid var(--ink);
+    background: var(--raised);
+    box-shadow: var(--shadow-hard);
+  }
+
+  .verdict[data-answer='yes'] {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-accent);
   }
 
   .verdict__mark {
@@ -306,6 +354,7 @@ const structuredData = [
     padding: var(--s6) var(--s5);
     border: 1px solid var(--ink);
     background: var(--accent-soft);
+    box-shadow: var(--shadow-hard);
   }
 
   .callout h2 {

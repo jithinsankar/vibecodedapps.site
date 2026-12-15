@@ -1,0 +1,30 @@
+{
+  "name": "Rybbit",
+  "tagline": "Cookieless, open-source web and product analytics with funnels, session replay and live maps",
+  "description": "A modern, privacy-first alternative to Google Analytics that ships with a tiny script, zero cookie consent banners, real-time visitor maps, conversion funnels, Web Vitals, and session replay.\n\nSelf-host in minutes with Docker on PostgreSQL and ClickHouse, or query your analytics data directly through MCP with AI coding agents.",
+  "url": "https://rybbit.com",
+  "repo": "https://github.com/rybbit-io/rybbit",
+  "category": "Marketing",
+  "replaces": [
+    {
+      "product": "Google Analytics",
+      "kind": "alternative",
+      "note": "Cookieless real-time web analytics, funnels and session replay you can self-host in minutes."
+    }
+  ],
+  "tags": ["analytics", "privacy", "google-analytics", "clickhouse", "self-hosted"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["TypeScript", "Next.js", "ClickHouse", "PostgreSQL", "Docker"],
+  "maker": {
+    "name": "Rybbit Team",
+    "handle": "rybbit-io",
+    "url": "https://github.com/rybbit-io",
+    "avatar": "https://github.com/rybbit-io.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-07-08",
+  "stars": 8400,
+  "featured": false,
+  "placeholder": false
+}

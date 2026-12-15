@@ -51,7 +51,7 @@ const structuredData = [
     <nav class="crumbs mono" aria-label="Breadcrumb">
       <a href="/">Index</a>
       <span aria-hidden="true">/</span>
-      <a href="/categories">Sections</a>
+      <a href="/categories/">Sections</a>
       <span aria-hidden="true">/</span>
       <span class="muted">{name}</span>
     </nav>
@@ -75,14 +75,14 @@ const structuredData = [
       <div class="cluster">
         {
           siblings.map((category) => (
-            <a class="chip" href={`/category/${category.slug}`}>
+            <a class="chip" href={`/category/${category.slug}/`}>
               {category.name} <span class="muted numeric">{pad(category.count)}</span>
             </a>
           ))
         }
       </div>
       <p class="btn-row" style="margin-block-start: var(--s5)">
-        <a class="btn btn--ghost btn--sm" href={`/submit?section=${encodeURIComponent(name)}`}>
+        <a class="btn btn--ghost btn--sm" href={`/submit/?section=${encodeURIComponent(name)}`}>
           Add to {name} <Icon name="arrow-right" size={12} />
         </a>
       </p>

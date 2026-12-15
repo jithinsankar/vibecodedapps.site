@@ -96,14 +96,17 @@ const structuredData = [
                 {list.map((product) => (
                   <a
                     class="prod"
-                    href={`/clone/${product.slug}`}
+                    href={`/clone/${product.slug}/`}
                     data-product
                     data-covered={product.count > 0 ? 'true' : 'false'}
                     data-search={[product.name, product.vendor, ...product.aliases]
                       .join(' ')
                       .toLowerCase()}
                   >
-                    <span class="prod__name">{product.name}</span>
+                    <span class="prod__name-wrap">
+                      <img class="prod-icon prod-icon--md" src={product.icon} alt="" width="22" height="22" loading="lazy" />
+                      <span class="prod__name">{product.name}</span>
+                    </span>
                     <span class="prod__vendor mono">{product.vendor}</span>
                     <span class="prod__apps mono">
                       {product.count > 0
@@ -138,8 +141,8 @@ const structuredData = [
         absent, open an issue and it gets added, including when nothing replaces it yet.
       </p>
       <div class="btn-row">
-        <a class="btn btn--ghost" href="/submit">Submit an app <Icon name="arrow-right" size={14} /></a>
-        <a class="btn btn--ghost" href="/about">How the directory works</a>
+        <a class="btn btn--ghost" href="/submit/">Submit an app <Icon name="arrow-right" size={14} /></a>
+        <a class="btn btn--ghost" href="/about/">How the directory works</a>
       </div>
     </section>
   </div>
@@ -253,6 +256,13 @@ const structuredData = [
   .prod:focus-visible .prod__apps,
   .prod:focus-visible .prod__state {
     color: color-mix(in oklab, var(--paper) 72%, transparent);
+  }
+
+  .prod__name-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s3);
+    min-width: 0;
   }
 
   .prod__name {

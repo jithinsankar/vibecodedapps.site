@@ -1,31 +1,30 @@
 {
-  "name": "Jotion",
-  "tagline": "Connected workspace for wiki, docs, and notes with real-time sync",
-  "description": "A full-stack Notion clone built with Next.js 14 and Convex, featuring real-time document editing, nested page trees, cover photos, file uploads via EdgeStore, and instant publishing.\n\nVibecoded with Cursor and Claude to test how closely a solo developer could match Notion's core UX in a weekend sprint.",
-  "url": "https://notion-clone-lemon-ten.vercel.app",
-  "repo": "https://github.com/AntonioErdeljac/notion-clone-tutorial",
-  "icon": "https://raw.githubusercontent.com/AntonioErdeljac/notion-clone-tutorial/master/public/logo.svg",
+  "name": "AppFlowy",
+  "tagline": "Open-source Notion alternative with local-first docs, wikis, kanban boards and AI",
+  "description": "A fast, privacy-first workspace built in Flutter and Rust as a free open-source alternative to Notion. Create nested pages, structured databases, kanban boards, and calendars while keeping 100% ownership of your data.\n\nSupports local-first offline editing, self-hosted sync, and pluggable AI models without vendor lock-in.",
+  "url": "https://appflowy.io",
+  "repo": "https://github.com/AppFlowy-IO/AppFlowy",
   "category": "Productivity",
   "replaces": [
     {
       "product": "Notion",
-      "kind": "clone",
-      "note": "Replicates Notion's nested document trees and block editor without the subscription."
+      "kind": "alternative",
+      "note": "Fast native Rust + Flutter workspace with nested docs, databases and full data ownership."
     }
   ],
-  "tags": ["notion", "workspace", "notes", "convex", "realtime"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["Next.js 14", "React", "Convex", "Tailwind CSS", "Clerk"],
+  "tags": ["notion", "workspace", "notes", "rust", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["Rust", "Flutter", "TypeScript", "PostgreSQL"],
   "maker": {
-    "name": "Antonio Erdeljac",
-    "handle": "AntonioErdeljac",
-    "url": "https://github.com/AntonioErdeljac",
-    "avatar": "https://github.com/AntonioErdeljac.png"
+    "name": "AppFlowy",
+    "handle": "AppFlowy-IO",
+    "url": "https://github.com/AppFlowy-IO",
+    "avatar": "https://github.com/AppFlowy-IO.png"
   },
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2025-11-14",
-  "stars": 1840,
-  "featured": true,
+  "stars": 62500,
+  "featured": false,
   "placeholder": false
 }

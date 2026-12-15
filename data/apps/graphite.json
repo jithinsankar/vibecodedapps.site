@@ -1,0 +1,35 @@
+{
+  "name": "Graphite",
+  "tagline": "Procedural vector and raster graphics editor powered by Rust and WebAssembly in the browser",
+  "description": "A free, open-source 2D vector and raster design suite that merges a familiar Adobe Illustrator layer stack with a non-destructive node-based procedural graphics engine. Every shape, filter, and effect stays editable in real time.\n\nCompiled to WebAssembly from Rust so it launches instantly in the browser with no install, no Adobe Creative Cloud account, and an Apache-2.0 license.",
+  "url": "https://graphite.art",
+  "repo": "https://github.com/GraphiteEditor/Graphite",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Adobe Illustrator",
+      "kind": "alternative",
+      "note": "Non-destructive vector pen tools and procedural node graph running natively via Rust + WASM."
+    },
+    {
+      "product": "Adobe Photoshop",
+      "kind": "alternative",
+      "note": "Combines raster layers and live adjustment nodes without a monthly Adobe subscription."
+    }
+  ],
+  "tags": ["illustrator", "vector", "photoshop", "rust", "wasm"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["Rust", "WebAssembly", "TypeScript", "Svelte"],
+  "maker": {
+    "name": "Graphite Labs",
+    "handle": "GraphiteEditor",
+    "url": "https://github.com/GraphiteEditor",
+    "avatar": "https://github.com/GraphiteEditor.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-04-22",
+  "stars": 11500,
+  "featured": false,
+  "placeholder": false
+}

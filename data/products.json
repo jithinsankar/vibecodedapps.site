@@ -518,5 +518,35 @@
     "summary": "The Windows tool people reach for when a disc or disc image has to give up its files.",
     "gap": "Format breadth is the whole product, and it has to read the damaged discs too. A clone that only opens clean ISOs is a file manager with extra steps.",
     "aliases": ["isobuster", "disc image", "iso extractor", "cue bin", "disc recovery", "optical media"]
+  },
+  {
+    "name": "CapCut",
+    "slug": "capcut",
+    "vendor": "ByteDance",
+    "section": "Media",
+    "homepage": "https://www.capcut.com",
+    "summary": "Fast timeline video editor for short-form clips, captions and social cuts.",
+    "gap": "Zero-friction browser editing with local export and no watermarks. Creators leave when basic cuts get pushed behind a paywall.",
+    "aliases": ["capcut", "short form video", "tiktok editor", "reels editor", "video editor"]
+  },
+  {
+    "name": "Adobe After Effects",
+    "slug": "adobe-after-effects",
+    "vendor": "Adobe",
+    "section": "Media",
+    "homepage": "https://www.adobe.com/products/aftereffects.html",
+    "summary": "Motion graphics, compositing and keyframe animation for video.",
+    "gap": "Keyframe curves, expressions and reliable 60fps RAM previews. A browser clone has to nail the graph editor before adding effects.",
+    "aliases": ["after effects", "ae", "motion graphics", "compositing", "vfx", "keyframes"]
+  },
+  {
+    "name": "Airtable",
+    "slug": "airtable",
+    "vendor": "Airtable",
+    "section": "Productivity",
+    "homepage": "https://www.airtable.com",
+    "summary": "Relational databases disguised as friendly spreadsheets with views and forms.",
+    "gap": "Instant switching between grid, kanban and calendar views over the same schema, without choking when a base hits tens of thousands of records.",
+    "aliases": ["airtable", "spreadsheet database", "no code database", "nocodb", "baserow"]
   }
 ]

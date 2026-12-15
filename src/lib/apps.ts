@@ -40,6 +40,8 @@ export type AppView = AppEntry['data'] & {
   outbound: string;
   /** Fallback monogram when there is no icon. */
   initials: string;
+  /** Resolved real icon URL (explicit icon, high-res domain favicon, or maker avatar). */
+  resolvedIcon: string;
   /** Bare hostname, shown on cards instead of the full URL. */
   host: string;
   /** Resolved replacements, canonicalised against data/products.json. */
@@ -78,6 +80,22 @@ export function hueFor(seed: string): number {
   return hash;
 }
 
+export function faviconFor(url: string, size = 128): string {
+  const host = hostname(url);
+  return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=${size}`;
+}
+
+export function resolveAppIcon(data: AppEntry['data']): string {
+  if (data.icon) return data.icon;
+  const host = hostname(data.url);
+  if (host === 'github.com' || host.endsWith('.vercel.app') || host.endsWith('.netlify.app')) {
+    if (data.maker.avatar) {
+      return data.maker.avatar.includes('?') ? data.maker.avatar : `${data.maker.avatar}?size=128`;
+    }
+  }
+  return faviconFor(data.url, 128);
+}
+
 export function toView(entry: AppEntry, now = new Date()): AppView {
   const data = entry.data;
   const sponsored = isSponsorshipActive(data.sponsor, now);
@@ -106,6 +124,7 @@ export function toView(entry: AppEntry, now = new Date()): AppView {
     sponsorLabel: sponsored ? (data.sponsor!.label ?? 'Sponsored') : null,
     outbound: sponsored && data.sponsor!.url ? data.sponsor!.url : data.url,
     initials: initials(data.name),
+    resolvedIcon: resolveAppIcon(data),
     host: hostname(data.url),
     replacements,
     replacementLabel: replacements.map((replacement) => replacement.product).join(', '),
@@ -170,6 +189,8 @@ export interface ProductView extends Product {
   alternatives: number;
   inspiredBy: number;
   apps: AppView[];
+  /** Real product favicon URL for visual recognition in pills, finder, and headers. */
+  icon: string;
 }
 
 export function productsWithCounts(apps: AppView[]): ProductView[] {
@@ -208,6 +229,7 @@ export function productsWithCounts(apps: AppView[]): ProductView[] {
         app.replacements.some((r) => r.slug === product.slug && r.kind === 'inspired-by'),
       ).length,
       apps: sorted,
+      icon: faviconFor(product.homepage, 64),
     };
   }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }
@@ -266,8 +288,10 @@ export function getStats(apps: AppView[]): {
   makers: number;
   incumbents: number;
   covered: number;
+  totalStars: number;
 } {
   const covered = new Set(apps.flatMap((app) => app.replacements.map((r) => r.slug))).size;
+  const totalStars = apps.reduce((sum, app) => sum + (app.stars ?? 0), 0);
 
   return {
     apps: apps.length,
@@ -276,6 +300,7 @@ export function getStats(apps: AppView[]): {
     makers: new Set(apps.map((app) => app.maker.handle ?? app.maker.name)).size,
     incumbents: PRODUCTS.length,
     covered,
+    totalStars,
   };
 }
 

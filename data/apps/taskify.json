@@ -1,35 +1,35 @@
 {
-  "name": "Taskify",
-  "tagline": "Kanban task management board with drag-and-drop lists and audit logs",
-  "description": "A clean Trello and Jira alternative featuring drag-and-drop card reordering, organization boards, Unsplash cover integration, activity audit logs, and Stripe subscription tiers.\n\nVibecoded with Next.js Server Actions and Prisma in a weekend experiment. Proved that full enterprise board mechanics don't require heavy single-page app frameworks.",
-  "url": "https://taskify-trello.vercel.app",
-  "repo": "https://github.com/AntonioErdeljac/next13-trello-clone",
+  "name": "Planka",
+  "tagline": "Real-time open-source Kanban board designed as a clean, fast Trello clone",
+  "description": "An elegant, real-time open-source project tracking board built to replace Trello without per-user SaaS pricing. Features smooth drag-and-drop cards, lists, labels, checklists, attachments, markdown descriptions, and instant multi-user updates.\n\nDeploy in minutes with Docker and own all your project boards.",
+  "url": "https://planka.app",
+  "repo": "https://github.com/plankanban/planka",
   "category": "Productivity",
   "replaces": [
     {
       "product": "Trello",
       "kind": "clone",
-      "note": "Visual drag-and-drop boards and list reordering with zero seat restrictions."
+      "note": "Smooth real-time drag-and-drop Kanban boards with unlimited users and self-hosting."
     },
     {
       "product": "Jira",
       "kind": "alternative",
-      "note": "Simple drag-and-drop boards without five configuration screens per ticket."
+      "note": "Visual lightweight task tracking without enterprise workflow complexity."
     }
   ],
-  "tags": ["jira", "trello", "kanban", "task-management", "drag-and-drop"],
-  "builtWith": ["Cursor", "v0"],
-  "stack": ["Next.js 14", "Server Actions", "Prisma", "MySQL", "Tailwind CSS"],
+  "tags": ["trello", "kanban", "project-management", "self-hosted", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["React", "Redux", "Node.js", "PostgreSQL"],
   "maker": {
-    "name": "Antonio Erdeljac",
-    "handle": "AntonioErdeljac",
-    "url": "https://github.com/AntonioErdeljac",
-    "avatar": "https://github.com/AntonioErdeljac.png"
+    "name": "Planka Team",
+    "handle": "plankanban",
+    "url": "https://github.com/plankanban",
+    "avatar": "https://github.com/plankanban.png"
   },
   "status": "live",
   "pricing": "open-source",
-  "launchedAt": "2025-09-11",
-  "stars": 1720,
+  "launchedAt": "2025-09-25",
+  "stars": 9600,
   "featured": false,
   "placeholder": false
 }

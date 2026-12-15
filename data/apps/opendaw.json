@@ -1,0 +1,30 @@
+{
+  "name": "openDAW",
+  "tagline": "Browser-based open-source digital audio workstation with timeline, mixer, MIDI and automation",
+  "description": "A next-generation digital audio workstation that runs entirely client-side in your browser with zero sign-ups, zero tracking, and studio-grade audio routing. Features a multi-track arrangement timeline, virtual instruments, effects rack, MIDI sequencing, and automation curves.\n\nCreated by André Michelle and community contributors to bring real Logic Pro and Ableton-style music production to any machine with a web browser.",
+  "url": "https://opendaw.org",
+  "repo": "https://github.com/andremichelle/opendaw",
+  "category": "Media",
+  "replaces": [
+    {
+      "product": "Logic Pro",
+      "kind": "alternative",
+      "note": "Full browser-based DAW with timeline, mixer, MIDI and automation—no macOS lock-in or license fee."
+    }
+  ],
+  "tags": ["daw", "logic-pro", "music-production", "midi", "web-audio"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["TypeScript", "Web Audio API", "AudioWorklet", "Canvas"],
+  "maker": {
+    "name": "André Michelle",
+    "handle": "andremichelle",
+    "url": "https://github.com/andremichelle",
+    "avatar": "https://github.com/andremichelle.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-05-10",
+  "stars": 3800,
+  "featured": true,
+  "placeholder": false
+}

@@ -15,6 +15,7 @@ import {
   sortApps,
   toolsWithCounts,
 } from '../lib/apps';
+import { itemListLd } from '../lib/seo';
 
 const apps = await getApps();
 const spotlight = getSpotlight(apps).slice(0, 3);
@@ -24,6 +25,7 @@ const tools = toolsWithCounts(apps);
 const products = productsWithCounts(apps);
 
 const gaps = products.filter((product) => product.count === 0);
+const coveragePct = stats.incumbents > 0 ? Math.round((stats.covered / stats.incumbents) * 100) : 0;
 
 // Spotlight entries are lifted out of the index so nothing appears twice.
 const spotlightSlugs = new Set(spotlight.map((app) => app.slug));
@@ -37,31 +39,61 @@ const pad = (value: number) => String(value).padStart(3, '0');
 const editorsNote = SPONSORSHIP.enabled
   ? 'Paid placements are labelled'
   : 'Editor’s picks, no paid placements yet';
+
+const structuredData = [
+  itemListLd(
+    'Vibecoded apps directory',
+    sortApps(apps, 'newest').map((app) => ({ name: app.name, path: `/apps/${app.slug}/` })),
+    SITE.description,
+  ),
+];
 ---
 
-<BaseLayout>
+<BaseLayout structuredData={structuredData}>
   <div class="container" data-directory data-page-size={PAGE_SIZE}>
     <!-- Masthead ------------------------------------------------------------ -->
     <section class="hero">
-      <p class="eyebrow ink-soft">
-        Open directory · Vol. 1 · {new Date().toLocaleDateString('en-GB', {
+      <p class="hero__pill mono">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>Open Directory · Vol. 2 · Updated {new Date().toLocaleDateString('en-GB', {
           day: '2-digit',
           month: 'short',
           year: 'numeric',
-        })}
+        })}</span>
       </p>
 
       <ReplacementFinder products={products} />
 
-      <p class="hero__stats mono ink-soft">
-        <span>{pad(stats.apps)} listings</span>
-        <span aria-hidden="true">/</span>
-        <span>{pad(stats.incumbents)} products</span>
-        <span aria-hidden="true">/</span>
-        <span>{pad(stats.covered)} replaced</span>
-        <span aria-hidden="true">/</span>
-        <span>{pad(stats.tools)} AI tools</span>
-      </p>
+      <div class="bento-stats">
+        <div class="stat-card">
+          <span class="stat-card__icon"><Icon name="layers" size={16} /></span>
+          <div>
+            <p class="stat-card__value">{stats.apps}</p>
+            <p class="stat-card__label mono">Vibecoded apps</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__icon stat-card__icon--ok"><Icon name="check" size={16} /></span>
+          <div>
+            <p class="stat-card__value">{stats.covered}<span class="muted">/{stats.incumbents}</span></p>
+            <p class="stat-card__label mono">Replaced ({coveragePct}%)</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__icon stat-card__icon--star"><Icon name="star" size={16} /></span>
+          <div>
+            <p class="stat-card__value">{Math.round(stats.totalStars / 1000)}k+</p>
+            <p class="stat-card__label mono">GitHub stars</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__icon"><Icon name="zap" size={16} /></span>
+          <div>
+            <p class="stat-card__value">{stats.tools}</p>
+            <p class="stat-card__label mono">AI coding tools</p>
+          </div>
+        </div>
+      </div>
 
       <p class="lede">
         A curated index of apps that were vibecoded, organised by the software they replace. Every
@@ -101,13 +133,15 @@ const editorsNote = SPONSORSHIP.enabled
         <span class="eyebrow toolbar__legend">Filter</span>
 
         <div class="toolbar__group toolbar__group--grow">
-          <label class="label" for="q">Search the index</label>
+          <label class="label" for="q">
+            Search the index <kbd class="kbd-inline">/</kbd>
+          </label>
           <input
             id="q"
             class="input"
             type="search"
             name="q"
-            placeholder="Name, tool, tag or product…"
+            placeholder="Photoshop, Premiere Pro, Cursor, Rust…"
             autocomplete="off"
             spellcheck="false"
             data-search
@@ -170,10 +204,10 @@ const editorsNote = SPONSORSHIP.enabled
         </div>
       </div>
 
-      <div class="empty" data-empty hidden>
+        <div class="empty" data-empty hidden>
         <p class="lede">Nothing in the index matches that.</p>
         <p class="small muted">
-          Missing something you built? <a href="/submit">Add it to the directory</a>.
+          Missing something you built? <a href="/submit/">Add it to the directory</a>.
         </p>
       </div>
 
@@ -210,12 +244,14 @@ const editorsNote = SPONSORSHIP.enabled
       <div class="cluster">
         {
           gaps.slice(0, 14).map((product) => (
-            <a class="chip" href={`/clone/${product.slug}`}>
-              {product.name} <span class="muted">?</span>
+            <a class="chip" href={`/clone/${product.slug}/`}>
+              <img class="prod-icon" src={product.icon} alt="" width="16" height="16" loading="lazy" />
+              <span>{product.name}</span>
+              <span class="muted">?</span>
             </a>
           ))
         }
-        <a class="chip" href="/clones">
+        <a class="chip" href="/clones/">
           All {products.length} products <Icon name="arrow-right" size={11} />
         </a>
       </div>
@@ -231,7 +267,7 @@ const editorsNote = SPONSORSHIP.enabled
           and the index rebuilds itself.
         </p>
         <div class="btn-row">
-          <a class="btn" href="/submit">Submit an app <Icon name="arrow-right" size={14} /></a>
+          <a class="btn" href="/submit/">Submit an app <Icon name="arrow-right" size={14} /></a>
           <a class="btn btn--ghost" href={SITE.repo} target="_blank" rel="noopener noreferrer">
             <Icon name="github" size={13} /> Star the repo
           </a>
@@ -246,7 +282,7 @@ const editorsNote = SPONSORSHIP.enabled
             <p class="muted">
               Placements are labelled, expire on their own, and never outrank the index.
             </p>
-            <a class="btn btn--ghost" href="/sponsor">
+            <a class="btn btn--ghost" href="/sponsor/">
               See placement options <Icon name="arrow-right" size={14} />
             </a>
           </div>
@@ -258,7 +294,7 @@ const editorsNote = SPONSORSHIP.enabled
               MIT-licensed, built as static files, and readable in one sitting. Fork it and run a
               version for your own niche.
             </p>
-            <a class="btn btn--ghost" href="/about">
+            <a class="btn btn--ghost" href="/about/">
               How it works <Icon name="arrow-right" size={14} />
             </a>
           </div>
@@ -272,20 +308,79 @@ const editorsNote = SPONSORSHIP.enabled
   .hero {
     display: flex;
     flex-direction: column;
-    gap: var(--s4);
-    padding-block-end: var(--s6);
+    gap: var(--s5);
+    padding-block-end: var(--s5);
   }
 
-  .hero__stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.6em;
+  .hero__pill {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.34rem 0.8rem;
+    border-radius: var(--r-pill);
+    border: 1px solid rgba(255, 84, 38, 0.32);
+    background: var(--accent-soft);
+    color: var(--ink);
     font-size: var(--step--2);
-    letter-spacing: var(--tracking-mono);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .bento-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    gap: var(--s3);
+    margin-block-start: var(--s2);
+  }
+
+  .stat-card {
+    display: flex;
+    align-items: center;
+    gap: var(--s3);
+    padding: var(--s4);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: var(--raised);
+    box-shadow: var(--shadow-card);
+  }
+
+  .stat-card__icon {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: var(--r);
+    background: var(--accent-soft);
+    color: var(--accent-2);
+    flex: none;
+  }
+
+  .stat-card__icon--ok {
+    background: var(--ok-soft);
+    color: var(--ok);
+  }
+
+  .stat-card__icon--star {
+    background: rgba(251, 191, 36, 0.14);
+    color: var(--star);
+  }
+
+  .stat-card__value {
+    font-family: var(--font-sans);
+    font-size: var(--step-2);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  .stat-card__label {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--ink-3);
-    padding-block-start: var(--s3);
-    border-block-start: 1px solid var(--rule);
+    margin-block-start: 0.15rem;
   }
 
   .toolbar__group--grow {
@@ -306,16 +401,28 @@ const editorsNote = SPONSORSHIP.enabled
 
   .toolbar {
     position: sticky;
-    inset-block-start: 62px;
+    inset-block-start: 66px;
     z-index: 10;
     display: flex;
     flex-wrap: wrap;
     align-items: end;
     gap: var(--s3) var(--s5);
-    padding-block: var(--s3);
-    margin-block-end: var(--s2);
-    background: var(--paper);
-    border-block-end: 1px solid var(--rule);
+    padding: var(--s4) var(--s5);
+    margin-block-end: var(--s4);
+    background: color-mix(in oklab, var(--raised) 88%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-card);
+  }
+
+  .index {
+    background: var(--raised);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
   }
 
   .toolbar__legend {
@@ -337,8 +444,9 @@ const editorsNote = SPONSORSHIP.enabled
     display: grid;
     grid-template-columns: var(--row-grid);
     column-gap: var(--s4);
-    padding: 0 var(--s3) var(--s2) calc(var(--s3) + 9px);
-    border-block-end: 1px solid var(--ink);
+    padding: var(--s3) var(--s3) var(--s3) calc(var(--s3) + 9px);
+    background: var(--sunken);
+    border-block-end: 1px solid var(--rule);
     font-family: var(--font-mono);
     font-size: var(--step--2);
     letter-spacing: var(--tracking-mono);
@@ -368,7 +476,17 @@ const editorsNote = SPONSORSHIP.enabled
     display: grid;
     gap: 0;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
-    border: 1px solid var(--ink);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    overflow: hidden;
+    background: var(--raised);
+    box-shadow: var(--shadow-card);
+  }
+
+  .kbd-inline {
+    margin-inline-start: 0.35em;
+    font-size: 0.9em;
+    padding: 0.02em 0.35em;
   }
 
   .band__col {
@@ -380,7 +498,7 @@ const editorsNote = SPONSORSHIP.enabled
   }
 
   .band__col + .band__col {
-    border-inline-start: 1px solid var(--ink);
+    border-inline-start: 1px solid var(--rule);
   }
 
   .band__col h2 {

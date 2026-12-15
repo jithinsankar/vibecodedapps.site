@@ -58,14 +58,14 @@ const number = String(index + 1).padStart(3, '0');
   data-search={search}
   data-placeholder={app.placeholder ? 'true' : 'false'}
 >
-  <a class="row__hitbox" href={`/apps/${app.slug}`}>
+  <a class="row__hitbox" href={`/apps/${app.slug}/`}>
     <span class="visually-hidden">{app.name}, {app.tagline}</span>
   </a>
 
   <span class="row__num numeric" aria-hidden="true">{number}</span>
 
   <span class="row__tile">
-    <AppTile name={app.name} initials={app.initials} icon={app.icon} />
+    <AppTile name={app.name} initials={app.initials} icon={app.resolvedIcon} />
   </span>
 
   <div class="row__name">
@@ -147,30 +147,21 @@ const number = String(index + 1).padStart(3, '0');
   .row:hover::before,
   .row:focus-within::before {
     opacity: 1;
+    width: 5px;
   }
 
   .row:hover,
   .row:focus-within {
-    background: var(--ink);
-    color: var(--paper);
-  }
-
-  .row:hover .row__tagline,
-  .row:hover .row__replaces,
-  .row:hover .row__note,
-  .row:hover .row__cell,
-  .row:focus-within .row__tagline,
-  .row:focus-within .row__replaces,
-  .row:focus-within .row__note,
-  .row:focus-within .row__cell,
-  .row:focus-within .row__num {
-    color: color-mix(in oklab, var(--paper) 72%, transparent);
+    background: var(--raised-hover);
+    color: var(--ink);
   }
 
   .row:hover .row__go,
   .row:focus-within .row__go {
-    color: var(--paper);
-    border-color: color-mix(in oklab, var(--paper) 45%, transparent);
+    color: var(--accent-2);
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    transform: translate(2px, -2px);
   }
 
   .row--sponsored {
@@ -274,7 +265,8 @@ const number = String(index + 1).padStart(3, '0');
     display: inline-flex;
     align-items: center;
     gap: 0.3em;
-    color: var(--ink-3);
+    color: var(--star);
+    font-weight: 500;
     justify-self: end;
   }
 
@@ -290,7 +282,7 @@ const number = String(index + 1).padStart(3, '0');
     border-radius: var(--r);
     color: var(--ink-2);
     justify-self: end;
-    transition: color 0.14s var(--ease), border-color 0.14s var(--ease);
+    transition: color 0.14s var(--ease), border-color 0.14s var(--ease), transform 0.14s var(--ease);
   }
 
   @media (max-width: 900px) {

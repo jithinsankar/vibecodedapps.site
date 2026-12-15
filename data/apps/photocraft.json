@@ -1,0 +1,30 @@
+{
+  "name": "PhotoCraft",
+  "tagline": "Pure-Rust, MCP-enabled open-source Photoshop clone from the viral ArtCraft creative suite",
+  "description": "Part of Brandon Thomas's viral ArtCraft suite, PhotoCraft is a clean-room, pure-Rust raster image editor built to replace Adobe Photoshop without subscriptions or bloat. Supports layered PSD files, non-destructive adjustments, multithreaded rendering, and native desktop speed.\n\nEngineered with AI agents in mind: includes native CLI commands and Model Context Protocol (MCP) hooks so Claude Code or Cursor can edit images programmatically.",
+  "url": "https://getartcraft.com",
+  "repo": "https://github.com/storytold/photocraft",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Adobe Photoshop",
+      "kind": "clone",
+      "note": "Pure-Rust PSD layer editor with multithreaded rendering and native MCP automation for AI agents."
+    }
+  ],
+  "tags": ["photoshop", "artcraft", "rust", "mcp", "image-editor"],
+  "builtWith": ["Claude Code"],
+  "stack": ["Rust", "wgpu", "MCP"],
+  "maker": {
+    "name": "Brandon Thomas",
+    "handle": "storytold",
+    "url": "https://github.com/storytold",
+    "avatar": "https://github.com/storytold.png"
+  },
+  "status": "wip",
+  "pricing": "open-source",
+  "launchedAt": "2026-11-04",
+  "stars": 43700,
+  "featured": false,
+  "placeholder": false
+}

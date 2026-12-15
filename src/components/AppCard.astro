@@ -17,26 +17,43 @@ const { app } = Astro.props;
 
 <article class:list={['spot', { 'spot--sponsored': app.sponsored }]}>
 
-  <a class="spot__hitbox" href={`/apps/${app.slug}`}>
+  <a class="spot__hitbox" href={`/apps/${app.slug}/`}>
     <span class="visually-hidden">{app.name}, {app.tagline}</span>
   </a>
 
   <div class="spot__top">
-    <AppTile name={app.name} initials={app.initials} icon={app.icon} />
-    <div>
-      <h3 class="spot__name">{app.name}</h3>
+    <AppTile name={app.name} initials={app.initials} icon={app.resolvedIcon} />
+    <div class="spot__head-copy">
+      <div class="spot__title-row">
+        <h3 class="spot__name">{app.name}</h3>
+        {app.stars !== undefined && (
+          <span class="mono spot__stars">
+            <Icon name="star" size={12} />
+            {app.stars >= 1000 ? `${(app.stars / 1000).toFixed(1)}k` : app.stars}
+          </span>
+        )}
+      </div>
       <span class="spot__meta">
         <span class="mono muted small">{app.host}</span>
+        <span class="muted">·</span>
+        <span class="mono muted small">{app.category}</span>
         {app.placeholder && <span class="badge">Sample</span>}
       </span>
     </div>
   </div>
 
+  {!app.isOriginal && (
+    <div class="spot__replaces mono">
+      <Icon name="sparkle" size={12} />
+      <span>Replaces <strong>{app.replacementLabel}</strong></span>
+    </div>
+  )}
+
   <p class="spot__tagline">{app.tagline}</p>
 
   <div class="spot__foot">
     <span class="mono muted small">
-      {(app.sponsored ? app.sponsorLabel : 'Featured')} · {app.builtWith.join(', ')}
+      {app.builtWith.join(' · ')}
     </span>
     <a class="spot__visit mono" href={app.outbound} target="_blank" rel="noopener noreferrer">
       Visit <Icon name="arrow-up-right" size={13} />
@@ -50,38 +67,41 @@ const { app } = Astro.props;
     display: flex;
     flex-direction: column;
     gap: var(--s3);
-    padding: var(--s5) var(--s4) var(--s4);
-    border: 1px solid var(--ink);
-    border-radius: var(--r);
+    padding: var(--s5);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
     background: var(--raised);
-    transition: background-color 0.16s var(--ease), color 0.16s var(--ease);
+    box-shadow: var(--shadow-card);
+    overflow: hidden;
+    transition:
+      background-color 0.18s var(--ease),
+      border-color 0.18s var(--ease),
+      transform 0.18s var(--ease),
+      box-shadow 0.18s var(--ease);
   }
 
-  /* Coloured edge, like a printed card with a painted edge. */
   .spot::before {
     content: '';
     position: absolute;
     inset-block-start: 0;
     inset-inline: 0;
-    height: 4px;
-    background: var(--ink);
-  }
-
-  .spot--sponsored::before {
-    background: var(--accent);
+    height: 2px;
+    background: var(--accent-grad);
+    opacity: 0.7;
+    transition: opacity 0.18s var(--ease);
   }
 
   .spot:hover,
   .spot:focus-within {
-    background: var(--ink);
-    color: var(--paper);
+    background: var(--raised-hover);
+    border-color: rgba(255, 84, 38, 0.45);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
   }
 
-  .spot:hover .spot__tagline,
-  .spot:hover .muted,
-  .spot:focus-within .spot__tagline,
-  .spot:focus-within .muted {
-    color: color-mix(in oklab, var(--paper) 72%, transparent);
+  .spot:hover::before,
+  .spot:focus-within::before {
+    opacity: 1;
   }
 
   .spot__hitbox {
@@ -101,25 +121,74 @@ const { app } = Astro.props;
     gap: var(--s3);
   }
 
-  .spot__name {
-    font-size: var(--step-2);
-    letter-spacing: -0.018em;
+  .spot__head-copy {
+    min-width: 0;
+    flex: 1;
   }
 
-  /* Host and the sample marker sit together, and wrap together on a narrow card. */
+  .spot__title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s2);
+  }
+
+  .spot__name {
+    font-family: var(--font-sans);
+    font-size: var(--step-1);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
   .spot__meta {
     display: flex;
     align-items: center;
-    gap: var(--s2);
+    gap: 0.4rem;
     flex-wrap: wrap;
+    margin-block-start: 0.12rem;
+  }
+
+  .spot__stars {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25em;
+    padding: 0.16rem 0.48rem;
+    border-radius: var(--r-pill);
+    background: rgba(251, 191, 36, 0.12);
+    color: var(--star);
+    font-size: var(--step--2);
+    font-weight: 500;
+    flex: none;
+  }
+
+  .spot__replaces {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.24rem 0.62rem;
+    border: 1px solid rgba(255, 84, 38, 0.32);
+    background: var(--accent-soft);
+    border-radius: var(--r-pill);
+    font-size: var(--step--2);
+    color: var(--accent-2);
+  }
+
+  :global(:root[data-theme='light']) .spot__replaces {
+    color: var(--accent);
+  }
+
+  .spot__replaces strong {
+    font-weight: 600;
+    color: var(--ink);
   }
 
   .spot__tagline {
     font-size: var(--step--1);
-    line-height: 1.5;
+    line-height: 1.55;
     color: var(--ink-2);
     flex: 1;
-    transition: color 0.16s var(--ease);
   }
 
   .spot__foot {
@@ -128,7 +197,7 @@ const { app } = Astro.props;
     justify-content: space-between;
     gap: var(--s3);
     padding-block-start: var(--s3);
-    border-block-start: 1px solid var(--rule);
+    border-block-start: 1px solid var(--rule-soft);
   }
 
   .spot__visit {
@@ -136,15 +205,27 @@ const { app } = Astro.props;
     z-index: 2;
     display: inline-flex;
     align-items: center;
-    gap: 0.35em;
+    gap: 0.3em;
+    padding: 0.28rem 0.65rem;
+    border-radius: var(--r-pill);
+    border: 1px solid var(--rule);
+    background: var(--sunken);
+    color: var(--ink);
+    font-size: var(--step--2);
     text-decoration: none;
     flex: none;
+    transition: border-color 0.14s var(--ease), color 0.14s var(--ease), background-color 0.14s var(--ease);
   }
 
-  .spot__foot .mono {
+  .spot__visit:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-2);
+  }
+
+  .spot__foot > .mono {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    transition: color 0.16s var(--ease);
   }
 </style>

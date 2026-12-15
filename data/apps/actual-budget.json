@@ -1,0 +1,30 @@
+{
+  "name": "Actual Budget",
+  "tagline": "Local-first envelope budgeting app with instant sync, reports and zero subscription fees",
+  "description": "A super-fast, privacy-focused personal finance app built around the envelope budgeting method popularized by YNAB. Works offline-first with end-to-end encrypted sync, multi-device support, bank import rules, and clean net-worth reports.\n\nRun it locally or self-host on a tiny server without paying a recurring annual fee just to track your own budget.",
+  "url": "https://actualbudget.org",
+  "repo": "https://github.com/actualbudget/actual",
+  "category": "Finance",
+  "replaces": [
+    {
+      "product": "YNAB",
+      "kind": "clone",
+      "note": "True envelope-method budgeting with local-first speed and no $109/year subscription."
+    }
+  ],
+  "tags": ["ynab", "budgeting", "personal-finance", "local-first", "open-source"],
+  "builtWith": ["Claude Code", "GitHub Copilot"],
+  "stack": ["TypeScript", "React", "SQLite", "Node.js"],
+  "maker": {
+    "name": "Actual Community",
+    "handle": "actualbudget",
+    "url": "https://github.com/actualbudget",
+    "avatar": "https://github.com/actualbudget.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-04-02",
+  "stars": 17800,
+  "featured": false,
+  "placeholder": false
+}

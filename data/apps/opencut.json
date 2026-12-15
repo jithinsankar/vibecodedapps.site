@@ -1,0 +1,35 @@
+{
+  "name": "OpenCut",
+  "tagline": "Free, open-source, privacy-first timeline video editor built for the web without watermarks",
+  "description": "A fast, local-first multi-track video editor built as a free open-source alternative to Adobe Premiere Pro and CapCut. Trim, cut, layer audio and text, and export straight from your browser with no account, no cloud upload, and no subscription paywalls.\n\nBuilt in the open with TypeScript, Next.js, and a next-generation Rust core rewrite designed for native speed and AI agent workflows.",
+  "url": "https://opencut.app",
+  "repo": "https://github.com/OpenCut-app/OpenCut",
+  "category": "Media",
+  "replaces": [
+    {
+      "product": "Adobe Premiere Pro",
+      "kind": "alternative",
+      "note": "Instant browser-based multi-track timeline editing without Creative Cloud bloat or subscriptions."
+    },
+    {
+      "product": "CapCut",
+      "kind": "clone",
+      "note": "Local-first short-form and timeline editing with zero watermarks or forced cloud accounts."
+    }
+  ],
+  "tags": ["video-editor", "premiere-pro", "capcut", "timeline", "open-source"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["TypeScript", "Next.js", "React", "Rust", "WebCodecs"],
+  "maker": {
+    "name": "OpenCut Contributors",
+    "handle": "OpenCut-app",
+    "url": "https://github.com/OpenCut-app",
+    "avatar": "https://github.com/OpenCut-app.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-06-15",
+  "stars": 14200,
+  "featured": true,
+  "placeholder": false
+}
