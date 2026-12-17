@@ -1,0 +1,34 @@
+{
+  "name": "MaxGrowth AI Crawler Checker",
+  "tagline": "Check how 22 AI crawlers read your robots.txt and llms.txt without sign-up",
+  "description": "Paste any domain to audit how 22 AI search and training crawlers — including GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and Google-Extended — are allowed or blocked by your robots.txt, and check whether /llms.txt and sitemap endpoints are reachable.\n\nIncludes a companion zero-dependency MIT Python 3 CLI (ai-crawler-robots-audit) for CI pipelines and a free 6-engine AI Visibility Test at maxgrowth.ai/en/research/ai-visibility-test.html. Built with Claude Code and Codex.",
+  "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+  "repo": "https://github.com/Pocketaigc/ai-crawler-robots-audit",
+  "category": "Developer Tools",
+  "replaces": [],
+  "tags": [
+    "ai-search",
+    "geo",
+    "robots-txt",
+    "llms-txt",
+    "seo"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Codex"
+  ],
+  "stack": [
+    "HTML",
+    "JavaScript",
+    "Python"
+  ],
+  "maker": {
+    "name": "MaxGrowth.ai",
+    "handle": "Pocketaigc",
+    "url": "https://maxgrowth.ai/en/",
+    "avatar": "https://github.com/Pocketaigc.png"
+  },
+  "status": "live",
+  "pricing": "free",
+  "launchedAt": "2026-12-14"
+}
