@@ -36,13 +36,17 @@ const { toolName, apps, allTools } = Astro.props;
 const year = new Date().getFullYear();
 const totalStars = apps.reduce((sum, app) => sum + (app.stars ?? 0), 0);
 
-const title = `Best Apps Built with ${toolName} (${year}) — ${apps.length} Real Vibecoded Projects`;
-const description = `Explore ${apps.length} real open-source apps and software clones vibecoded with ${toolName} (${Math.round(totalStars / 1000)}k+ combined GitHub stars).`;
+const title = `Best Apps Built with ${toolName} (${year}) — ${apps.length} Vibe Coding Projects`;
+const description = `Discover ${apps.length} real open-source apps and software clones built with ${toolName} (${Math.round(totalStars / 1000)}k+ GitHub stars). Real-world vibe coding showcase.`;
 
 const faqs = [
   {
-    question: `What real apps have been vibecoded with ${toolName}?`,
-    answer: `We index ${apps.length} shipped apps built with ${toolName}, including ${apps.slice(0, 5).map((a) => `${a.name} (${a.replacementLabel || a.category})`).join(', ')}.`,
+    question: `What real apps have been built with ${toolName} (vibe coding)?`,
+    answer: `We index ${apps.length} shipped open-source apps vibecoded with ${toolName} (${totalStars.toLocaleString('en-US')} combined GitHub stars), including ${apps.slice(0, 5).map((a) => `${a.name} (${a.replacementLabel || a.category})`).join(', ')}.`,
+  },
+  {
+    question: `Can you build production software clones using ${toolName}?`,
+    answer: `Yes — makers have used ${toolName} to build full desktop and web replacements across ${[...new Set(apps.map((a) => a.category))].join(', ')}.`,
   },
 ];
 
@@ -68,10 +72,10 @@ const structuredData = [
     </nav>
 
     <header class="hub-head">
-      <p class="eyebrow">AI Coding Tool · {apps.length} apps · {totalStars.toLocaleString('en-US')}★ total</p>
-      <h1>Apps vibecoded with {toolName}</h1>
+      <p class="eyebrow">Vibe Coding Showcase · {apps.length} apps · {totalStars.toLocaleString('en-US')}★ total</p>
+      <h1>Best apps built with {toolName}</h1>
       <p class="lede">
-        Real shipped clones and open-source software created with {toolName}, sorted by GitHub stars.
+        Real shipped open-source clones and vibe coding projects created with {toolName}, sorted by GitHub stars.
       </p>
     </header>
 

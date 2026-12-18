@@ -30,19 +30,19 @@ interface Props {
 const { vendor, allVendors } = Astro.props;
 const year = new Date().getFullYear();
 
-const title = `Best Vibecoded ${vendor.name} Alternatives (${year}) — ${vendor.apps.length} Free Open-Source Clones`;
-const description = `Replace ${vendor.name} software with ${vendor.apps.length} free, open-source vibecoded clones across ${vendor.products.length} ${vendor.name} products (${vendor.products.slice(0, 4).map((p) => p.name).join(', ')}).`;
+const title = `Open Source ${vendor.name} Suite (${year}) — ${vendor.apps.length} Free Vibecoded ${vendor.name} Alternatives`;
+const description = `Free open-source ${vendor.name} suite and vibecoded alternatives (${vendor.apps.length} apps across ${vendor.products.slice(0, 4).map((p) => p.name).join(', ')}). Escape ${vendor.name} subscriptions with real community-built clones.`;
 
 const faqs = [
   {
-    question: `Are there vibecoded alternatives to ${vendor.name} software?`,
+    question: `Is there a free open-source ${vendor.name} suite alternative?`,
     answer:
       vendor.apps.length > 0
-        ? `Yes — we track ${vendor.apps.length} vibecoded and open-source alternatives covering ${vendor.coveredCount} of ${vendor.products.length} ${vendor.name} products, including ${vendor.apps.slice(0, 4).map((a) => a.name).join(', ')}.`
+        ? `Yes — we track ${vendor.apps.length} free, open-source and vibecoded ${vendor.name} alternatives covering ${vendor.coveredCount} of ${vendor.products.length} ${vendor.name} products, including ${vendor.apps.slice(0, 5).map((a) => a.name).join(', ')}.`
         : `We currently track ${vendor.products.length} ${vendor.name} products waiting for open-source vibecoded replacements.`,
   },
   {
-    question: `Which ${vendor.name} products have free clones right now?`,
+    question: `Which ${vendor.name} products have free open-source clones right now?`,
     answer:
       vendor.coveredCount > 0
         ? vendor.products
@@ -79,7 +79,7 @@ const structuredData = [
 
     <header class="hub-head">
       <p class="eyebrow">Vendor Suite · {vendor.coveredCount} of {vendor.products.length} products replaced</p>
-      <h1>Vibecoded {vendor.name} alternatives</h1>
+      <h1>Open-Source {vendor.name} Suite &amp; Alternatives</h1>
       <p class="lede">
         Every free, open-source and vibecoded replacement for {vendor.name} software — escape
         subscriptions across {vendor.products.map((p) => p.name).join(', ')}.

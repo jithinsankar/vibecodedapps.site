@@ -53,12 +53,12 @@ const question = `Is there a vibecoded clone of ${product.name}?`;
 const topNames = product.apps.slice(0, 2).map((app) => app.name).join(' & ');
 
 const title = has
-  ? `Best Vibecoded ${product.name} Clone (${year}) — ${product.count} Free ${product.count === 1 ? 'Alternative' : 'Alternatives'}`
-  : `Vibecoded ${product.name} Clone? Not Yet — Build Spec`;
+  ? `Best Free & Open-Source ${product.name} Alternative (${year}) — ${product.count} Vibecoded ${product.count === 1 ? 'Clone' : 'Clones'}`
+  : `Free Open-Source ${product.name} Alternative? Not Yet — Build Spec`;
 
 const description = has
-  ? `Yes — try ${topNames}, ${product.count === 1 ? 'a free vibecoded alternative' : `${product.count} vibecoded alternatives`} to ${product.name} (${product.vendor}). Compare features, AI tools used, and open-source repos.`
-  : `Not yet. Nobody in the Vibecoded directory has shipped a ${product.name} clone yet. See what a replacement must get right and submit yours.`;
+  ? `Looking for a free, open-source ${product.name} alternative? Try ${topNames} — ${product.count === 1 ? 'a vibecoded clone' : `${product.count} vibecoded clones`} built with AI coding tools. Compare features, Windows/Mac/Web support, and GitHub repos.`
+  : `Not yet. Nobody in the Vibecoded directory has shipped a free open-source ${product.name} clone yet. See what a replacement must get right and submit yours.`;
 
 const answerText = has
   ? `Yes. ${product.apps.length} ${product.apps.length === 1 ? 'app' : 'apps'} in the directory ${product.apps.length === 1 ? 'replaces' : 'replace'} ${product.name}: ${product.apps
@@ -75,20 +75,20 @@ const closest = has
 
 const faqs = [
   { question, answer: answerText },
-  {
-    question: `What would a vibecoded ${product.name} clone have to get right?`,
-    answer: product.gap,
-  },
   ...(has
     ? [
         {
-          question: `Which vibecoded apps replace ${product.name}?`,
+          question: `What is the best free open-source alternative to ${product.name} (Windows, macOS, Linux & Web)?`,
           answer: product.apps
             .map((app) => `${app.name}: ${app.tagline}. ${noteFor(app, product.slug) ?? ''}`.trim())
             .join(' '),
         },
       ]
     : []),
+  {
+    question: `What would a vibecoded ${product.name} clone have to get right?`,
+    answer: product.gap,
+  },
 ];
 
 const structuredData = [

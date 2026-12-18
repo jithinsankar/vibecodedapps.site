@@ -9,9 +9,9 @@ export const SITE = {
   name: 'Vibecoded',
   domain: 'vibecodedapps.site',
   url: 'https://vibecodedapps.site',
-  title: 'Vibecoded — Free Vibecoded Clones of Photoshop, Premiere Pro, Logic Pro & More',
+  title: 'Vibecoded — Free Open-Source Adobe, Procreate & Logic Pro Alternatives (Vibe Coding Directory)',
   description:
-    'Discover the best open-source and vibecoded apps built with AI coding tools — curated clones and free alternatives to Adobe Photoshop, Premiere Pro, Logic Pro, Figma, Notion, Miro and more.',
+    'Discover the best open-source apps built with vibe coding tools like Claude Code and Cursor — free alternatives to the Adobe suite, Photoshop, Premiere Pro, Procreate, Logic Pro, OpenAI Skydive and more.',
   locale: 'en',
   /** Open Graph wants language_TERRITORY, which is not what `locale` is for. */
   ogLocale: 'en_US',
