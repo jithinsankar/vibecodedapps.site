@@ -7,8 +7,8 @@
 
 export const SITE = {
   name: 'Vibecoded',
-  domain: 'vibecodedapps.vercel.app',
-  url: 'https://vibecodedapps.vercel.app',
+  domain: 'vibecodedapps.site',
+  url: 'https://vibecodedapps.site',
   title: 'Vibecoded — Free Vibecoded Clones of Photoshop, Premiere Pro, Logic Pro & More',
   description:
     'Discover the best open-source and vibecoded apps built with AI coding tools — curated clones and free alternatives to Adobe Photoshop, Premiere Pro, Logic Pro, Figma, Notion, Miro and more.',

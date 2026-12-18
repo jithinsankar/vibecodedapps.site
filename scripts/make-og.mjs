@@ -85,7 +85,7 @@ function buildSvg({ apps, products, covered }) {
         )}</text>
 
   <text x="1116" y="542" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', monospace"
-        font-size="19" fill="#858594">vibecodedapps.vercel.app</text>
+        font-size="19" fill="#858594">vibecodedapps.site</text>
 </svg>`;
 }
 

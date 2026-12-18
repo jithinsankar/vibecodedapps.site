@@ -3,5 +3,18 @@
   "framework": "astro",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "vibecodedapps.vercel.app"
+        }
+      ],
+      "destination": "https://vibecodedapps.site/:path*",
+      "permanent": true
+    }
+  ]
 }
