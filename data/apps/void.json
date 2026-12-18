@@ -1,0 +1,30 @@
+{
+  "name": "Void",
+  "tagline": "Open-source Cursor alternative with inline AI diffs, checkpoints and full BYOK / local Ollama support",
+  "description": "The leading open-source alternative to Cursor, forked from VS Code so all your extensions, keybindings, and themes carry over immediately. Run inline AI edits, agentic multi-file refactors, and codebase search using Claude, OpenAI, Gemini, or 100% private local models via Ollama.\n\nZero telemetry, zero middleman proxy, and Apache-2.0 licensed.",
+  "url": "https://voideditor.com",
+  "repo": "https://github.com/voideditor/void",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Cursor",
+      "kind": "clone",
+      "note": "Open-source VS Code fork with inline AI diffs, agent mode and direct BYOK / Ollama model connections."
+    }
+  ],
+  "tags": ["cursor", "ai-ide", "code-editor", "ollama", "open-source"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["TypeScript", "Electron", "React"],
+  "maker": {
+    "name": "Void Team",
+    "handle": "voideditor",
+    "url": "https://github.com/voideditor",
+    "avatar": "https://github.com/voideditor.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-04-12",
+  "stars": 21500,
+  "featured": false,
+  "placeholder": false
+}

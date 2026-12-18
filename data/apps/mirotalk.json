@@ -1,0 +1,30 @@
+{
+  "name": "MiroTalk",
+  "tagline": "Free browser-based WebRTC video meetings with screen sharing, whiteboard and zero time limits",
+  "description": "An open-source, real-time WebRTC video conferencing platform built to replace Zoom without 40-minute call cutoffs, downloads, or required accounts. Features HD video, screen sharing, chat, file transfer, recording, and a collaborative whiteboard straight in the browser.",
+  "url": "https://p2p.mirotalk.com",
+  "repo": "https://github.com/miroslavpejic85/mirotalk",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Zoom",
+      "kind": "alternative",
+      "note": "Instant browser WebRTC video meetings and screen sharing with no 40-minute limit or install."
+    }
+  ],
+  "tags": ["zoom", "video-calls", "webrtc", "meetings", "open-source"],
+  "builtWith": ["GitHub Copilot", "Cursor"],
+  "stack": ["TypeScript", "Node.js", "WebRTC", "Docker"],
+  "maker": {
+    "name": "Miroslav Pejic",
+    "handle": "miroslavpejic85",
+    "url": "https://github.com/miroslavpejic85",
+    "avatar": "https://github.com/miroslavpejic85.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-19",
+  "stars": 3100,
+  "featured": false,
+  "placeholder": false
+}

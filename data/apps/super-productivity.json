@@ -1,0 +1,30 @@
+{
+  "name": "Super Productivity",
+  "tagline": "Open-source keyboard-first task manager, timebox planner and Pomodoro tracker replacing Todoist",
+  "description": "A fast, local-first to-do list, daily planner, and time tracker built for developers and makers. Integrates directly with GitHub, Jira, and GitLab issues while keeping all your tasks offline-first with optional WebDAV/Dropbox sync.\n\nCompletely free and open source across macOS, Windows, Linux, Android, and Web.",
+  "url": "https://super-productivity.com",
+  "repo": "https://github.com/johannesjo/super-productivity",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Todoist",
+      "kind": "alternative",
+      "note": "Local-first keyboard task capture, timeboxing and Pomodoro timers with zero subscription."
+    }
+  ],
+  "tags": ["todoist", "tasks", "pomodoro", "local-first", "open-source"],
+  "builtWith": ["GitHub Copilot", "Cursor"],
+  "stack": ["TypeScript", "Electron", "Docker"],
+  "maker": {
+    "name": "Johannes Millan",
+    "handle": "johannesjo",
+    "url": "https://github.com/johannesjo",
+    "avatar": "https://github.com/johannesjo.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-02-05",
+  "stars": 13600,
+  "featured": false,
+  "placeholder": false
+}

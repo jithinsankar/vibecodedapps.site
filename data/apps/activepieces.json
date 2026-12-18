@@ -1,0 +1,35 @@
+{
+  "name": "Activepieces",
+  "tagline": "MIT open-source AI workflow automation replacing Zapier and n8n with 250+ integrations",
+  "description": "A clean, visual, MIT-licensed workflow automation builder designed as a no-code alternative to Zapier and n8n. Connect 250+ SaaS apps, webhooks, and AI agents with TypeScript-extensible pieces and a friendly drag-and-drop canvas.\n\nSelf-host for unlimited tasks without paying Zapier's per-step pricing.",
+  "url": "https://www.activepieces.com",
+  "repo": "https://github.com/activepieces/activepieces",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "Zapier",
+      "kind": "alternative",
+      "note": "MIT open-source visual workflow automation with 250+ pieces and unlimited self-hosted runs."
+    },
+    {
+      "product": "n8n",
+      "kind": "alternative",
+      "note": "Permissively MIT-licensed AI agent and SaaS workflow builder."
+    }
+  ],
+  "tags": ["zapier", "n8n", "automation", "ai-agents", "open-source"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["TypeScript", "React", "Node.js", "PostgreSQL", "Docker"],
+  "maker": {
+    "name": "Activepieces",
+    "handle": "activepieces",
+    "url": "https://github.com/activepieces",
+    "avatar": "https://github.com/activepieces.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-03-04",
+  "stars": 12400,
+  "featured": false,
+  "placeholder": false
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Vaultwarden",
+  "tagline": "Lightweight Rust self-hosted password and passkey manager replacing 1Password with Bitwarden clients",
+  "description": "An ultra-fast, open-source password vault server written in Rust that speaks the full Bitwarden client protocol across Chrome, Firefox, iOS, Android, macOS, and Windows. Runs in under 50MB of RAM on a tiny VPS or Raspberry Pi.\n\nGives individuals and teams full 1Password-grade autofill, passkeys, TOTP, and shared vaults with zero monthly subscription.",
+  "url": "https://github.com/dani-garcia/vaultwarden",
+  "repo": "https://github.com/dani-garcia/vaultwarden",
+  "category": "Utilities",
+  "replaces": [
+    {
+      "product": "1Password",
+      "kind": "alternative",
+      "note": "Self-hosted Rust password & passkey vault with native mobile/browser autofill and zero seat fees."
+    },
+    {
+      "product": "Bitwarden",
+      "kind": "clone",
+      "note": "Drop-in Rust reimplementation of the Bitwarden server using a fraction of the RAM."
+    }
+  ],
+  "tags": ["1password", "bitwarden", "passwords", "rust", "self-hosted"],
+  "builtWith": ["GitHub Copilot", "Claude Code"],
+  "stack": ["Rust", "SQLite", "PostgreSQL", "Docker"],
+  "maker": {
+    "name": "Dani Garcia",
+    "handle": "dani-garcia",
+    "url": "https://github.com/dani-garcia",
+    "avatar": "https://github.com/dani-garcia.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-10",
+  "stars": 42800,
+  "featured": false,
+  "placeholder": false
+}

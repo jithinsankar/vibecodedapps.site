@@ -1,0 +1,30 @@
+{
+  "name": "Documenso",
+  "tagline": "Open-source DocuSign alternative for legally binding PDF e-signatures, templates and audit trails",
+  "description": "The open-source document signing infrastructure built to replace DocuSign. Upload PDFs, place signature and date fields, send signing links, and generate cryptographically signed documents with complete audit trails.\n\nSelf-host on your own infrastructure with full API access and zero per-envelope fees.",
+  "url": "https://documenso.com",
+  "repo": "https://github.com/documenso/documenso",
+  "category": "Finance",
+  "replaces": [
+    {
+      "product": "DocuSign",
+      "kind": "clone",
+      "note": "Self-hosted PDF e-signatures, reusable templates and cryptographic audit trails without envelope fees."
+    }
+  ],
+  "tags": ["docusign", "esign", "pdf", "self-hosted", "open-source"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "Tailwind CSS"],
+  "maker": {
+    "name": "Documenso",
+    "handle": "documenso",
+    "url": "https://github.com/documenso",
+    "avatar": "https://github.com/documenso.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-22",
+  "stars": 10200,
+  "featured": false,
+  "placeholder": false
+}

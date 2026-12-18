@@ -1,0 +1,35 @@
+{
+  "name": "Slidev",
+  "tagline": "Markdown-powered presentation slides for developers with live code, animations and PDF/PPTX export",
+  "description": "An open-source presentation maker that replaces PowerPoint and Pitch with clean Markdown files, interactive Vue/React components, syntax-highlighted code transitions, presenter notes, and one-click PDF or PPTX export.\n\nVersion-control your slide decks in Git and let AI coding tools draft entire presentations in seconds.",
+  "url": "https://sli.dev",
+  "repo": "https://github.com/slidevjs/slidev",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "PowerPoint",
+      "kind": "alternative",
+      "note": "Fast Markdown-to-slides decks with live code blocks, presenter mode and PDF/PPTX export."
+    },
+    {
+      "product": "Pitch",
+      "kind": "alternative",
+      "note": "Open-source developer-friendly decks versioned directly in Git."
+    }
+  ],
+  "tags": ["powerpoint", "slides", "markdown", "presentations", "open-source"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["TypeScript", "Vite", "Tailwind CSS"],
+  "maker": {
+    "name": "Anthony Fu",
+    "handle": "antfu",
+    "url": "https://github.com/antfu",
+    "avatar": "https://github.com/antfu.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-30",
+  "stars": 36200,
+  "featured": false,
+  "placeholder": false
+}

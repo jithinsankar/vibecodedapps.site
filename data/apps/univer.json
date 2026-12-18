@@ -1,0 +1,35 @@
+{
+  "name": "Univer",
+  "tagline": "High-performance open-source spreadsheet and document engine replacing Excel and Google Sheets",
+  "description": "A full-stack, canvas-rendered open-source productivity suite featuring a blazing-fast spreadsheet engine with 400+ Excel formulas, pivot tables, conditional formatting, and real-time collaboration.\n\nEmbed it in your own web app or self-host as a modern free alternative to Microsoft Excel and Google Sheets.",
+  "url": "https://univer.ai",
+  "repo": "https://github.com/dream-num/univer",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Microsoft Excel",
+      "kind": "alternative",
+      "note": "Canvas-rendered spreadsheet engine with 400+ formulas and pivot tables right in the browser."
+    },
+    {
+      "product": "Google Sheets",
+      "kind": "alternative",
+      "note": "Open-source collaborative web spreadsheets you can self-host or embed."
+    }
+  ],
+  "tags": ["excel", "google-sheets", "spreadsheet", "canvas", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Canvas", "React"],
+  "maker": {
+    "name": "DreamNum",
+    "handle": "dream-num",
+    "url": "https://github.com/dream-num",
+    "avatar": "https://github.com/dream-num.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-03-14",
+  "stars": 9400,
+  "featured": false,
+  "placeholder": false
+}

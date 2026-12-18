@@ -1,0 +1,35 @@
+{
+  "name": "Twenty",
+  "tagline": "Modern open-source CRM replacing HubSpot and Salesforce with custom objects and keyboard speed",
+  "description": "A sleek, community-built open-source CRM designed to replace bloated legacy tools like HubSpot and Salesforce. Features custom objects, kanban deal pipelines, email sync, workflows, and a fast Notion-like interface.\n\nSelf-host with Docker so you own 100% of your customer data with zero per-seat tier jumps.",
+  "url": "https://twenty.com",
+  "repo": "https://github.com/twentyhq/twenty",
+  "category": "Marketing",
+  "replaces": [
+    {
+      "product": "HubSpot",
+      "kind": "alternative",
+      "note": "Clean modern CRM with custom objects, pipelines and workflows without $800/mo tier jumps."
+    },
+    {
+      "product": "Salesforce",
+      "kind": "alternative",
+      "note": "Open-source self-hostable CRM that teams can customize without a dedicated admin."
+    }
+  ],
+  "tags": ["hubspot", "salesforce", "crm", "self-hosted", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "React", "NestJS", "PostgreSQL", "Docker"],
+  "maker": {
+    "name": "Twenty HQ",
+    "handle": "twentyhq",
+    "url": "https://github.com/twentyhq",
+    "avatar": "https://github.com/twentyhq.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-02-18",
+  "stars": 26400,
+  "featured": false,
+  "placeholder": false
+}

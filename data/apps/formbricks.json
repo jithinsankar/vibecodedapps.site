@@ -1,0 +1,30 @@
+{
+  "name": "Formbricks",
+  "tagline": "Open-source Typeform alternative for conversational surveys, in-app forms and user research",
+  "description": "A privacy-first, open-source form and survey builder that replaces Typeform with clean conversational link surveys and targeted in-app micro-surveys. Includes conditional logic, custom branding, webhooks, and analytics without response caps.\n\nDeploy in minutes with Docker on PostgreSQL and Next.js.",
+  "url": "https://formbricks.com",
+  "repo": "https://github.com/formbricks/formbricks",
+  "category": "Marketing",
+  "replaces": [
+    {
+      "product": "Typeform",
+      "kind": "alternative",
+      "note": "Conversational link surveys and in-app feedback forms with conditional logic and no response limits."
+    }
+  ],
+  "tags": ["typeform", "forms", "surveys", "self-hosted", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "Tailwind CSS"],
+  "maker": {
+    "name": "Formbricks",
+    "handle": "formbricks",
+    "url": "https://github.com/formbricks",
+    "avatar": "https://github.com/formbricks.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-02-26",
+  "stars": 9100,
+  "featured": false,
+  "placeholder": false
+}

@@ -10,6 +10,11 @@
       "product": "Loom",
       "kind": "alternative",
       "note": "Edit recordings by transcript and share a workspace library under one price, with no per-seat fees."
+    },
+    {
+      "product": "Descript",
+      "kind": "alternative",
+      "note": "Delete words from the transcript to edit screen recordings right in the browser, open source."
     }
   ],
   "tags": ["loom", "screen-recording", "video", "transcript-editing", "open-source"],
