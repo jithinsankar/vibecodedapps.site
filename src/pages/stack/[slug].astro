@@ -1,0 +1,111 @@
+---
+/**
+ * Programmatic tech-stack hubs:
+ *   /stack/rust/
+ *   /stack/typescript/
+ *   /stack/mcp/
+ *   /stack/ollama/
+ */
+import AppCard from '../../components/AppCard.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getApps, stacksWithApps, type StackHub } from '../../lib/apps';
+import { breadcrumbLd, itemListLd } from '../../lib/seo';
+
+export async function getStaticPaths() {
+  const apps = await getApps();
+  const stacks = stacksWithApps(apps);
+  return stacks.map((stack) => ({
+    params: { slug: stack.slug },
+    props: { stack, allStacks: stacks },
+  }));
+}
+
+interface Props {
+  stack: StackHub;
+  allStacks: StackHub[];
+}
+
+const { stack, allStacks } = Astro.props;
+const year = new Date().getFullYear();
+
+const title = `Best Open-Source ${stack.name} Vibecoded Apps (${year}) — ${stack.apps.length} Clones`;
+const description = `Browse ${stack.apps.length} real open-source and vibecoded apps built with ${stack.name}, including ${stack.apps.slice(0, 4).map((a) => a.name).join(', ')}.`;
+
+const structuredData = [
+  breadcrumbLd([
+    { name: 'Browse', path: '/' },
+    { name: `${stack.name} apps`, path: `/stack/${stack.slug}/` },
+  ]),
+  itemListLd(
+    `Vibecoded ${stack.name} apps`,
+    stack.apps.map((app) => ({ name: app.name, path: `/apps/${app.slug}/` })),
+  ),
+];
+---
+
+<BaseLayout title={title} description={description} structuredData={structuredData}>
+  <div class="container">
+    <nav class="crumbs mono" aria-label="Breadcrumb">
+      <a href="/">Browse</a>
+      <span aria-hidden="true">/</span>
+      <span class="muted">{stack.name}</span>
+    </nav>
+
+    <header class="hub-head">
+      <p class="eyebrow">Tech Stack · {stack.apps.length} listings</p>
+      <h1>Vibecoded {stack.name} apps</h1>
+      <p class="lede">
+        Open-source clones and AI-built software powered by {stack.name}.
+      </p>
+    </header>
+
+    <section class="section">
+      <div class="hub-grid">
+        {stack.apps.map((app) => (
+          <AppCard app={app} />
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">Browse by tech stack</h2>
+      </div>
+      <div class="cluster">
+        {allStacks
+          .filter((other) => other.slug !== stack.slug)
+          .map((other) => (
+            <a class="chip" href={`/stack/${other.slug}/`}>
+              {other.name} <span class="muted">{other.apps.length}</span>
+            </a>
+          ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .crumbs {
+    display: flex;
+    gap: 0.5rem;
+    font-size: var(--step--2);
+    margin-block-end: var(--s5);
+  }
+  .crumbs a {
+    color: var(--ink-3);
+    text-decoration: none;
+  }
+  .hub-head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s3);
+    max-width: 64ch;
+    padding-block-end: var(--s6);
+    border-block-end: 1px solid var(--rule-soft);
+  }
+  .hub-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 1.25rem;
+  }
+</style>

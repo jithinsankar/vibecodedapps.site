@@ -17,6 +17,8 @@ import {
   getApps,
   noteFor,
   productsWithCounts,
+  slugify,
+  vendorsWithProducts,
   type ProductView,
 } from '../../lib/apps';
 import { breadcrumbLd, faqLd, itemListLd } from '../../lib/seo';
@@ -37,6 +39,10 @@ interface Props {
 const { product, products } = Astro.props;
 const has = product.count > 0;
 const productHost = new URL(product.homepage).hostname.replace(/^www\./, '');
+const allAppsForVendor = await getApps();
+const hasVendorHub = vendorsWithProducts(allAppsForVendor).some(
+  (v) => v.slug === slugify(product.vendor),
+);
 
 const siblings = products
   .filter((other) => other.section === product.section && other.slug !== product.slug)
@@ -117,8 +123,13 @@ const structuredData = [
       <div class="head__brand">
         <img class="prod-icon prod-icon--lg" src={product.icon} alt="" width="36" height="36" />
         <p class="eyebrow ink-soft">
-          {product.section} · {product.vendor} ·{' '}
-          {has ? `${product.count} ${product.count === 1 ? 'listing' : 'listings'}` : 'no listings yet'}
+          {product.section} ·{' '}
+          {hasVendorHub ? (
+            <a href={`/alternatives/${slugify(product.vendor)}/`}>{product.vendor} suite</a>
+          ) : (
+            product.vendor
+          )}{' '}
+          · {has ? `${product.count} ${product.count === 1 ? 'listing' : 'listings'}` : 'no listings yet'}
         </p>
       </div>
       <h1 class="ink-soft">{question}</h1>
@@ -159,6 +170,15 @@ const structuredData = [
           <div class="index">
             {product.apps.map((app, index) => (
               <AppRow app={app} index={index} note={noteFor(app, product.slug)} />
+            ))}
+          </div>
+
+          <div class="cluster" style="margin-block-start: var(--s4)">
+            <span class="eyebrow">Compare</span>
+            {product.apps.map((app) => (
+              <a class="chip" href={`/vs/${app.slug}-vs-${product.slug}/`}>
+                {app.name} vs {product.name} <Icon name="arrow-right" size={11} />
+              </a>
             ))}
           </div>
         </section>

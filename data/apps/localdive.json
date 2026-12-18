@@ -1,0 +1,30 @@
+{
+  "name": "Localdive",
+  "tagline": "100% local-first open-source Skydive clone running on-device speech, vision and desktop automation",
+  "description": "A privacy-first Apache-2.0 clone of OpenAI Skydive engineered to run entirely on your own hardware. Speech recognition, screen element detection, and LLM reasoning execute locally through Ollama with automatic hardware profiles—zero screenshots or audio ever leave your machine.",
+  "url": "https://github.com/EschatiaLabs/localdive",
+  "repo": "https://github.com/EschatiaLabs/localdive",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "OpenAI Skydive",
+      "kind": "clone",
+      "note": "Fully offline on-device speech, screen vision and desktop control powered by Ollama."
+    }
+  ],
+  "tags": ["skydive", "local-first", "privacy", "ollama", "desktop-agent"],
+  "builtWith": ["Claude Code"],
+  "stack": ["Python", "Rust", "Ollama"],
+  "maker": {
+    "name": "Eschatia Labs",
+    "handle": "EschatiaLabs",
+    "url": "https://github.com/EschatiaLabs",
+    "avatar": "https://github.com/EschatiaLabs.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-12-06",
+  "stars": 1100,
+  "featured": false,
+  "placeholder": false
+}

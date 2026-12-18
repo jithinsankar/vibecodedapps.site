@@ -1,0 +1,30 @@
+{
+  "name": "OpenSkydive",
+  "tagline": "Native SwiftUI & AppKit macOS clone of OpenAI Skydive with interruptible voice guidance and OpenRouter",
+  "description": "A lightweight native macOS desktop assistant built in SwiftUI and AppKit to replicate OpenAI Skydive's real-time screen guidance without heavy web wrappers. Supports on-device speech or text input, interruptible actions, and flexible OpenRouter model routing.",
+  "url": "https://github.com/UllrAI/OpenSkydive",
+  "repo": "https://github.com/UllrAI/OpenSkydive",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "OpenAI Skydive",
+      "kind": "clone",
+      "note": "Native SwiftUI macOS assistant with on-device speech, interruptible actions and OpenRouter."
+    }
+  ],
+  "tags": ["skydive", "macos", "swiftui", "desktop-agent", "openrouter"],
+  "builtWith": ["Claude Code", "Codex"],
+  "stack": ["Swift", "SwiftUI", "AppKit"],
+  "maker": {
+    "name": "UllrAI",
+    "handle": "UllrAI",
+    "url": "https://github.com/UllrAI",
+    "avatar": "https://github.com/UllrAI.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-12-04",
+  "stars": 950,
+  "featured": false,
+  "placeholder": false
+}

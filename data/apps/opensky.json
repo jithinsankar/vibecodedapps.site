@@ -1,0 +1,30 @@
+{
+  "name": "Opensky",
+  "tagline": "Cross-platform open-source Skydive alternative for Windows, macOS and Linux with Ollama and Gemini Live",
+  "description": "A cross-platform open-source alternative to OpenAI Skydive with signed installers for Windows, macOS, and Linux. Trigger the quick-access bar via Ctrl+Space to get live screen guidance and desktop automation powered by local Ollama models, Gemini Live, or OpenAI Realtime.\n\nMIT-licensed so you own your keys, your screen data, and your choice of model.",
+  "url": "https://github.com/saadkamal/opensky",
+  "repo": "https://github.com/saadkamal/opensky",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "OpenAI Skydive",
+      "kind": "clone",
+      "note": "Runs on Windows, macOS and Linux with Ollama, Gemini Live and OpenAI Realtime support."
+    }
+  ],
+  "tags": ["skydive", "desktop-agent", "cross-platform", "ollama", "gemini"],
+  "builtWith": ["Claude Code", "Codex"],
+  "stack": ["TypeScript", "Electron", "Ollama", "WebRTC"],
+  "maker": {
+    "name": "Saad Kamal",
+    "handle": "saadkamal",
+    "url": "https://github.com/saadkamal",
+    "avatar": "https://github.com/saadkamal.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-12-05",
+  "stars": 1400,
+  "featured": false,
+  "placeholder": false
+}

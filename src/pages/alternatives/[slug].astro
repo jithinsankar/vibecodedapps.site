@@ -1,0 +1,223 @@
+---
+/**
+ * Programmatic vendor suite hubs:
+ *   /alternatives/adobe/      (captures "vibecoded adobe", "adobe vibecoded")
+ *   /alternatives/google/
+ *   /alternatives/microsoft/
+ *   /alternatives/apple/
+ *   /alternatives/atlassian/
+ */
+import AppCard from '../../components/AppCard.astro';
+import Icon from '../../components/Icon.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getApps, vendorsWithProducts, type VendorHub } from '../../lib/apps';
+import { breadcrumbLd, faqLd, itemListLd } from '../../lib/seo';
+
+export async function getStaticPaths() {
+  const apps = await getApps();
+  const vendors = vendorsWithProducts(apps);
+  return vendors.map((vendor) => ({
+    params: { slug: vendor.slug },
+    props: { vendor, allVendors: vendors },
+  }));
+}
+
+interface Props {
+  vendor: VendorHub;
+  allVendors: VendorHub[];
+}
+
+const { vendor, allVendors } = Astro.props;
+const year = new Date().getFullYear();
+
+const title = `Best Vibecoded ${vendor.name} Alternatives (${year}) — ${vendor.apps.length} Free Open-Source Clones`;
+const description = `Replace ${vendor.name} software with ${vendor.apps.length} free, open-source vibecoded clones across ${vendor.products.length} ${vendor.name} products (${vendor.products.slice(0, 4).map((p) => p.name).join(', ')}).`;
+
+const faqs = [
+  {
+    question: `Are there vibecoded alternatives to ${vendor.name} software?`,
+    answer:
+      vendor.apps.length > 0
+        ? `Yes — we track ${vendor.apps.length} vibecoded and open-source alternatives covering ${vendor.coveredCount} of ${vendor.products.length} ${vendor.name} products, including ${vendor.apps.slice(0, 4).map((a) => a.name).join(', ')}.`
+        : `We currently track ${vendor.products.length} ${vendor.name} products waiting for open-source vibecoded replacements.`,
+  },
+  {
+    question: `Which ${vendor.name} products have free clones right now?`,
+    answer:
+      vendor.coveredCount > 0
+        ? vendor.products
+            .filter((p) => p.count > 0)
+            .map((p) => `${p.name} (${p.apps.map((a) => a.name).join(', ')})`)
+            .join('; ') + '.'
+        : `None listed yet — submit the first ${vendor.name} alternative via GitHub.`,
+  },
+];
+
+const structuredData = [
+  breadcrumbLd([
+    { name: 'Browse', path: '/' },
+    { name: 'Replacements', path: '/clones/' },
+    { name: `${vendor.name} alternatives`, path: `/alternatives/${vendor.slug}/` },
+  ]),
+  itemListLd(
+    `Vibecoded ${vendor.name} alternatives`,
+    vendor.apps.map((app) => ({ name: app.name, path: `/apps/${app.slug}/` })),
+  ),
+  faqLd(faqs),
+];
+---
+
+<BaseLayout title={title} description={description} structuredData={structuredData}>
+  <div class="container">
+    <nav class="crumbs mono" aria-label="Breadcrumb">
+      <a href="/">Browse</a>
+      <span aria-hidden="true">/</span>
+      <a href="/clones/">Replacements</a>
+      <span aria-hidden="true">/</span>
+      <span class="muted">{vendor.name}</span>
+    </nav>
+
+    <header class="hub-head">
+      <p class="eyebrow">Vendor Suite · {vendor.coveredCount} of {vendor.products.length} products replaced</p>
+      <h1>Vibecoded {vendor.name} alternatives</h1>
+      <p class="lede">
+        Every free, open-source and vibecoded replacement for {vendor.name} software — escape
+        subscriptions across {vendor.products.map((p) => p.name).join(', ')}.
+      </p>
+    </header>
+
+    {
+      vendor.apps.length > 0 && (
+        <section class="section">
+          <div class="head-rule">
+            <h2 class="head-rule__title">{vendor.name} clones &amp; alternatives</h2>
+            <span class="head-rule__meta">{vendor.apps.length} apps</span>
+          </div>
+          <div class="hub-grid">
+            {vendor.apps.map((app) => (
+              <AppCard app={app} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">{vendor.name} product breakdown</h2>
+        <span class="head-rule__meta">{vendor.products.length} products</span>
+      </div>
+      <div class="prod-grid">
+        {vendor.products.map((product) => (
+          <a class="prod-card" href={`/clone/${product.slug}/`}>
+            <div class="prod-card__top">
+              <img class="prod-icon prod-icon--md" src={product.icon} alt="" width="22" height="22" />
+              <strong>{product.name}</strong>
+              <span class="prod-card__count" data-yes={product.count > 0 ? 'true' : 'false'}>
+                {product.count > 0 ? `${product.count} ${product.count === 1 ? 'clone' : 'clones'}` : 'Open gap'}
+              </span>
+            </div>
+            <p class="small muted">{product.summary}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        {faqs.map((item, i) => (
+          <details class="faq-item" open={i === 0}>
+            <summary class="faq-item__q">{item.question}</summary>
+            <p class="faq-item__a">{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">Other software suites</h2>
+      </div>
+      <div class="cluster">
+        {allVendors
+          .filter((other) => other.slug !== vendor.slug)
+          .map((other) => (
+            <a class="chip" href={`/alternatives/${other.slug}/`}>
+              {other.name} <span class="muted">{other.apps.length}</span>
+            </a>
+          ))}
+        <a class="chip" href="/clones/">
+          All products <Icon name="arrow-right" size={12} />
+        </a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: var(--step--2);
+    margin-block-end: var(--s5);
+  }
+  .crumbs a {
+    color: var(--ink-3);
+    text-decoration: none;
+  }
+  .hub-head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s3);
+    max-width: 64ch;
+    padding-block-end: var(--s6);
+    border-block-end: 1px solid var(--rule-soft);
+  }
+  .hub-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 1.25rem;
+  }
+  .prod-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1rem;
+  }
+  .prod-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 1.1rem;
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: var(--raised);
+    text-decoration: none;
+    transition: border-color 0.14s var(--ease), transform 0.14s var(--ease);
+  }
+  .prod-card:hover {
+    border-color: var(--rule-strong);
+    transform: translateY(-2px);
+  }
+  .prod-card__top {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+  .prod-card__count {
+    margin-inline-start: auto;
+    font-size: 0.72rem;
+    color: var(--ink-3);
+  }
+  .prod-card__count[data-yes='true'] {
+    padding: 0.15rem 0.5rem;
+    border-radius: var(--r-pill);
+    background: var(--ok-soft);
+    color: var(--ok);
+    font-weight: 500;
+  }
+</style>

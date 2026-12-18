@@ -17,6 +17,7 @@ const { products, limit = 6 } = Astro.props;
 const covered = products.filter((product) => product.count > 0);
 
 const trendingSlugs = [
+  'openai-skydive',
   'adobe-photoshop',
   'adobe-premiere-pro',
   'procreate',
@@ -24,7 +25,6 @@ const trendingSlugs = [
   'adobe-after-effects',
   'adobe-illustrator',
   'figma',
-  'notion',
 ];
 const trending = trendingSlugs
   .map((slug) => products.find((p) => p.slug === slug))

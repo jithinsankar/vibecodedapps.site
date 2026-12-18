@@ -1,0 +1,30 @@
+{
+  "name": "Freefall",
+  "tagline": "Open-source BYOK OpenAI Skydive clone with live voice, screen hints, dry-run safety and Ollama support",
+  "description": "One of the most popular open-source clones of OpenAI Skydive. Speak naturally to your computer while Freefall watches your screen, draws click-through visual hints, and automates desktop actions with a safe dry-run mode and double-Esc emergency stop.\n\nBring your own API key across Claude, Gemini, OpenAI, OpenRouter, or run completely locally via Ollama and LM Studio.",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "repo": "https://github.com/walidboulanouar/freefall",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "OpenAI Skydive",
+      "kind": "clone",
+      "note": "MIT-licensed BYOK Skydive clone with voice control, visual screen hints, dry-run safety and Ollama."
+    }
+  ],
+  "tags": ["skydive", "desktop-agent", "voice-ai", "computer-use", "ollama"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["Python", "Swift", "Rust", "Ollama"],
+  "maker": {
+    "name": "Walid Boulanouar",
+    "handle": "walidboulanouar",
+    "url": "https://github.com/walidboulanouar",
+    "avatar": "https://github.com/walidboulanouar.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-12-02",
+  "stars": 3200,
+  "featured": true,
+  "placeholder": false
+}

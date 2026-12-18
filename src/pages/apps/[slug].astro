@@ -10,6 +10,8 @@ import {
   formatDate,
   getApps,
   relatedApps,
+  slugify,
+  stacksWithApps,
   type AppView,
 } from '../../lib/apps';
 import { breadcrumbLd, faqLd, softwareApplicationLd } from '../../lib/seo';
@@ -26,6 +28,7 @@ interface Props {
 const { app } = Astro.props;
 const all = await getApps();
 const related = relatedApps(app, all);
+const validStacks = new Set(stacksWithApps(all).map((s) => s.slug));
 
 const paragraphs = (app.description ?? app.tagline)
   .split(/\n{2,}/)
@@ -171,6 +174,9 @@ const structuredData = [
                 <a class="chip chip--accent" href={`/clone/${replacement.slug}/`}>
                   {replacement.product} <span class="muted">{replacement.kindLabel}</span>
                 </a>
+                <a class="chip" href={`/vs/${app.slug}-vs-${replacement.slug}/`}>
+                  {app.name} vs {replacement.product} <Icon name="arrow-right" size={11} />
+                </a>
                 {replacement.note && <span class="small muted stands__note">{replacement.note}</span>}
               </li>
             ))}
@@ -212,7 +218,11 @@ const structuredData = [
           <div class="built__row">
             <span class="eyebrow">Vibecoded with</span>
             <div class="cluster">
-              {app.builtWith.map((tool) => <span class="chip chip--accent">{tool}</span>)}
+              {app.builtWith.map((tool) => (
+                <a class="chip chip--accent" href={`/built-with/${slugify(tool)}/`}>
+                  {tool}
+                </a>
+              ))}
             </div>
           </div>
 
@@ -221,7 +231,15 @@ const structuredData = [
               <div class="built__row">
                 <span class="eyebrow">Stack</span>
                 <div class="cluster">
-                  {app.stack.map((item) => <span class="chip">{item}</span>)}
+                  {app.stack.map((item) =>
+                    validStacks.has(slugify(item)) ? (
+                      <a class="chip" href={`/stack/${slugify(item)}/`}>
+                        {item}
+                      </a>
+                    ) : (
+                      <span class="chip">{item}</span>
+                    ),
+                  )}
                 </div>
               </div>
             )

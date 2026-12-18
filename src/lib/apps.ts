@@ -259,6 +259,114 @@ export function categorySlug(category: string): string {
     .replace(/^-|-$/g, '');
 }
 
+export function slugify(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/\+/g, 'plus')
+    .replace(/&/g, 'and')
+    .replace(/\./g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
+export interface ComparisonPair {
+  slug: string;
+  app: AppView;
+  product: ProductView;
+  replacement: Replacement;
+}
+
+/** Every (app, replaced product) pair, powering programmatic /vs/[slug]/ pages. */
+export function comparisonPairs(apps: AppView[]): ComparisonPair[] {
+  const productsBySlug = new Map(productsWithCounts(apps).map((p) => [p.slug, p]));
+  const pairs: ComparisonPair[] = [];
+  const seen = new Set<string>();
+
+  for (const app of apps) {
+    for (const replacement of app.replacements) {
+      const product = productsBySlug.get(replacement.slug);
+      if (!product) continue;
+      const slug = `${app.slug}-vs-${product.slug}`;
+      if (seen.has(slug)) continue;
+      seen.add(slug);
+      pairs.push({ slug, app, product, replacement });
+    }
+  }
+
+  return pairs;
+}
+
+export interface VendorHub {
+  name: string;
+  slug: string;
+  products: ProductView[];
+  apps: AppView[];
+  coveredCount: number;
+}
+
+/** Vendor hubs (e.g., Adobe, Google, Microsoft, Apple, Atlassian) for /alternatives/[vendor]/. */
+export function vendorsWithProducts(apps: AppView[]): VendorHub[] {
+  const products = productsWithCounts(apps);
+  const grouped = new Map<string, ProductView[]>();
+
+  for (const product of products) {
+    const list = grouped.get(product.vendor) ?? [];
+    list.push(product);
+    grouped.set(product.vendor, list);
+  }
+
+  return [...grouped.entries()]
+    .filter(([, list]) => list.length >= 2)
+    .map(([name, list]) => {
+      const appMap = new Map<string, AppView>();
+      for (const product of list) {
+        for (const app of product.apps) appMap.set(app.slug, app);
+      }
+      const uniqueApps = sortApps([...appMap.values()], 'popular');
+      return {
+        name,
+        slug: slugify(name),
+        products: list,
+        apps: uniqueApps,
+        coveredCount: list.filter((p) => p.count > 0).length,
+      };
+    })
+    .sort((a, b) => b.apps.length - a.apps.length || b.products.length - a.products.length);
+}
+
+export interface StackHub {
+  name: string;
+  slug: string;
+  apps: AppView[];
+}
+
+/** Tech stacks used by >=2 listings, powering /stack/[slug]/ hubs. */
+export function stacksWithApps(apps: AppView[]): StackHub[] {
+  const grouped = new Map<string, { name: string; apps: AppView[] }>();
+
+  for (const app of apps) {
+    for (const raw of app.stack) {
+      const key = slugify(raw);
+      if (!key) continue;
+      const existing = grouped.get(key);
+      if (existing) {
+        existing.apps.push(app);
+      } else {
+        grouped.set(key, { name: raw, apps: [app] });
+      }
+    }
+  }
+
+  return [...grouped.entries()]
+    .filter(([, group]) => group.apps.length >= 2)
+    .map(([slug, group]) => ({
+      name: group.name,
+      slug,
+      apps: sortApps(group.apps, 'popular'),
+    }))
+    .sort((a, b) => b.apps.length - a.apps.length || a.name.localeCompare(b.name));
+}
+
 export function categoriesWithCounts(apps: AppView[]): Array<{ name: string; slug: string; count: number }> {
   const counts = new Map<string, number>();
   for (const app of apps) {

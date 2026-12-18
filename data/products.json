@@ -548,5 +548,665 @@
     "summary": "Relational databases disguised as friendly spreadsheets with views and forms.",
     "gap": "Instant switching between grid, kanban and calendar views over the same schema, without choking when a base hits tens of thousands of records.",
     "aliases": ["airtable", "spreadsheet database", "no code database", "nocodb", "baserow"]
+  },
+  {
+    "name": "Adobe InDesign",
+    "slug": "adobe-indesign",
+    "vendor": "Adobe",
+    "section": "Design",
+    "homepage": "https://www.adobe.com/products/indesign.html",
+    "summary": "Desktop publishing and multi-page layout for books, magazines and print PDFs.",
+    "gap": "Master pages, optical kerning, baseline grids and CMYK print-ready PDF export. Layout engines are unforgiving.",
+    "aliases": ["indesign", "desktop publishing", "dtp", "magazine layout", "book layout", "print pdf"]
+  },
+  {
+    "name": "Adobe Audition",
+    "slug": "adobe-audition",
+    "vendor": "Adobe",
+    "section": "Media",
+    "homepage": "https://www.adobe.com/products/audition.html",
+    "summary": "Waveform and multitrack audio editing, restoration and podcast mastering.",
+    "gap": "Spectral noise reduction, punch-and-roll recording and zero-latency scrubbing on long podcast files.",
+    "aliases": ["audition", "audio editor", "podcast editing", "spectral repair", "waveform editor"]
+  },
+  {
+    "name": "Adobe XD",
+    "slug": "adobe-xd",
+    "vendor": "Adobe",
+    "section": "Design",
+    "homepage": "https://helpx.adobe.com/xd/get-started.html",
+    "summary": "UI/UX wireframing and interactive prototyping tool from Adobe.",
+    "gap": "Fast auto-animate transitions, component states and clean design-token handoff without maintenance-mode lock-in.",
+    "aliases": ["adobe xd", "xd", "ui prototyping", "ux design", "wireframing"]
+  },
+  {
+    "name": "DaVinci Resolve",
+    "slug": "davinci-resolve",
+    "vendor": "Blackmagic Design",
+    "section": "Media",
+    "homepage": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "summary": "Hollywood-grade editing, node-based color grading, VFX and audio post.",
+    "gap": "Real-time 4K color grading scopes and GPU-accelerated node trees without a steep hardware wall.",
+    "aliases": ["davinci", "resolve", "color grading", "video editor", "nle", "post production"]
+  },
+  {
+    "name": "Final Cut Pro",
+    "slug": "final-cut-pro",
+    "vendor": "Apple",
+    "section": "Media",
+    "homepage": "https://www.apple.com/final-cut-pro/",
+    "summary": "Apple's magnetic-timeline video editor prized for raw speed on Mac.",
+    "gap": "A magnetic timeline that never drifts out of sync and background rendering that feels instant.",
+    "aliases": ["final cut", "fcpx", "fcp", "mac video editor", "magnetic timeline"]
+  },
+  {
+    "name": "Ableton Live",
+    "slug": "ableton-live",
+    "vendor": "Ableton",
+    "section": "Media",
+    "homepage": "https://www.ableton.com/en/live/",
+    "summary": "Session-view clip launching and electronic music production DAW.",
+    "gap": "Rock-solid time-stretching (warping) and lag-free live clip launching. Audio engine jitter kills the groove instantly.",
+    "aliases": ["ableton", "live", "daw", "electronic music", "clip launcher", "beatmaking"]
+  },
+  {
+    "name": "FL Studio",
+    "slug": "fl-studio",
+    "vendor": "Image-Line",
+    "section": "Media",
+    "homepage": "https://www.image-line.com",
+    "summary": "Pattern-based step sequencer and piano roll loved by beatmakers.",
+    "gap": "The piano roll speed and channel rack workflow. Producers stay for how fast ideas become loops.",
+    "aliases": ["fl studio", "fruity loops", "beatmaker", "piano roll", "step sequencer", "daw"]
+  },
+  {
+    "name": "GarageBand",
+    "slug": "garageband",
+    "vendor": "Apple",
+    "section": "Media",
+    "homepage": "https://www.apple.com/mac/garageband/",
+    "summary": "Approachable multitrack recording, virtual instruments and loops for beginners.",
+    "gap": "Great built-in instrument presets and zero setup friction so a musician can hit record in ten seconds.",
+    "aliases": ["garageband", "music recording", "beginner daw", "loops", "podcasts"]
+  },
+  {
+    "name": "Sketch",
+    "slug": "sketch",
+    "vendor": "Sketch",
+    "section": "Design",
+    "homepage": "https://www.sketch.com",
+    "summary": "Native macOS vector UI design app that pioneered modern product design.",
+    "gap": "Native desktop responsiveness, crisp symbol overrides and local file ownership.",
+    "aliases": ["sketch app", "ui design", "mac vector", "interface design"]
+  },
+  {
+    "name": "Framer",
+    "slug": "framer",
+    "vendor": "Framer",
+    "section": "Design",
+    "homepage": "https://www.framer.com",
+    "summary": "Design-canvas website builder with spring animations and instant publishing.",
+    "gap": "Freeform canvas design that still outputs responsive, SEO-friendly HTML and smooth 60fps transitions.",
+    "aliases": ["framer", "website builder", "interactive sites", "landing pages", "no code"]
+  },
+  {
+    "name": "Affinity Photo",
+    "slug": "affinity-photo",
+    "vendor": "Canva",
+    "section": "Design",
+    "homepage": "https://affinity.serif.com/en-us/photo/",
+    "summary": "Fast, native raster editor and Photoshop alternative with live filters.",
+    "gap": "Real-time non-destructive live filters, PSD compatibility and desktop-class brush performance.",
+    "aliases": ["affinity", "affinity photo", "photo editor", "raster editor", "psd"]
+  },
+  {
+    "name": "Clip Studio Paint",
+    "slug": "clip-studio-paint",
+    "vendor": "Celsys",
+    "section": "Design",
+    "homepage": "https://www.clipstudio.net",
+    "summary": "Illustration, comic and manga drawing software with vector ink layers.",
+    "gap": "Line stabilization, vector ink erasing and comic panel tools that feel natural under a stylus.",
+    "aliases": ["clip studio", "csp", "manga drawing", "comic art", "digital illustration"]
+  },
+  {
+    "name": "OBS Studio",
+    "slug": "obs-studio",
+    "vendor": "OBS Project",
+    "section": "Media",
+    "homepage": "https://obsproject.com",
+    "summary": "Free open-source live streaming and multi-scene screen recording studio.",
+    "gap": "Hardware-accelerated encoding without dropped frames and a cleaner scene setup for non-engineers.",
+    "aliases": ["obs", "live streaming", "screen capture", "twitch streaming", "broadcast"]
+  },
+  {
+    "name": "Descript",
+    "slug": "descript",
+    "vendor": "Descript",
+    "section": "Media",
+    "homepage": "https://www.descript.com",
+    "summary": "Edit video and podcasts like a text document via automatic transcription.",
+    "gap": "Word-accurate timestamp alignment so deleting a sentence in the transcript cuts the audio cleanly without clicks.",
+    "aliases": ["descript", "transcript video editor", "podcast editor", "text based editing"]
+  },
+  {
+    "name": "Audacity",
+    "slug": "audacity",
+    "vendor": "Muse Group",
+    "section": "Media",
+    "homepage": "https://www.audacityteam.org",
+    "summary": "Classic free multitrack audio recorder and waveform editor.",
+    "gap": "Non-destructive editing with a modern, approachable UI that still opens massive WAV files instantly.",
+    "aliases": ["audacity", "audio recorder", "wav editor", "sound editor"]
+  },
+  {
+    "name": "Midjourney",
+    "slug": "midjourney",
+    "vendor": "Midjourney",
+    "section": "AI & Agents",
+    "homepage": "https://www.midjourney.com",
+    "summary": "High-aesthetic AI image generation from text prompts.",
+    "gap": "Taste in the default model outputs plus fast variation, upscaling and style-reference controls.",
+    "aliases": ["midjourney", "ai image generator", "text to image", "ai art"]
+  },
+  {
+    "name": "Runway",
+    "slug": "runway",
+    "vendor": "Runway",
+    "section": "AI & Agents",
+    "homepage": "https://runwayml.com",
+    "summary": "AI video generation, rotoscoping and generative creative tools.",
+    "gap": "Temporal consistency across frames and controllable camera motion without burning credits on unusable clips.",
+    "aliases": ["runway", "runwayml", "ai video generator", "text to video", "gen-3"]
+  },
+  {
+    "name": "Postman",
+    "slug": "postman",
+    "vendor": "Postman",
+    "section": "Developer Tools",
+    "homepage": "https://www.postman.com",
+    "summary": "API client for testing HTTP requests, collections and environments.",
+    "gap": "Local-first git-friendly collections without forced cloud accounts or heavy Electron memory bloat.",
+    "aliases": ["postman", "api client", "rest client", "http testing", "insomnia", "bruno"]
+  },
+  {
+    "name": "Datadog",
+    "slug": "datadog",
+    "vendor": "Datadog",
+    "section": "Developer Tools",
+    "homepage": "https://www.datadoghq.com",
+    "summary": "Infrastructure monitoring, logs, APM traces and alerting for cloud teams.",
+    "gap": "Unified metrics, logs and traces with predictable self-hosted storage costs instead of surprise per-host bills.",
+    "aliases": ["datadog", "apm", "log management", "observability", "server monitoring"]
+  },
+  {
+    "name": "Heroku",
+    "slug": "heroku",
+    "vendor": "Salesforce",
+    "section": "Developer Tools",
+    "homepage": "https://www.heroku.com",
+    "summary": "Classic git-push PaaS for web apps, worker dynos and managed add-ons.",
+    "gap": "One-command git push deploys with automatic SSL and Postgres add-ons on your own affordable server.",
+    "aliases": ["heroku", "paas", "app hosting", "git push deploy", "railway alternative"]
+  },
+  {
+    "name": "Supabase",
+    "slug": "supabase",
+    "vendor": "Supabase",
+    "section": "Developer Tools",
+    "homepage": "https://supabase.com",
+    "summary": "Open-source Postgres backend-as-a-service with auth, storage and realtime.",
+    "gap": "Instant REST/GraphQL APIs over Postgres plus row-level security and painless local development.",
+    "aliases": ["supabase", "baas", "postgres backend", "firebase alternative"]
+  },
+  {
+    "name": "Firebase",
+    "slug": "firebase",
+    "vendor": "Google",
+    "section": "Developer Tools",
+    "homepage": "https://firebase.google.com",
+    "summary": "Google's real-time app backend: auth, Firestore, hosting and cloud functions.",
+    "gap": "Zero-config client SDKs and real-time sync without vendor lock-in or unpredictable read/write billing spikes.",
+    "aliases": ["firebase", "firestore", "realtime database", "google baas"]
+  },
+  {
+    "name": "Retool",
+    "slug": "retool",
+    "vendor": "Retool",
+    "section": "Developer Tools",
+    "homepage": "https://retool.com",
+    "summary": "Drag-and-drop internal tools, admin panels and SQL/API dashboards.",
+    "gap": "Wiring tables, forms and SQL queries together in minutes while keeping version control and sane per-user pricing.",
+    "aliases": ["retool", "internal tools", "admin panel builder", "low code", "dashboard builder"]
+  },
+  {
+    "name": "Zapier",
+    "slug": "zapier",
+    "vendor": "Zapier",
+    "section": "Productivity",
+    "homepage": "https://zapier.com",
+    "summary": "No-code workflow automation connecting thousands of SaaS apps.",
+    "gap": "Reliable webhook triggers, clean retries and OAuth connectors without charging per task step.",
+    "aliases": ["zapier", "workflow automation", "integrations", "make", "ifttt", "n8n"]
+  },
+  {
+    "name": "Raycast",
+    "slug": "raycast",
+    "vendor": "Raycast",
+    "section": "Utilities",
+    "homepage": "https://www.raycast.com",
+    "summary": "Keyboard-first macOS launcher with clipboard history, snippets and extensions.",
+    "gap": "Sub-16ms launch latency and a rich extension API—cross-platform Windows/Linux support is the biggest opening.",
+    "aliases": ["raycast", "launcher", "command palette", "alfred", "spotlight alternative"]
+  },
+  {
+    "name": "TablePlus",
+    "slug": "tableplus",
+    "vendor": "TablePlus",
+    "section": "Developer Tools",
+    "homepage": "https://tableplus.com",
+    "summary": "Fast native GUI client for Postgres, MySQL, SQLite and Redis databases.",
+    "gap": "Instant table filtering, safe inline cell editing and SSH tunneling without Java/Electron sluggishness.",
+    "aliases": ["tableplus", "sql client", "database gui", "postgres client", "dbeaver"]
+  },
+  {
+    "name": "Cursor",
+    "slug": "cursor",
+    "vendor": "Anysphere",
+    "section": "Developer Tools",
+    "homepage": "https://www.cursor.com",
+    "summary": "AI-first code editor with codebase indexing, inline diffs and agentic edits.",
+    "gap": "Fast tab-autocomplete, clean multi-file diffs and bring-your-own-key model freedom.",
+    "aliases": ["cursor", "ai code editor", "ai ide", "vscode ai", "coding agent"]
+  },
+  {
+    "name": "Replit",
+    "slug": "replit",
+    "vendor": "Replit",
+    "section": "Developer Tools",
+    "homepage": "https://replit.com",
+    "summary": "Browser-based cloud IDE with instant containers, multiplayer editing and deploys.",
+    "gap": "Zero-wait sandbox boot times, live preview URLs and transparent compute limits.",
+    "aliases": ["replit", "cloud ide", "online code editor", "browser sandbox", "codesandbox"]
+  },
+  {
+    "name": "PostHog",
+    "slug": "posthog",
+    "vendor": "PostHog",
+    "section": "Marketing",
+    "homepage": "https://posthog.com",
+    "summary": "All-in-one product analytics, session replay, feature flags and A/B testing.",
+    "gap": "Lightweight self-hosting on a single server without needing a full ClickHouse/Kafka ops team.",
+    "aliases": ["posthog", "product analytics", "session replay", "feature flags", "mixpanel"]
+  },
+  {
+    "name": "Mixpanel",
+    "slug": "mixpanel",
+    "vendor": "Mixpanel",
+    "section": "Marketing",
+    "homepage": "https://mixpanel.com",
+    "summary": "Event-based product analytics, funnels, cohorts and retention curves.",
+    "gap": "Fast ad-hoc funnel slicing and retention cohorts with simple event ingestion and open-source hosting.",
+    "aliases": ["mixpanel", "event analytics", "funnels", "retention", "amplitude"]
+  },
+  {
+    "name": "Algolia",
+    "slug": "algolia",
+    "vendor": "Algolia",
+    "section": "Developer Tools",
+    "homepage": "https://www.algolia.com",
+    "summary": "Hosted search-as-you-type API with typo tolerance and faceted filtering.",
+    "gap": "Sub-50ms typo-tolerant search and drop-in instantsearch UI widgets without per-request pricing anxiety.",
+    "aliases": ["algolia", "site search", "search engine", "meilisearch", "typesense"]
+  },
+  {
+    "name": "Auth0",
+    "slug": "auth0",
+    "vendor": "Okta",
+    "section": "Developer Tools",
+    "homepage": "https://auth0.com",
+    "summary": "Managed authentication, SSO, MFA and user management for apps.",
+    "gap": "Drop-in OAuth, passkeys and SAML SSO that live in your own database without MAU cliff pricing.",
+    "aliases": ["auth0", "authentication", "sso", "identity", "clerk alternative"]
+  },
+  {
+    "name": "Asana",
+    "slug": "asana",
+    "vendor": "Asana",
+    "section": "Productivity",
+    "homepage": "https://asana.com",
+    "summary": "Team project management with tasks, timelines, dependencies and portfolios.",
+    "gap": "Clean list, board and timeline views that stay fast without drowning teams in status meetings.",
+    "aliases": ["asana", "project management", "team tasks", "work management"]
+  },
+  {
+    "name": "Monday.com",
+    "slug": "monday-com",
+    "vendor": "monday.com",
+    "section": "Productivity",
+    "homepage": "https://monday.com",
+    "summary": "Color-coded work OS for tracking projects, CRMs and team workflows.",
+    "gap": "Flexible status columns, automations and dashboards without steep per-seat tiers.",
+    "aliases": ["monday", "monday.com", "work os", "project tracker"]
+  },
+  {
+    "name": "ClickUp",
+    "slug": "clickup",
+    "vendor": "ClickUp",
+    "section": "Productivity",
+    "homepage": "https://clickup.com",
+    "summary": "All-in-one workspace packing tasks, docs, goals, chat and time tracking.",
+    "gap": "Speed and focus. People leave ClickUp for something that loads in 200ms instead of trying to be ten apps.",
+    "aliases": ["clickup", "all in one workspace", "task management", "project tracker"]
+  },
+  {
+    "name": "Confluence",
+    "slug": "confluence",
+    "vendor": "Atlassian",
+    "section": "Productivity",
+    "homepage": "https://www.atlassian.com/software/confluence",
+    "summary": "Enterprise team wiki and documentation hub paired with Jira.",
+    "gap": "Fast markdown editing, reliable full-text search and clean permissions so docs do not become a graveyard.",
+    "aliases": ["confluence", "team wiki", "company docs", "knowledge base", "outline"]
+  },
+  {
+    "name": "Coda",
+    "slug": "coda",
+    "vendor": "Coda",
+    "section": "Productivity",
+    "homepage": "https://coda.io",
+    "summary": "Interactive documents that combine prose, relational tables and buttons.",
+    "gap": "Programmable tables and formulas embedded seamlessly inside readable docs.",
+    "aliases": ["coda", "interactive docs", "doc apps", "notion alternative"]
+  },
+  {
+    "name": "Google Docs",
+    "slug": "google-docs",
+    "vendor": "Google",
+    "section": "Productivity",
+    "homepage": "https://docs.google.com",
+    "summary": "Real-time collaborative word processor with comments and suggestions.",
+    "gap": "Bulletproof CRDT multiplayer editing, clean suggestion mode and reliable DOCX/PDF export.",
+    "aliases": ["google docs", "word processor", "collaborative docs", "document editor"]
+  },
+  {
+    "name": "Microsoft Word",
+    "slug": "microsoft-word",
+    "vendor": "Microsoft",
+    "section": "Productivity",
+    "homepage": "https://www.microsoft.com/microsoft-365/word",
+    "summary": "The standard desktop document editor for long-form writing and DOCX files.",
+    "gap": "Exact DOCX fidelity, track changes and clean page-break layout without Office 365 subscriptions.",
+    "aliases": ["ms word", "word", "docx editor", "document writing"]
+  },
+  {
+    "name": "PowerPoint",
+    "slug": "powerpoint",
+    "vendor": "Microsoft",
+    "section": "Productivity",
+    "homepage": "https://www.microsoft.com/microsoft-365/powerpoint",
+    "summary": "Slide deck authoring for business pitches, lectures and keynotes.",
+    "gap": "Effortless alignment, crisp typography defaults and clean PPTX/PDF export.",
+    "aliases": ["powerpoint", "slides", "presentation software", "slide deck", "keynote"]
+  },
+  {
+    "name": "Pitch",
+    "slug": "pitch",
+    "vendor": "Pitch",
+    "section": "Productivity",
+    "homepage": "https://pitch.com",
+    "summary": "Collaborative modern presentation tool with sleek templates and analytics.",
+    "gap": "Smart layout templates and multiplayer deck editing without locking exports behind a paywall.",
+    "aliases": ["pitch", "pitch deck", "modern slides", "gamma", "presentations"]
+  },
+  {
+    "name": "Typeform",
+    "slug": "typeform",
+    "vendor": "Typeform",
+    "section": "Marketing",
+    "homepage": "https://www.typeform.com",
+    "summary": "One-question-at-a-time conversational forms and surveys.",
+    "gap": "Keyboard-navigable form flow, conditional logic and generous response limits without charging per 100 submissions.",
+    "aliases": ["typeform", "form builder", "surveys", "tally", "google forms alternative"]
+  },
+  {
+    "name": "DocuSign",
+    "slug": "docusign",
+    "vendor": "DocuSign",
+    "section": "Finance",
+    "homepage": "https://www.docusign.com",
+    "summary": "Legally binding electronic signatures, templates and audit trails.",
+    "gap": "Tamper-evident PDF cryptographic signing, clean field placement and an audit trail lawyers trust.",
+    "aliases": ["docusign", "e-signature", "esign", "sign pdf", "documenso", "hellosign"]
+  },
+  {
+    "name": "Superhuman",
+    "slug": "superhuman",
+    "vendor": "Superhuman",
+    "section": "Productivity",
+    "homepage": "https://superhuman.com",
+    "summary": "Ultra-fast keyboard-driven email client with split inbox and reminders.",
+    "gap": "Sub-100ms keyboard triage, local caching and rock-solid Gmail/IMAP sync without the $30/month fee.",
+    "aliases": ["superhuman", "fast email", "email client", "keyboard email", "inbox zero"]
+  },
+  {
+    "name": "Microsoft Teams",
+    "slug": "microsoft-teams",
+    "vendor": "Microsoft",
+    "section": "Productivity",
+    "homepage": "https://www.microsoft.com/microsoft-teams",
+    "summary": "Enterprise chat, video meetings and file collaboration suite.",
+    "gap": "Low memory usage, clear notification controls and reliable audio/video calls.",
+    "aliases": ["teams", "ms teams", "enterprise chat", "work meetings"]
+  },
+  {
+    "name": "Discord",
+    "slug": "discord",
+    "vendor": "Discord",
+    "section": "Community",
+    "homepage": "https://discord.com",
+    "summary": "Voice channels, text servers and screen sharing for communities and gamers.",
+    "gap": "Low-latency voice rooms, role permissions and self-hostable community ownership.",
+    "aliases": ["discord", "voice chat", "community chat", "gaming chat", "revolt"]
+  },
+  {
+    "name": "HubSpot",
+    "slug": "hubspot",
+    "vendor": "HubSpot",
+    "section": "Marketing",
+    "homepage": "https://www.hubspot.com",
+    "summary": "CRM, marketing automation, deals pipeline and email sequences.",
+    "gap": "A clean contacts-and-deals pipeline with email sync that does not jump from free to $800/month overnight.",
+    "aliases": ["hubspot", "crm", "sales pipeline", "twenty crm", "marketing crm"]
+  },
+  {
+    "name": "Salesforce",
+    "slug": "salesforce",
+    "vendor": "Salesforce",
+    "section": "Finance",
+    "homepage": "https://www.salesforce.com",
+    "summary": "Enterprise CRM platform for sales pipelines, accounts and reporting.",
+    "gap": "Custom objects, fast search and clean reporting without needing a dedicated Salesforce administrator.",
+    "aliases": ["salesforce", "enterprise crm", "sales software", "crm alternative"]
+  },
+  {
+    "name": "Intercom",
+    "slug": "intercom",
+    "vendor": "Intercom",
+    "section": "Community",
+    "homepage": "https://www.intercom.com",
+    "summary": "In-app live chat messenger, help center and AI customer support inbox.",
+    "gap": "Tiny embeddable chat widget, shared team inbox and help docs without per-resolution AI fees.",
+    "aliases": ["intercom", "live chat", "customer support", "help desk", "chatwoot"]
+  },
+  {
+    "name": "Zendesk",
+    "slug": "zendesk",
+    "vendor": "Zendesk",
+    "section": "Community",
+    "homepage": "https://www.zendesk.com",
+    "summary": "Omnichannel customer support ticketing and knowledge base platform.",
+    "gap": "Fast email-to-ticket threading, SLA timers and macros without bloated legacy admin screens.",
+    "aliases": ["zendesk", "support tickets", "helpdesk", "customer service"]
+  },
+  {
+    "name": "Gumroad",
+    "slug": "gumroad",
+    "vendor": "Gumroad",
+    "section": "Finance",
+    "homepage": "https://gumroad.com",
+    "summary": "Simple digital storefronts for indie creators selling ebooks, courses and code.",
+    "gap": "Instant checkout, license keys and file delivery without a 10% platform transaction cut.",
+    "aliases": ["gumroad", "sell digital products", "creator store", "lemon squeezy", "polar"]
+  },
+  {
+    "name": "Xero",
+    "slug": "xero",
+    "vendor": "Xero",
+    "section": "Finance",
+    "homepage": "https://www.xero.com",
+    "summary": "Cloud accounting, bank reconciliation and invoicing for small businesses.",
+    "gap": "Clean double-entry ledger reconciliation, multi-currency invoices and accountant exports.",
+    "aliases": ["xero", "cloud accounting", "small business finance", "invoicing"]
+  },
+  {
+    "name": "Substack",
+    "slug": "substack",
+    "vendor": "Substack",
+    "section": "Marketing",
+    "homepage": "https://substack.com",
+    "summary": "Newsletter publishing, paid reader subscriptions and writer network.",
+    "gap": "Custom domains, clean web archives and full subscriber portability with zero revenue share.",
+    "aliases": ["substack", "newsletter platform", "paid newsletter", "ghost", "beehiiv"]
+  },
+  {
+    "name": "Semrush",
+    "slug": "semrush",
+    "vendor": "Semrush",
+    "section": "Marketing",
+    "homepage": "https://www.semrush.com",
+    "summary": "SEO keyword research, backlink audits and competitor traffic intelligence.",
+    "gap": "Accurate SERP rank tracking, technical crawl audits and Search Console insights without $130+/month seats.",
+    "aliases": ["semrush", "seo tool", "keyword research", "ahrefs", "rank tracker"]
+  },
+  {
+    "name": "Linktree",
+    "slug": "linktree",
+    "vendor": "Linktree",
+    "section": "Marketing",
+    "homepage": "https://linktr.ee",
+    "summary": "Link-in-bio micro-landing pages for creators and brands.",
+    "gap": "Fast static custom-domain pages with click analytics and clean themes—not a paywalled link list.",
+    "aliases": ["linktree", "link in bio", "bio page", "dub", "bento"]
+  },
+  {
+    "name": "Carrd",
+    "slug": "carrd",
+    "vendor": "Carrd",
+    "section": "Design",
+    "homepage": "https://carrd.co",
+    "summary": "Simple, fast one-page websites for profiles, waitlists and launches.",
+    "gap": "Zero-bloat responsive single-page templates you can publish or export to clean HTML in five minutes.",
+    "aliases": ["carrd", "one page website", "landing page", "waitlist page"]
+  },
+  {
+    "name": "Wix",
+    "slug": "wix",
+    "vendor": "Wix",
+    "section": "Design",
+    "homepage": "https://www.wix.com",
+    "summary": "Drag-and-drop website builder for small businesses and portfolios.",
+    "gap": "Fast Core Web Vitals, clean semantic HTML output and full code export without platform lock-in.",
+    "aliases": ["wix", "website builder", "drag and drop site", "small business website"]
+  },
+  {
+    "name": "Bitwarden",
+    "slug": "bitwarden",
+    "vendor": "Bitwarden",
+    "section": "Utilities",
+    "homepage": "https://bitwarden.com",
+    "summary": "Open-source cross-platform password manager and passkey vault.",
+    "gap": "Audited zero-knowledge encryption, reliable browser autofill and painless self-hosting.",
+    "aliases": ["bitwarden", "password vault", "open source password manager", "passkeys"]
+  },
+  {
+    "name": "Apple Notes",
+    "slug": "apple-notes",
+    "vendor": "Apple",
+    "section": "Productivity",
+    "homepage": "https://www.icloud.com/notes",
+    "summary": "Instant, lightweight notes synced across iPhone, iPad and Mac.",
+    "gap": "Zero-latency capture and effortless cross-platform sync beyond the Apple ecosystem.",
+    "aliases": ["apple notes", "quick notes", "simple notes", "icloud notes"]
+  },
+  {
+    "name": "Arc Browser",
+    "slug": "arc-browser",
+    "vendor": "The Browser Company",
+    "section": "Utilities",
+    "homepage": "https://arc.net",
+    "summary": "Sidebar-tabbed browser with spaces, split view and command bar.",
+    "gap": "Vertical tabs, workspaces and keyboard speed on an open-source engine without heavy RAM drain.",
+    "aliases": ["arc", "arc browser", "zen browser", "vertical tabs", "sidebar browser"]
+  },
+  {
+    "name": "n8n",
+    "slug": "n8n",
+    "vendor": "n8n",
+    "section": "AI & Agents",
+    "homepage": "https://n8n.io",
+    "summary": "Visual node-based workflow automation and AI agent orchestration.",
+    "gap": "Clean visual DAG debugging, native MCP tool calling and truly permissive MIT self-hosting.",
+    "aliases": ["n8n", "ai workflow", "agent workflow", "node automation", "make alternative"]
+  },
+  {
+    "name": "Clerk",
+    "slug": "clerk",
+    "vendor": "Clerk",
+    "section": "Developer Tools",
+    "homepage": "https://clerk.com",
+    "summary": "Drop-in React/Next.js authentication components, orgs and user profiles.",
+    "gap": "Pre-built sleek auth UI and multi-tenant organizations backed directly by your own Postgres database.",
+    "aliases": ["clerk", "react auth", "nextjs auth", "better auth", "user management"]
+  },
+  {
+    "name": "Stripe",
+    "slug": "stripe",
+    "vendor": "Stripe",
+    "section": "Finance",
+    "homepage": "https://stripe.com",
+    "summary": "Developer-first payment processing, subscriptions and billing APIs.",
+    "gap": "Billing meters, webhooks and self-hosted invoice engines—payment rails themselves still require a processor.",
+    "aliases": ["stripe", "billing", "subscriptions", "payments", "lago"]
+  },
+  {
+    "name": "Grammarly",
+    "slug": "grammarly",
+    "vendor": "Grammarly",
+    "section": "AI & Agents",
+    "homepage": "https://www.grammarly.com",
+    "summary": "Real-time grammar, clarity and tone assistant across every text box.",
+    "gap": "Private, local-LLM writing suggestions that never send your drafts to third-party servers.",
+    "aliases": ["grammarly", "grammar checker", "writing assistant", "proofreading", "languagetool"]
+  },
+  {
+    "name": "GitHub",
+    "slug": "github",
+    "vendor": "Microsoft",
+    "section": "Developer Tools",
+    "homepage": "https://github.com",
+    "summary": "Git hosting, pull requests, issues and CI/CD actions for software teams.",
+    "gap": "Fast lightweight self-hosted Git forges with clean code review and built-in CI runners.",
+    "aliases": ["github", "git hosting", "code forge", "gitea", "forgejo", "gitlab"]
+  },
+  {
+    "name": "OpenAI Skydive",
+    "slug": "openai-skydive",
+    "vendor": "OpenAI",
+    "section": "AI & Agents",
+    "homepage": "https://openai.com",
+    "summary": "Live voice-and-vision desktop automation agent that sees your screen and acts on it.",
+    "gap": "Low-latency screen vision, safe opt-in action control, BYOK model freedom (Claude, Gemini, Ollama) and cross-platform Windows/Linux support.",
+    "aliases": ["skydive", "openai skydive", "chatgpt skydive", "desktop agent", "voice computer use", "screen assistant"]
   }
 ]

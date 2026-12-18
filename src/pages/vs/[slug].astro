@@ -1,0 +1,334 @@
+---
+/**
+ * Programmatic head-to-head comparison pages:
+ *   /vs/filmcraft-vs-adobe-premiere-pro/
+ *   /vs/freefall-vs-openai-skydive/
+ *   /vs/procraft-vs-procreate/
+ *
+ * Generated automatically for every (app, replaced product) pair.
+ */
+import AppCard from '../../components/AppCard.astro';
+import AppTile from '../../components/AppTile.astro';
+import Icon from '../../components/Icon.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {
+  comparisonPairs,
+  formatDate,
+  getApps,
+  slugify,
+  type ComparisonPair,
+} from '../../lib/apps';
+import { breadcrumbLd, faqLd, softwareApplicationLd } from '../../lib/seo';
+
+export async function getStaticPaths() {
+  const apps = await getApps();
+  const pairs = comparisonPairs(apps);
+  return pairs.map((pair) => ({
+    params: { slug: pair.slug },
+    props: { pair },
+  }));
+}
+
+interface Props {
+  pair: ComparisonPair;
+}
+
+const { pair } = Astro.props;
+const { app, product, replacement } = pair;
+const year = new Date().getFullYear();
+
+const pricingLabel =
+  { free: 'Free', freemium: 'Freemium', paid: 'Paid', 'open-source': 'Free & Open Source' }[
+    app.pricing
+  ] ?? app.pricing;
+
+const otherAlternatives = product.apps.filter((other) => other.slug !== app.slug);
+
+const title = `${app.name} vs ${product.name} (${year}) — Free Vibecoded ${replacement.kindLabel}?`;
+const description = `Compare ${app.name} vs ${product.name} (${product.vendor}). ${app.name} is a ${pricingLabel.toLowerCase()} vibecoded ${replacement.kindLabel.toLowerCase()} built with ${app.builtWith.join(', ')}. See features, stack, and tradeoffs.`;
+
+const faqs = [
+  {
+    question: `Is ${app.name} a free alternative to ${product.name}?`,
+    answer: `Yes — ${app.name} is ${pricingLabel.toLowerCase()} and serves as a vibecoded ${replacement.kindLabel.toLowerCase()} of ${product.name}. ${replacement.note ?? app.tagline}`,
+  },
+  {
+    question: `What is the main difference between ${app.name} and ${product.name}?`,
+    answer: `${app.name} was built with ${app.builtWith.join(', ')}${app.stack.length ? ` using ${app.stack.join(', ')}` : ''}. ${replacement.note ?? app.tagline} Meanwhile, ${product.name} by ${product.vendor} is the established incumbent: ${product.summary}`,
+  },
+  {
+    question: `What does ${app.name} still have to get right compared to ${product.name}?`,
+    answer: product.gap,
+  },
+];
+
+const structuredData = [
+  breadcrumbLd([
+    { name: 'Browse', path: '/' },
+    { name: `${product.name} clones`, path: `/clone/${product.slug}/` },
+    { name: `${app.name} vs ${product.name}`, path: `/vs/${pair.slug}/` },
+  ]),
+  softwareApplicationLd(app),
+  faqLd(faqs),
+];
+---
+
+<BaseLayout title={title} description={description} structuredData={structuredData}>
+  <div class="container container--vs">
+    <nav class="crumbs mono" aria-label="Breadcrumb">
+      <a href="/">Browse</a>
+      <span aria-hidden="true">/</span>
+      <a href={`/clone/${product.slug}/`}>{product.name} clones</a>
+      <span aria-hidden="true">/</span>
+      <span class="muted">{app.name} vs {product.name}</span>
+    </nav>
+
+    <header class="vs-head">
+      <div class="vs-icons">
+        <AppTile name={app.name} initials={app.initials} icon={app.resolvedIcon} size="lg" />
+        <span class="vs-badge mono">VS</span>
+        <span class="vs-prod-tile">
+          <img src={product.icon} alt={product.name} width="44" height="44" />
+        </span>
+      </div>
+
+      <h1>{app.name} vs {product.name}</h1>
+      <p class="lede">
+        Can <strong>{app.name}</strong> ({pricingLabel.toLowerCase()}, vibecoded with{' '}
+        {app.builtWith.join(' & ')}) replace <strong>{product.name}</strong> by {product.vendor}?
+        Here is the side-by-side breakdown.
+      </p>
+
+      <div class="btn-row">
+        <a class="btn" href={app.outbound} target="_blank" rel="noopener noreferrer">
+          Try {app.name} <Icon name="arrow-up-right" size={14} />
+        </a>
+        <a class="btn btn--ghost" href={`/apps/${app.slug}/`}>
+          Full {app.name} listing
+        </a>
+        <a class="btn btn--ghost" href={`/clone/${product.slug}/`}>
+          All {product.name} clones ({product.count})
+        </a>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">Side-by-side comparison</h2>
+        <span class="head-rule__meta">Updated {year}</span>
+      </div>
+
+      <div class="table-wrap">
+        <table class="vs-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>{app.name}</th>
+              <th>{product.name}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="vs-label">Pricing &amp; License</td>
+              <td><strong>{pricingLabel}</strong></td>
+              <td>Proprietary ({product.vendor})</td>
+            </tr>
+            <tr>
+              <td class="vs-label">Relationship</td>
+              <td>{replacement.kindLabel} of {product.name}</td>
+              <td>Original incumbent</td>
+            </tr>
+            <tr>
+              <td class="vs-label">Built with AI</td>
+              <td>
+                {app.builtWith.map((tool, i) => (
+                  <>
+                    {i > 0 && ', '}
+                    <a href={`/built-with/${slugify(tool)}/`}>{tool}</a>
+                  </>
+                ))}
+              </td>
+              <td>Traditional engineering team</td>
+            </tr>
+            <tr>
+              <td class="vs-label">Tech Stack</td>
+              <td>{app.stack.length ? app.stack.join(', ') : 'Web'}</td>
+              <td>Closed-source</td>
+            </tr>
+            <tr>
+              <td class="vs-label">Source Code</td>
+              <td>
+                {app.repo ? (
+                  <a href={app.repo} target="_blank" rel="noopener noreferrer">
+                    Public GitHub{app.stars ? ` (${app.stars.toLocaleString('en-US')}★)` : ''}
+                  </a>
+                ) : (
+                  'Closed'
+                )}
+              </td>
+              <td>Closed</td>
+            </tr>
+            <tr>
+              <td class="vs-label">Released</td>
+              <td>{formatDate(app.launchedAt)}</td>
+              <td>Established incumbent</td>
+            </tr>
+            <tr>
+              <td class="vs-label">Key Advantage</td>
+              <td>{replacement.note ?? app.tagline}</td>
+              <td>{product.summary}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">The honest bar for replacing {product.name}</h2>
+      </div>
+      <p class="prose-copy">{product.gap}</p>
+    </section>
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        {faqs.map((item, i) => (
+          <details class="faq-item" open={i === 0}>
+            <summary class="faq-item__q">{item.question}</summary>
+            <p class="faq-item__a">{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    {
+      otherAlternatives.length > 0 && (
+        <section class="section">
+          <div class="head-rule">
+            <h2 class="head-rule__title">Other {product.name} alternatives</h2>
+            <a class="head-rule__meta" href={`/clone/${product.slug}/`}>
+              See all {product.count} →
+            </a>
+          </div>
+          <div class="vs-grid">
+            {otherAlternatives.map((other) => (
+              <AppCard app={other} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </div>
+</BaseLayout>
+
+<style>
+  .container--vs {
+    max-width: 960px;
+  }
+
+  .crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: var(--step--2);
+    margin-block-end: var(--s5);
+  }
+
+  .crumbs a {
+    color: var(--ink-3);
+    text-decoration: none;
+  }
+
+  .crumbs a:hover {
+    color: var(--ink);
+  }
+
+  .vs-head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s4);
+    padding-block-end: var(--s6);
+    border-block-end: 1px solid var(--rule-soft);
+  }
+
+  .vs-icons {
+    display: flex;
+    align-items: center;
+    gap: var(--s4);
+  }
+
+  .vs-badge {
+    padding: 0.25rem 0.6rem;
+    border-radius: var(--r-pill);
+    background: var(--sunken);
+    border: 1px solid var(--rule);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--ink-3);
+  }
+
+  .vs-prod-tile {
+    width: 72px;
+    height: 72px;
+    display: grid;
+    place-items: center;
+    border-radius: 17px;
+    border: 1px solid var(--rule);
+    background: var(--paper);
+    box-shadow: var(--shadow-card);
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: var(--raised);
+  }
+
+  .vs-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--step--1);
+  }
+
+  .vs-table th,
+  .vs-table td {
+    text-align: left;
+    padding: 0.9rem 1.15rem;
+    border-block-end: 1px solid var(--rule-soft);
+    vertical-align: top;
+  }
+
+  .vs-table th {
+    background: var(--sunken);
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .vs-table tr:last-child td {
+    border-block-end: 0;
+  }
+
+  .vs-label {
+    font-weight: 600;
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+
+  .prose-copy {
+    font-size: var(--step-1);
+    line-height: 1.62;
+    color: var(--ink-2);
+    max-width: 64ch;
+  }
+
+  .vs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.25rem;
+  }
+</style>

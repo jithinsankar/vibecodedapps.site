@@ -11,8 +11,11 @@ import {
   getSpotlight,
   getStats,
   productsWithCounts,
+  slugify,
   sortApps,
+  stacksWithApps,
   toolsWithCounts,
+  vendorsWithProducts,
 } from '../lib/apps';
 import { itemListLd } from '../lib/seo';
 
@@ -22,6 +25,8 @@ const stats = getStats(apps);
 const categories = categoriesWithCounts(apps);
 const tools = toolsWithCounts(apps);
 const products = productsWithCounts(apps);
+const vendors = vendorsWithProducts(apps).slice(0, 8);
+const stacks = stacksWithApps(apps).slice(0, 10);
 
 const gaps = products.filter((product) => product.count === 0);
 const coveragePct = stats.incumbents > 0 ? Math.round((stats.covered / stats.incumbents) * 100) : 0;
@@ -153,6 +158,26 @@ const structuredData = [
       </div>
     </section>
 
+    <!-- Suites & Tech Stacks (Programmatic SEO Hubs) ---------------------- -->
+    <section class="section--mobbin">
+      <div class="head-rule">
+        <h2 class="head-rule__title">Browse by software suite &amp; stack</h2>
+        <span class="head-rule__meta">Adobe, Google, Rust, MCP &amp; more</span>
+      </div>
+      <div class="cluster">
+        {vendors.map((vendor) => (
+          <a class="chip" href={`/alternatives/${vendor.slug}/`}>
+            {vendor.name} alternatives <span class="muted">{vendor.apps.length}</span>
+          </a>
+        ))}
+        {stacks.map((stack) => (
+          <a class="chip" href={`/stack/${stack.slug}/`}>
+            {stack.name} <span class="muted">{stack.apps.length}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
     <!-- Open gaps ----------------------------------------------------------- -->
     <section class="section--mobbin">
       <div class="head-rule">
@@ -196,7 +221,7 @@ const structuredData = [
         <h2>Browse by how it was built</h2>
         <div class="cluster">
           {tools.map((tool) => (
-            <a class="chip" href={`/?tool=${encodeURIComponent(tool.name)}#directory`}>
+            <a class="chip" href={`/built-with/${slugify(tool.name)}/`}>
               {tool.name} <span class="muted">{tool.count}</span>
             </a>
           ))}
