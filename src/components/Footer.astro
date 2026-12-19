@@ -7,6 +7,15 @@ const { categories = [] } = Astro.props as { categories?: Array<{ name: string; 
 const topCategories = categories.slice(0, 6);
 const year = new Date().getFullYear();
 
+const suiteLinks = [
+  { href: '/alternatives/adobe/', label: 'Open-Source Adobe Suite' },
+  { href: '/alternatives/google/', label: 'Google Alternatives' },
+  { href: '/alternatives/apple/', label: 'Apple Alternatives' },
+  { href: '/alternatives/microsoft/', label: 'Microsoft Alternatives' },
+  { href: '/alternatives/atlassian/', label: 'Atlassian Alternatives' },
+  { href: '/clone/openai-skydive/', label: 'OpenAI Skydive Clones' },
+];
+
 const projectLinks = [
   { href: SITE.repo, label: 'Source code', external: true },
   { href: `${SITE.repo}/blob/main/CONTRIBUTING.md`, label: 'Contributing', external: true },
@@ -45,6 +54,19 @@ const projectLinks = [
               All replacements <span class="muted numeric">→</span>
             </a>
           </li>
+        </ul>
+      </div>
+
+      <div>
+        <span class="eyebrow">Top Suites</span>
+        <ul class="footer-list">
+          {
+            suiteLinks.map((link) => (
+              <li>
+                <a href={link.href}>{link.label}</a>
+              </li>
+            ))
+          }
         </ul>
       </div>
 
@@ -95,7 +117,7 @@ const projectLinks = [
   .footer-grid {
     display: grid;
     gap: var(--s7);
-    grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1.8fr) repeat(3, minmax(0, 1fr));
   }
 
   .footer-about p {

@@ -65,6 +65,10 @@ const metaDescription = primary
   : `${app.tagline}. Vibecoded with ${app.builtWith.join(', ')}.`;
 
 const appFaqs = [
+  {
+    question: `Is ${app.name} vibecoded?`,
+    answer: `Yes — ${app.name} was vibecoded using ${app.builtWith.join(' and ')}${app.stack.length > 0 ? ` with ${app.stack.join(', ')}` : ''}. ${app.tagline}.`,
+  },
   ...(primary
     ? [
         {
@@ -73,10 +77,6 @@ const appFaqs = [
         },
       ]
     : []),
-  {
-    question: `How was ${app.name} vibecoded?`,
-    answer: `${app.name} was built using ${app.builtWith.join(', ')}${app.stack.length > 0 ? ` on a stack of ${app.stack.join(', ')}` : ''}.`,
-  },
   ...(app.repo
     ? [
         {
@@ -143,7 +143,7 @@ const structuredData = [
 
       <div class="detail__id">
         <p class="eyebrow">
-          {app.category} · {statusLabel} · {pricingLabel}
+          {app.category} · {statusLabel} · {pricingLabel} · Vibecoded with {app.builtWith.join(', ')}
           {app.featured && <span class="detail__pick"> · Editor’s pick</span>}
         </p>
         <h1>{app.name}</h1>

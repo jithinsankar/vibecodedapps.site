@@ -9,7 +9,7 @@
 import AppCard from '../../components/AppCard.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getApps, stacksWithApps, type StackHub } from '../../lib/apps';
-import { breadcrumbLd, itemListLd } from '../../lib/seo';
+import { breadcrumbLd, faqLd, itemListLd } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const apps = await getApps();
@@ -31,6 +31,17 @@ const year = new Date().getFullYear();
 const title = `Best Open-Source ${stack.name} Vibecoded Apps (${year}) — ${stack.apps.length} Clones`;
 const description = `Browse ${stack.apps.length} real open-source and vibecoded apps built with ${stack.name}, including ${stack.apps.slice(0, 4).map((a) => a.name).join(', ')}.`;
 
+const faqs = [
+  {
+    question: `What are the best open-source ${stack.name} vibecoded apps?`,
+    answer: `Top open-source ${stack.name} apps in our directory include ${stack.apps.slice(0, 5).map((a) => `${a.name} (${a.replacementLabel || a.category})`).join(', ')}.`,
+  },
+  {
+    question: `Which AI coding tools are used to build ${stack.name} apps?`,
+    answer: `Makers in this directory built ${stack.name} projects using ${[...new Set(stack.apps.flatMap((a) => a.builtWith))].join(', ')}.`,
+  },
+];
+
 const structuredData = [
   breadcrumbLd([
     { name: 'Browse', path: '/' },
@@ -40,6 +51,7 @@ const structuredData = [
     `Vibecoded ${stack.name} apps`,
     stack.apps.map((app) => ({ name: app.name, path: `/apps/${app.slug}/` })),
   ),
+  faqLd(faqs),
 ];
 ---
 
@@ -63,6 +75,20 @@ const structuredData = [
       <div class="hub-grid">
         {stack.apps.map((app) => (
           <AppCard app={app} />
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        {faqs.map((item, i) => (
+          <details class="faq-item" open={i === 0}>
+            <summary class="faq-item__q">{item.question}</summary>
+            <p class="faq-item__a">{item.answer}</p>
+          </details>
         ))}
       </div>
     </section>
