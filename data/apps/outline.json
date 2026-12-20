@@ -1,0 +1,30 @@
+{
+  "name": "Outline",
+  "tagline": "Fast, collaborative open-source team wiki and knowledge base replacing Confluence",
+  "description": "A crisp, keyboard-friendly open-source wiki designed for modern engineering and product teams escaping slow Confluence instances. Features instant full-text search, real-time multiplayer Markdown editing, Slack integration, SSO, and clean nested collections.",
+  "url": "https://www.getoutline.com",
+  "repo": "https://github.com/outline/outline",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Confluence",
+      "kind": "alternative",
+      "note": "Blazing-fast multiplayer Markdown team wiki with instant search and zero Atlassian bloat."
+    }
+  ],
+  "tags": ["confluence", "wiki", "knowledge-base", "markdown", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "React", "Node.js", "PostgreSQL", "Redis"],
+  "maker": {
+    "name": "Outline",
+    "handle": "outline",
+    "url": "https://github.com/outline",
+    "avatar": "https://github.com/outline.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-24",
+  "stars": 30200,
+  "featured": false,
+  "placeholder": false
+}

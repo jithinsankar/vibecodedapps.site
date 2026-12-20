@@ -1,0 +1,246 @@
+---
+/**
+ * Curated high-intent roundup hubs (/best/[slug]/) targeting top Keyword Planner
+ * listicle queries: "best open source adobe alternatives", "best free video editors",
+ * "best vibe coding apps", "best openai skydive clones", etc.
+ */
+import AppCard from '../../components/AppCard.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getApps, sortApps, type AppView } from '../../lib/apps';
+import { breadcrumbLd, faqLd, itemListLd } from '../../lib/seo';
+
+interface Roundup {
+  slug: string;
+  eyebrow: string;
+  title: string;
+  h1: string;
+  description: string;
+  intro: string;
+  filter: (app: AppView) => boolean;
+}
+
+export async function getStaticPaths() {
+  const ROUNDUPS: Roundup[] = [
+    {
+      slug: 'open-source-adobe-alternatives',
+      eyebrow: 'Adobe Replacement Guide',
+      title: 'Best Open-Source Adobe Suite Alternatives (2026) — Free Vibecoded Clones',
+      h1: 'Best free open-source Adobe alternatives',
+      description:
+        'Replace Photoshop, Premiere Pro, After Effects, Illustrator, Lightroom, and Adobe XD with free, open-source and vibecoded apps — zero Creative Cloud subscriptions.',
+      intro:
+        'Every verified free and open-source alternative to Adobe Creative Cloud, including the pure-Rust ArtCraft suite (PhotoCraft, FilmCraft, EffectCraft, VectorCraft, LightCraft), Compositor, OpenCut, Graphite, and Penpot.',
+      filter: (app) =>
+        app.replacements.some((r) => r.vendor.toLowerCase() === 'adobe'),
+    },
+    {
+      slug: 'free-video-editors',
+      eyebrow: 'Video & Audio Guide',
+      title: 'Best Free & Open-Source Video Editors (2026) — Premiere Pro, CapCut & Loom Clones',
+      h1: 'Best free open-source video editors',
+      description:
+        'Free, watermark-free open-source alternatives to Adobe Premiere Pro, CapCut, After Effects, Loom, and Descript built with modern web and Rust engines.',
+      intro:
+        'Edit timelines, cut videos by transcript, or record your screen without watermarks, cloud lock-in, or recurring monthly fees.',
+      filter: (app) => app.category === 'Media',
+    },
+    {
+      slug: 'free-design-tools',
+      eyebrow: 'Design Tools Guide',
+      title: 'Best Free Open-Source Design Tools (2026) — Photoshop, Figma, Procreate & Canva Clones',
+      h1: 'Best free open-source design tools',
+      description:
+        'Top free, open-source and vibecoded design apps replacing Adobe Photoshop, Illustrator, Procreate, Figma, Canva, Miro, and Webflow.',
+      intro:
+        'Raster painting, vector illustration, multiplayer UI prototyping, and AI visual web editors — completely free and open source.',
+      filter: (app) => app.category === 'Design',
+    },
+    {
+      slug: 'openai-skydive-clones',
+      eyebrow: 'Desktop AI Agents',
+      title: 'Best Open-Source OpenAI Skydive Clones (2026) — Free BYOK & Local Alternatives',
+      h1: 'Best open-source OpenAI Skydive clones',
+      description:
+        'Compare Freefall, Opensky, Localdive, and OpenSkydive — free open-source voice-and-vision desktop agents with Ollama, Claude, Gemini, and cross-platform support.',
+      intro:
+        'Run a real-time screen-seeing voice desktop agent on macOS, Windows, or Linux with your own API keys or 100% local Ollama models.',
+      filter: (app) => app.replacements.some((r) => r.slug === 'openai-skydive'),
+    },
+    {
+      slug: 'vibe-coding-apps',
+      eyebrow: 'Vibe Coding Showcase',
+      title: 'Best Vibe Coding Apps & Clones (2026) — Real Projects Built with Claude Code & Cursor',
+      h1: 'Best vibe coding apps & real clones',
+      description:
+        'Explore the highest-starred real software clones and open-source apps built with vibe coding tools like Claude Code, Cursor, and Codex.',
+      intro:
+        'Real, live, open-source apps shipped by makers using AI coding agents — proving vibe coding can replace flagship commercial software.',
+      filter: (app) =>
+        app.builtWith.some((t) => ['Claude Code', 'Cursor', 'Codex'].includes(t)),
+    },
+    {
+      slug: 'self-hosted-apps',
+      eyebrow: 'Self-Hosted Directory',
+      title: 'Best Open-Source Self-Hosted SaaS Alternatives (2026) — Own Your Data',
+      h1: 'Best open-source self-hosted alternatives',
+      description:
+        'Replace Vercel, Google Photos, Google Analytics, 1Password, DocuSign, HubSpot, Dropbox, and Mailchimp with self-hosted open-source apps.',
+      intro:
+        'Deploy on your own VPS or home server with Docker and stop paying escalating per-seat SaaS subscriptions.',
+      filter: (app) =>
+        app.tags.includes('self-hosted') ||
+        app.stack.includes('Docker') ||
+        app.tags.includes('local-first'),
+    },
+    {
+      slug: 'rust-creative-apps',
+      eyebrow: 'Pure Rust Ecosystem',
+      title: 'Best Open-Source Rust Creative & Desktop Apps (2026) — ArtCraft, ProCraft & More',
+      h1: 'Best open-source Rust creative & desktop apps',
+      description:
+        'Native-speed open-source apps written in Rust replacing Photoshop, Procreate, Premiere Pro, After Effects, Illustrator, Lightroom, Notion, and 1Password.',
+      intro:
+        'Zero Electron bloat: native GPU-accelerated creative suites and utilities compiled in Rust and WebAssembly.',
+      filter: (app) => app.stack.includes('Rust'),
+    },
+    {
+      slug: 'open-source-productivity-apps',
+      eyebrow: 'Productivity Guide',
+      title: 'Best Open-Source Productivity Apps (2026) — Free Notion, Excel, Slack & Jira Clones',
+      h1: 'Best open-source productivity apps',
+      description:
+        'Free, open-source replacements for Notion, Obsidian, Airtable, Excel, PowerPoint, Slack, Jira, Trello, Zoom, Todoist, and Confluence.',
+      intro:
+        'Fast, local-first and self-hostable workspaces for notes, spreadsheets, wikis, chat, and project management.',
+      filter: (app) => app.category === 'Productivity',
+    },
+  ];
+
+  const apps = await getApps();
+  return ROUNDUPS.map(({ filter, ...roundup }) => ({
+    params: { slug: roundup.slug },
+    props: {
+      roundup,
+      apps: sortApps(apps.filter(filter), 'popular'),
+      allRoundups: ROUNDUPS.map(({ slug, h1 }) => ({ slug, h1 })),
+    },
+  }));
+}
+
+interface Props {
+  roundup: Omit<Roundup, 'filter'>;
+  apps: AppView[];
+  allRoundups: Array<{ slug: string; h1: string }>;
+}
+
+const { roundup, apps, allRoundups } = Astro.props;
+const totalStars = apps.reduce((sum, app) => sum + (app.stars ?? 0), 0);
+
+const faqs = [
+  {
+    question: `What are the top picks in "${roundup.h1}"?`,
+    answer: `Our highest-starred verified picks include ${apps
+      .slice(0, 5)
+      .map((a) => `${a.name} (${a.replacementLabel || a.category})`)
+      .join(', ')}.`,
+  },
+  {
+    question: 'Are all listed apps free to use?',
+    answer: `Every app on this page is verified live and open-source or free/freemium — with direct links to the live app and public GitHub repository.`,
+  },
+];
+
+const structuredData = [
+  breadcrumbLd([
+    { name: 'Browse', path: '/' },
+    { name: roundup.h1, path: `/best/${roundup.slug}/` },
+  ]),
+  itemListLd(
+    roundup.h1,
+    apps.map((app) => ({ name: app.name, path: `/apps/${app.slug}/` })),
+    roundup.description,
+  ),
+  faqLd(faqs),
+];
+---
+
+<BaseLayout title={roundup.title} description={roundup.description} structuredData={structuredData}>
+  <div class="container">
+    <nav class="crumbs mono" aria-label="Breadcrumb">
+      <a href="/">Browse</a>
+      <span aria-hidden="true">/</span>
+      <span class="muted">{roundup.eyebrow}</span>
+    </nav>
+
+    <header class="hub-head">
+      <p class="eyebrow">
+        {roundup.eyebrow} · {apps.length} verified apps · {Math.round(totalStars / 1000)}k+ GitHub stars
+      </p>
+      <h1>{roundup.h1}</h1>
+      <p class="lede">{roundup.intro}</p>
+    </header>
+
+    <section class="section">
+      <div class="hub-grid">
+        {apps.map((app) => (
+          <AppCard app={app} />
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        {faqs.map((item, i) => (
+          <details class="faq-item" open={i === 0}>
+            <summary class="faq-item__q">{item.question}</summary>
+            <p class="faq-item__a">{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="head-rule">
+        <h2 class="head-rule__title">More curated guides</h2>
+      </div>
+      <div class="cluster">
+        {allRoundups
+          .filter((other) => other.slug !== roundup.slug)
+          .map((other) => (
+            <a class="chip" href={`/best/${other.slug}/`}>
+              {other.h1}
+            </a>
+          ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .crumbs {
+    display: flex;
+    gap: 0.5rem;
+    font-size: var(--step--2);
+    margin-block-end: var(--s5);
+  }
+  .crumbs a {
+    color: var(--ink-3);
+    text-decoration: none;
+  }
+  .hub-head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s3);
+    max-width: 66ch;
+    padding-block-end: var(--s6);
+    border-block-end: 1px solid var(--rule-soft);
+  }
+  .hub-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 1.25rem;
+  }
+</style>

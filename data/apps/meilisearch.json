@@ -1,0 +1,30 @@
+{
+  "name": "Meilisearch",
+  "tagline": "Lightning-fast Rust open-source search engine with typo tolerance and AI hybrid search",
+  "description": "An ultra-fast, MIT-licensed search engine written in Rust designed as a drop-in open-source alternative to Algolia. Delivers sub-50ms search-as-you-type with typo tolerance, faceted filtering, geo-search, and built-in vector/hybrid semantic search.",
+  "url": "https://www.meilisearch.com",
+  "repo": "https://github.com/meilisearch/meilisearch",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Algolia",
+      "kind": "alternative",
+      "note": "Sub-50ms typo-tolerant and hybrid vector search written in Rust without per-request billing."
+    }
+  ],
+  "tags": ["algolia", "search-engine", "rust", "hybrid-search", "open-source"],
+  "builtWith": ["GitHub Copilot", "Cursor"],
+  "stack": ["Rust", "Docker"],
+  "maker": {
+    "name": "Meilisearch",
+    "handle": "meilisearch",
+    "url": "https://github.com/meilisearch",
+    "avatar": "https://github.com/meilisearch.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-17",
+  "stars": 49500,
+  "featured": false,
+  "placeholder": false
+}

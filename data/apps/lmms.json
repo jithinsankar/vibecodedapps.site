@@ -1,0 +1,35 @@
+{
+  "name": "LMMS",
+  "tagline": "Free open-source cross-platform beatmaking DAW with piano roll, synths and VST support",
+  "description": "A complete, free open-source digital audio workstation modeled around the fast pattern-based beatmaking workflow of FL Studio. Includes a responsive piano roll, beat/bassline editor, built-in synthesizers, mixer FX channels, and VST instrument support across Windows, macOS, and Linux.",
+  "url": "https://lmms.io",
+  "repo": "https://github.com/LMMS/lmms",
+  "category": "Media",
+  "replaces": [
+    {
+      "product": "FL Studio",
+      "kind": "alternative",
+      "note": "Free cross-platform beat/bassline sequencer, piano roll and built-in synths with zero license fee."
+    },
+    {
+      "product": "Ableton Live",
+      "kind": "alternative",
+      "note": "Open-source electronic music production studio for Windows, macOS and Linux."
+    }
+  ],
+  "tags": ["fl-studio", "ableton", "daw", "beatmaking", "open-source"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["C++", "Qt"],
+  "maker": {
+    "name": "LMMS Contributors",
+    "handle": "LMMS",
+    "url": "https://github.com/LMMS",
+    "avatar": "https://github.com/LMMS.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 8400,
+  "featured": false,
+  "placeholder": false
+}

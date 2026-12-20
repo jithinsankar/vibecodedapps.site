@@ -1,0 +1,35 @@
+{
+  "name": "Ghost",
+  "tagline": "Independent open-source publishing, newsletter and paid membership platform replacing Substack",
+  "description": "A fast, modern MIT-licensed publishing platform built on Node.js for independent writers, newsletters, and media businesses. Combines a distraction-free editorial CMS with built-in email newsletters and native Stripe memberships—with 0% platform revenue share.",
+  "url": "https://ghost.org",
+  "repo": "https://github.com/TryGhost/Ghost",
+  "category": "Marketing",
+  "replaces": [
+    {
+      "product": "Substack",
+      "kind": "alternative",
+      "note": "Own your domain, subscribers and paid newsletter memberships with 0% revenue cut."
+    },
+    {
+      "product": "WordPress",
+      "kind": "alternative",
+      "note": "Clean modern Node.js CMS with built-in SEO, memberships and newsletter delivery out of the box."
+    }
+  ],
+  "tags": ["substack", "wordpress", "newsletter", "cms", "open-source"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["TypeScript", "Node.js", "Docker"],
+  "maker": {
+    "name": "Ghost Foundation",
+    "handle": "TryGhost",
+    "url": "https://github.com/TryGhost",
+    "avatar": "https://github.com/TryGhost.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-11",
+  "stars": 48400,
+  "featured": false,
+  "placeholder": false
+}

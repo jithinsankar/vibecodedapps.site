@@ -1,0 +1,30 @@
+{
+  "name": "Listmonk",
+  "tagline": "High-performance self-hosted newsletter and mailing list manager in a single Go binary",
+  "description": "A blazing-fast open-source newsletter and email campaign manager replacing Mailchimp for millions of subscribers on a $5 VPS. Ships as a single Go binary backed by PostgreSQL with templating, bounce tracking, analytics, and multi-SMTP throughput.",
+  "url": "https://listmonk.app",
+  "repo": "https://github.com/knadh/listmonk",
+  "category": "Marketing",
+  "replaces": [
+    {
+      "product": "Mailchimp",
+      "kind": "alternative",
+      "note": "Send high-volume newsletters via your own SMTP/SES from a single Go binary with zero subscriber taxes."
+    }
+  ],
+  "tags": ["mailchimp", "newsletter", "email-marketing", "go", "self-hosted"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["Go", "PostgreSQL", "Docker"],
+  "maker": {
+    "name": "Kailash Nadh",
+    "handle": "knadh",
+    "url": "https://github.com/knadh",
+    "avatar": "https://github.com/knadh.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-14",
+  "stars": 16500,
+  "featured": false,
+  "placeholder": false
+}

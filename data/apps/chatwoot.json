@@ -1,0 +1,35 @@
+{
+  "name": "Chatwoot",
+  "tagline": "Open-source customer support suite with live chat widget, shared inbox and help center",
+  "description": "A full-featured open-source alternative to Intercom and Zendesk. Unifies website live chat, email, WhatsApp, X, and Instagram messages into one collaborative team inbox with canned responses, automation rules, AI reply drafting, and a public help center.",
+  "url": "https://www.chatwoot.com",
+  "repo": "https://github.com/chatwoot/chatwoot",
+  "category": "Community",
+  "replaces": [
+    {
+      "product": "Intercom",
+      "kind": "alternative",
+      "note": "Embeddable live chat widget, help center and omnichannel inbox with no per-resolution fees."
+    },
+    {
+      "product": "Zendesk",
+      "kind": "alternative",
+      "note": "Self-hosted customer support ticketing and shared team inbox."
+    }
+  ],
+  "tags": ["intercom", "zendesk", "live-chat", "support", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["Ruby", "TypeScript", "PostgreSQL", "Redis", "Docker"],
+  "maker": {
+    "name": "Chatwoot",
+    "handle": "chatwoot",
+    "url": "https://github.com/chatwoot",
+    "avatar": "https://github.com/chatwoot.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-02-02",
+  "stars": 22600,
+  "featured": false,
+  "placeholder": false
+}

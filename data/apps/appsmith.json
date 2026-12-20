@@ -1,0 +1,30 @@
+{
+  "name": "Appsmith",
+  "tagline": "Open-source low-code builder for internal tools, admin panels and SQL/API dashboards",
+  "description": "An open-source platform for rapidly building internal admin dashboards, CRUD tools, and AI-assisted workflows connected directly to PostgreSQL, MongoDB, REST, and GraphQL APIs. Drag widgets onto a canvas, write JavaScript anywhere, and sync directly with Git.",
+  "url": "https://www.appsmith.com",
+  "repo": "https://github.com/appsmithorg/appsmith",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Retool",
+      "kind": "alternative",
+      "note": "Self-hosted internal tool and admin panel builder with Git sync and JavaScript bindings."
+    }
+  ],
+  "tags": ["retool", "internal-tools", "admin-panel", "low-code", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "React", "Docker"],
+  "maker": {
+    "name": "Appsmith",
+    "handle": "appsmithorg",
+    "url": "https://github.com/appsmithorg",
+    "avatar": "https://github.com/appsmithorg.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-20",
+  "stars": 36100,
+  "featured": false,
+  "placeholder": false
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Bruno",
+  "tagline": "Fast, Git-friendly open-source API client replacing Postman with local plain-text collections",
+  "description": "A lightweight, offline-first open-source API client built as a direct antidote to Postman's forced cloud accounts and heavy bloat. Stores every API collection directly inside your Git repository as readable Bru markup files so teams can review API changes in pull requests.\n\nMIT-licensed with zero cloud lock-in, CLI runner support, and instant startup.",
+  "url": "https://www.usebruno.com",
+  "repo": "https://github.com/usebruno/bruno",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Postman",
+      "kind": "alternative",
+      "note": "Offline-first API client that saves collections directly in Git without forced cloud sync."
+    }
+  ],
+  "tags": ["postman", "api-client", "git", "offline-first", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "React", "Electron", "Node.js"],
+  "maker": {
+    "name": "Anoop MD",
+    "handle": "usebruno",
+    "url": "https://github.com/usebruno",
+    "avatar": "https://github.com/usebruno.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-02-11",
+  "stars": 31800,
+  "featured": false,
+  "placeholder": false
+}

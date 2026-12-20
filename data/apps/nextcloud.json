@@ -1,0 +1,35 @@
+{
+  "name": "Nextcloud",
+  "tagline": "Self-hosted cloud file sync, collaborative docs and calendar suite replacing Dropbox",
+  "description": "The world's most popular self-hosted productivity and file-sync platform. Replaces Dropbox and Google Drive with cross-device desktop/mobile sync, end-to-end encryption, shareable links, and an ecosystem of collaborative office and calendar apps under your own control.",
+  "url": "https://nextcloud.com",
+  "repo": "https://github.com/nextcloud/server",
+  "category": "Utilities",
+  "replaces": [
+    {
+      "product": "Dropbox",
+      "kind": "alternative",
+      "note": "Full cross-device cloud file sync and sharing hosted on your own hardware."
+    },
+    {
+      "product": "Google Docs",
+      "kind": "alternative",
+      "note": "Self-hosted collaborative document editing and cloud storage."
+    }
+  ],
+  "tags": ["dropbox", "google-docs", "cloud-storage", "self-hosted", "open-source"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["PHP", "TypeScript", "PostgreSQL", "Docker"],
+  "maker": {
+    "name": "Nextcloud",
+    "handle": "nextcloud",
+    "url": "https://github.com/nextcloud",
+    "avatar": "https://github.com/nextcloud.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-05",
+  "stars": 28400,
+  "featured": false,
+  "placeholder": false
+}
