@@ -12,9 +12,21 @@
       "note": "Exact bezier booleans, SIMD rendering and native SVG/PDF/AI support in pure Rust."
     }
   ],
-  "tags": ["illustrator", "artcraft", "vector", "rust", "svg"],
-  "builtWith": ["Claude Code"],
-  "stack": ["Rust", "SIMD", "MCP"],
+  "tags": [
+    "illustrator",
+    "artcraft",
+    "vector",
+    "rust",
+    "svg"
+  ],
+  "builtWith": [
+    "Claude Code"
+  ],
+  "stack": [
+    "Rust",
+    "SIMD",
+    "MCP"
+  ],
   "maker": {
     "name": "Brandon Thomas",
     "handle": "storytold",
@@ -24,7 +36,7 @@
   "status": "wip",
   "pricing": "open-source",
   "launchedAt": "2026-11-05",
-  "stars": 2100,
+  "stars": 12676,
   "featured": false,
   "placeholder": false
 }

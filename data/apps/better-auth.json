@@ -17,9 +17,23 @@
       "note": "MIT open-source authentication, OAuth and SSO backed directly by your own database."
     }
   ],
-  "tags": ["clerk", "auth0", "authentication", "typescript", "open-source"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["TypeScript", "PostgreSQL", "Drizzle ORM", "Prisma"],
+  "tags": [
+    "clerk",
+    "auth0",
+    "authentication",
+    "typescript",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "PostgreSQL",
+    "Drizzle ORM",
+    "Prisma"
+  ],
   "maker": {
     "name": "Better Auth",
     "handle": "better-auth",
@@ -29,7 +43,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-02-28",
-  "stars": 14800,
+  "stars": 31166,
   "featured": false,
   "placeholder": false
 }

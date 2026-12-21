@@ -17,9 +17,23 @@
       "note": "Open-source blocks and databases without cloud lock-in."
     }
   ],
-  "tags": ["obsidian", "notion", "local-first", "whiteboard", "notes"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "React", "Rust", "CRDT"],
+  "tags": [
+    "obsidian",
+    "notion",
+    "local-first",
+    "whiteboard",
+    "notes"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Rust",
+    "CRDT"
+  ],
   "maker": {
     "name": "ToEverything",
     "handle": "toeverything",
@@ -29,7 +43,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-02-14",
-  "stars": 48500,
+  "stars": 83159,
   "featured": false,
   "placeholder": false
 }

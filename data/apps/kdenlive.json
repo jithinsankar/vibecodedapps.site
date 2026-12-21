@@ -17,9 +17,20 @@
       "note": "Free cross-platform desktop timeline video editor with zero license fee."
     }
   ],
-  "tags": ["davinci-resolve", "final-cut-pro", "video-editor", "nle", "open-source"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["C++", "Qt"],
+  "tags": [
+    "davinci-resolve",
+    "final-cut-pro",
+    "video-editor",
+    "nle",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "C++",
+    "Qt"
+  ],
   "maker": {
     "name": "KDE Community",
     "handle": "KDE",
@@ -29,7 +40,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-04",
-  "stars": 3700,
+  "stars": 6360,
   "featured": false,
   "placeholder": false
 }

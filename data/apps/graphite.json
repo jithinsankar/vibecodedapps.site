@@ -17,9 +17,23 @@
       "note": "Combines raster layers and live adjustment nodes without a monthly Adobe subscription."
     }
   ],
-  "tags": ["illustrator", "vector", "photoshop", "rust", "wasm"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["Rust", "WebAssembly", "TypeScript", "Svelte"],
+  "tags": [
+    "illustrator",
+    "vector",
+    "photoshop",
+    "rust",
+    "wasm"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Rust",
+    "WebAssembly",
+    "TypeScript",
+    "Svelte"
+  ],
   "maker": {
     "name": "Graphite Labs",
     "handle": "GraphiteEditor",
@@ -29,7 +43,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-04-22",
-  "stars": 11500,
+  "stars": 28323,
   "featured": false,
   "placeholder": false
 }

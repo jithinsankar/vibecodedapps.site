@@ -12,9 +12,23 @@
       "note": "Instant browser WebRTC video meetings and screen sharing with no 40-minute limit or install."
     }
   ],
-  "tags": ["zoom", "video-calls", "webrtc", "meetings", "open-source"],
-  "builtWith": ["GitHub Copilot", "Cursor"],
-  "stack": ["TypeScript", "Node.js", "WebRTC", "Docker"],
+  "tags": [
+    "zoom",
+    "video-calls",
+    "webrtc",
+    "meetings",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Cursor"
+  ],
+  "stack": [
+    "TypeScript",
+    "Node.js",
+    "WebRTC",
+    "Docker"
+  ],
   "maker": {
     "name": "Miroslav Pejic",
     "handle": "miroslavpejic85",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-19",
-  "stars": 3100,
+  "stars": 4978,
   "featured": false,
   "placeholder": false
 }

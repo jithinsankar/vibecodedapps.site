@@ -12,9 +12,21 @@
       "note": "Pure-Rust PSD layer editor with multithreaded rendering and native MCP automation for AI agents."
     }
   ],
-  "tags": ["photoshop", "artcraft", "rust", "mcp", "image-editor"],
-  "builtWith": ["Claude Code"],
-  "stack": ["Rust", "wgpu", "MCP"],
+  "tags": [
+    "photoshop",
+    "artcraft",
+    "rust",
+    "mcp",
+    "image-editor"
+  ],
+  "builtWith": [
+    "Claude Code"
+  ],
+  "stack": [
+    "Rust",
+    "wgpu",
+    "MCP"
+  ],
   "maker": {
     "name": "Brandon Thomas",
     "handle": "storytold",
@@ -24,7 +36,7 @@
   "status": "wip",
   "pricing": "open-source",
   "launchedAt": "2026-11-04",
-  "stars": 43700,
+  "stars": 85380,
   "featured": false,
   "placeholder": false
 }

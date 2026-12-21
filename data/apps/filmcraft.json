@@ -12,9 +12,22 @@
       "note": "Pure-Rust GPU-composited timeline editor with scopes, keyframes and MCP agent hooks."
     }
   ],
-  "tags": ["premiere-pro", "artcraft", "video-editor", "rust", "mcp"],
-  "builtWith": ["Claude Code"],
-  "stack": ["Rust", "wgpu", "WebAssembly", "MCP"],
+  "tags": [
+    "premiere-pro",
+    "artcraft",
+    "video-editor",
+    "rust",
+    "mcp"
+  ],
+  "builtWith": [
+    "Claude Code"
+  ],
+  "stack": [
+    "Rust",
+    "wgpu",
+    "WebAssembly",
+    "MCP"
+  ],
   "maker": {
     "name": "Brandon Thomas",
     "handle": "storytold",
@@ -24,7 +37,7 @@
   "status": "wip",
   "pricing": "open-source",
   "launchedAt": "2026-11-06",
-  "stars": 2400,
+  "stars": 20184,
   "featured": false,
   "placeholder": false
 }

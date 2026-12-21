@@ -12,9 +12,23 @@
       "note": "Full browser-based DAW with timeline, mixer, MIDI and automation—no macOS lock-in or license fee."
     }
   ],
-  "tags": ["daw", "logic-pro", "music-production", "midi", "web-audio"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["TypeScript", "Web Audio API", "AudioWorklet", "Canvas"],
+  "tags": [
+    "daw",
+    "logic-pro",
+    "music-production",
+    "midi",
+    "web-audio"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "TypeScript",
+    "Web Audio API",
+    "AudioWorklet",
+    "Canvas"
+  ],
   "maker": {
     "name": "André Michelle",
     "handle": "andremichelle",
@@ -24,7 +38,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-05-10",
-  "stars": 3800,
+  "stars": 2582,
   "featured": true,
   "placeholder": false
 }

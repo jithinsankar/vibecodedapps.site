@@ -12,9 +12,22 @@
       "note": "Self-hosted internal tool and admin panel builder with Git sync and JavaScript bindings."
     }
   ],
-  "tags": ["retool", "internal-tools", "admin-panel", "low-code", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "React", "Docker"],
+  "tags": [
+    "retool",
+    "internal-tools",
+    "admin-panel",
+    "low-code",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Docker"
+  ],
   "maker": {
     "name": "Appsmith",
     "handle": "appsmithorg",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-20",
-  "stars": 36100,
+  "stars": 41388,
   "featured": false,
   "placeholder": false
 }

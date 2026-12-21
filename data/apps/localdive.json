@@ -12,9 +12,21 @@
       "note": "Fully offline on-device speech, screen vision and desktop control powered by Ollama."
     }
   ],
-  "tags": ["skydive", "local-first", "privacy", "ollama", "desktop-agent"],
-  "builtWith": ["Claude Code"],
-  "stack": ["Python", "Rust", "Ollama"],
+  "tags": [
+    "skydive",
+    "local-first",
+    "privacy",
+    "ollama",
+    "desktop-agent"
+  ],
+  "builtWith": [
+    "Claude Code"
+  ],
+  "stack": [
+    "Python",
+    "Rust",
+    "Ollama"
+  ],
   "maker": {
     "name": "Eschatia Labs",
     "handle": "EschatiaLabs",
@@ -24,7 +36,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-12-06",
-  "stars": 1100,
+  "stars": 550,
   "featured": false,
   "placeholder": false
 }

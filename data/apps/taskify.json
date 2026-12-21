@@ -17,9 +17,23 @@
       "note": "Visual lightweight task tracking without enterprise workflow complexity."
     }
   ],
-  "tags": ["trello", "kanban", "project-management", "self-hosted", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["React", "Redux", "Node.js", "PostgreSQL"],
+  "tags": [
+    "trello",
+    "kanban",
+    "project-management",
+    "self-hosted",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "React",
+    "Redux",
+    "Node.js",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Planka Team",
     "handle": "plankanban",
@@ -29,7 +43,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2025-09-25",
-  "stars": 9600,
+  "stars": 12757,
   "featured": false,
   "placeholder": false
 }

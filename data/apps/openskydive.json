@@ -12,9 +12,22 @@
       "note": "Native SwiftUI macOS assistant with on-device speech, interruptible actions and OpenRouter."
     }
   ],
-  "tags": ["skydive", "macos", "swiftui", "desktop-agent", "openrouter"],
-  "builtWith": ["Claude Code", "Codex"],
-  "stack": ["Swift", "SwiftUI", "AppKit"],
+  "tags": [
+    "skydive",
+    "macos",
+    "swiftui",
+    "desktop-agent",
+    "openrouter"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Codex"
+  ],
+  "stack": [
+    "Swift",
+    "SwiftUI",
+    "AppKit"
+  ],
   "maker": {
     "name": "UllrAI",
     "handle": "UllrAI",
@@ -24,7 +37,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-12-04",
-  "stars": 950,
+  "stars": 64,
   "featured": false,
   "placeholder": false
 }

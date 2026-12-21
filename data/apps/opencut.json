@@ -17,9 +17,24 @@
       "note": "Local-first short-form and timeline editing with zero watermarks or forced cloud accounts."
     }
   ],
-  "tags": ["video-editor", "premiere-pro", "capcut", "timeline", "open-source"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["TypeScript", "Next.js", "React", "Rust", "WebCodecs"],
+  "tags": [
+    "video-editor",
+    "premiere-pro",
+    "capcut",
+    "timeline",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "React",
+    "Rust",
+    "WebCodecs"
+  ],
   "maker": {
     "name": "OpenCut Contributors",
     "handle": "OpenCut-app",
@@ -29,7 +44,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-06-15",
-  "stars": 14200,
+  "stars": 100801,
   "featured": true,
   "placeholder": false
 }

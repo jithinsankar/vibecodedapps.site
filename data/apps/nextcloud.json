@@ -17,9 +17,22 @@
       "note": "Self-hosted collaborative document editing and cloud storage."
     }
   ],
-  "tags": ["dropbox", "google-docs", "cloud-storage", "self-hosted", "open-source"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["PHP", "TypeScript", "PostgreSQL", "Docker"],
+  "tags": [
+    "dropbox",
+    "google-docs",
+    "cloud-storage",
+    "self-hosted",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "PHP",
+    "TypeScript",
+    "PostgreSQL",
+    "Docker"
+  ],
   "maker": {
     "name": "Nextcloud",
     "handle": "nextcloud",
@@ -29,7 +42,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-05",
-  "stars": 28400,
+  "stars": 37940,
   "featured": false,
   "placeholder": false
 }

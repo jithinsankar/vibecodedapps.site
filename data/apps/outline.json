@@ -12,9 +12,24 @@
       "note": "Blazing-fast multiplayer Markdown team wiki with instant search and zero Atlassian bloat."
     }
   ],
-  "tags": ["confluence", "wiki", "knowledge-base", "markdown", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "React", "Node.js", "PostgreSQL", "Redis"],
+  "tags": [
+    "confluence",
+    "wiki",
+    "knowledge-base",
+    "markdown",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Redis"
+  ],
   "maker": {
     "name": "Outline",
     "handle": "outline",
@@ -24,7 +39,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-24",
-  "stars": 30200,
+  "stars": 41615,
   "featured": false,
   "placeholder": false
 }

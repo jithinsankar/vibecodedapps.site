@@ -12,9 +12,23 @@
       "note": "OpenTelemetry logs, APM traces and metrics on ClickHouse without per-host Datadog bills."
     }
   ],
-  "tags": ["datadog", "apm", "observability", "clickhouse", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Go", "ClickHouse", "Docker"],
+  "tags": [
+    "datadog",
+    "apm",
+    "observability",
+    "clickhouse",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Go",
+    "ClickHouse",
+    "Docker"
+  ],
   "maker": {
     "name": "SigNoz",
     "handle": "SigNoz",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-21",
-  "stars": 21400,
+  "stars": 32872,
   "featured": false,
   "placeholder": false
 }

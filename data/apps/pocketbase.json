@@ -17,19 +17,32 @@
       "note": "Ultra-lightweight zero-ops alternative when you want one binary instead of a Postgres stack."
     }
   ],
-  "tags": ["firebase", "supabase", "sqlite", "go", "open-source"],
-  "builtWith": ["GitHub Copilot", "Claude Code"],
-  "stack": ["Go", "SQLite", "Svelte"],
+  "tags": [
+    "firebase",
+    "supabase",
+    "sqlite",
+    "go",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Claude Code"
+  ],
+  "stack": [
+    "Go",
+    "SQLite",
+    "Svelte"
+  ],
   "maker": {
     "name": "Gani",
     "handle": "ganigeorgiev",
     "url": "https://github.com/ganigeorgiev",
     "avatar": "https://github.com/ganigeorgiev.png"
   },
-  "status": "live",
+  "status": "archived",
   "pricing": "open-source",
   "launchedAt": "2026-01-13",
-  "stars": 45200,
+  "stars": 61570,
   "featured": false,
   "placeholder": false
 }

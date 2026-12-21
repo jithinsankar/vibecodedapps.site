@@ -17,9 +17,22 @@
       "note": "Open-source collaborative web spreadsheets you can self-host or embed."
     }
   ],
-  "tags": ["excel", "google-sheets", "spreadsheet", "canvas", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Canvas", "React"],
+  "tags": [
+    "excel",
+    "google-sheets",
+    "spreadsheet",
+    "canvas",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Canvas",
+    "React"
+  ],
   "maker": {
     "name": "DreamNum",
     "handle": "dream-num",
@@ -29,7 +42,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-03-14",
-  "stars": 9400,
+  "stars": 32717,
   "featured": false,
   "placeholder": false
 }

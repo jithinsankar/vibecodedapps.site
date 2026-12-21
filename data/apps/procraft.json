@@ -12,9 +12,24 @@
       "note": "Custom Rust GPU brush engine with .brushset import, layers and gestures on Android, Windows and Linux."
     }
   ],
-  "tags": ["procreate", "painting", "rust", "illustration", "brushes"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["Rust", "wgpu", "Android", "Linux", "Windows"],
+  "tags": [
+    "procreate",
+    "painting",
+    "rust",
+    "illustration",
+    "brushes"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "Rust",
+    "wgpu",
+    "Android",
+    "Linux",
+    "Windows"
+  ],
   "maker": {
     "name": "BearCraft Studios",
     "handle": "bearcraft-studios",
@@ -24,7 +39,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-10-12",
-  "stars": 1500,
+  "stars": 1609,
   "featured": true,
   "placeholder": false
 }

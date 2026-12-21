@@ -12,9 +12,23 @@
       "note": "Modular open-source TypeScript commerce engine with zero platform transaction cuts."
     }
   ],
-  "tags": ["shopify", "ecommerce", "headless", "typescript", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Next.js", "PostgreSQL", "Redis"],
+  "tags": [
+    "shopify",
+    "ecommerce",
+    "headless",
+    "typescript",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "PostgreSQL",
+    "Redis"
+  ],
   "maker": {
     "name": "Medusa",
     "handle": "medusajs",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-27",
-  "stars": 28600,
+  "stars": 37801,
   "featured": false,
   "placeholder": false
 }

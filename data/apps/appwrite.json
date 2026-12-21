@@ -12,9 +12,22 @@
       "note": "Self-hosted open-source auth, real-time databases, storage and functions without Firebase billing spikes."
     }
   ],
-  "tags": ["firebase", "baas", "self-hosted", "docker", "open-source"],
-  "builtWith": ["GitHub Copilot", "Cursor"],
-  "stack": ["TypeScript", "PHP", "Docker"],
+  "tags": [
+    "firebase",
+    "baas",
+    "self-hosted",
+    "docker",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Cursor"
+  ],
+  "stack": [
+    "TypeScript",
+    "PHP",
+    "Docker"
+  ],
   "maker": {
     "name": "Appwrite",
     "handle": "appwrite",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-09",
-  "stars": 48600,
+  "stars": 59113,
   "featured": false,
   "placeholder": false
 }

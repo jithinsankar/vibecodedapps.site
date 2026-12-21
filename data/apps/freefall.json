@@ -12,9 +12,23 @@
       "note": "MIT-licensed BYOK Skydive clone with voice control, visual screen hints, dry-run safety and Ollama."
     }
   ],
-  "tags": ["skydive", "desktop-agent", "voice-ai", "computer-use", "ollama"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["Python", "Swift", "Rust", "Ollama"],
+  "tags": [
+    "skydive",
+    "desktop-agent",
+    "voice-ai",
+    "computer-use",
+    "ollama"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "Python",
+    "Swift",
+    "Rust",
+    "Ollama"
+  ],
   "maker": {
     "name": "Walid Boulanouar",
     "handle": "walidboulanouar",
@@ -24,7 +38,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-12-02",
-  "stars": 3200,
+  "stars": 37727,
   "featured": true,
   "placeholder": false
 }

@@ -17,9 +17,21 @@
       "note": "Delete words from the transcript to edit screen recordings right in the browser, open source."
     }
   ],
-  "tags": ["loom", "screen-recording", "video", "transcript-editing", "open-source"],
-  "builtWith": ["Codex"],
-  "stack": ["TypeScript", "React", "Cloudflare Workers"],
+  "tags": [
+    "loom",
+    "screen-recording",
+    "video",
+    "transcript-editing",
+    "open-source"
+  ],
+  "builtWith": [
+    "Codex"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Cloudflare Workers"
+  ],
   "maker": {
     "name": "Ankur Shrestha",
     "handle": "ankurmans",
@@ -27,5 +39,6 @@
   },
   "status": "live",
   "pricing": "open-source",
-  "launchedAt": "2026-11-21"
+  "launchedAt": "2026-11-21",
+  "stars": 588
 }

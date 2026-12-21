@@ -17,9 +17,24 @@
       "note": "Self-hosted customer support ticketing and shared team inbox."
     }
   ],
-  "tags": ["intercom", "zendesk", "live-chat", "support", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["Ruby", "TypeScript", "PostgreSQL", "Redis", "Docker"],
+  "tags": [
+    "intercom",
+    "zendesk",
+    "live-chat",
+    "support",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Ruby",
+    "TypeScript",
+    "PostgreSQL",
+    "Redis",
+    "Docker"
+  ],
   "maker": {
     "name": "Chatwoot",
     "handle": "chatwoot",
@@ -29,7 +44,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-02-02",
-  "stars": 22600,
+  "stars": 41736,
   "featured": false,
   "placeholder": false
 }

@@ -12,9 +12,22 @@
       "note": "Open-source VS Code fork with inline AI diffs, agent mode and direct BYOK / Ollama model connections."
     }
   ],
-  "tags": ["cursor", "ai-ide", "code-editor", "ollama", "open-source"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["TypeScript", "Electron", "React"],
+  "tags": [
+    "cursor",
+    "ai-ide",
+    "code-editor",
+    "ollama",
+    "open-source"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "TypeScript",
+    "Electron",
+    "React"
+  ],
   "maker": {
     "name": "Void Team",
     "handle": "voideditor",
@@ -24,7 +37,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-04-12",
-  "stars": 21500,
+  "stars": 28677,
   "featured": false,
   "placeholder": false
 }

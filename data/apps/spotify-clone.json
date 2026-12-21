@@ -12,9 +12,23 @@
       "note": "Stream your own music library from anywhere with a sleek Spotify-like web UI and mobile apps."
     }
   ],
-  "tags": ["spotify", "music", "streaming", "self-hosted", "open-source"],
-  "builtWith": ["GitHub Copilot", "Cursor"],
-  "stack": ["Go", "React", "TypeScript", "SQLite"],
+  "tags": [
+    "spotify",
+    "music",
+    "streaming",
+    "self-hosted",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Cursor"
+  ],
+  "stack": [
+    "Go",
+    "React",
+    "TypeScript",
+    "SQLite"
+  ],
   "maker": {
     "name": "Navidrome Contributors",
     "handle": "navidrome",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2025-10-20",
-  "stars": 14100,
+  "stars": 25462,
   "featured": false,
   "placeholder": false
 }

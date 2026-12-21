@@ -12,9 +12,21 @@
       "note": "Pure-Rust compositing timelines and keyframe motion graphics with scriptable JSON/MCP control."
     }
   ],
-  "tags": ["after-effects", "artcraft", "motion-graphics", "rust", "mcp"],
-  "builtWith": ["Claude Code"],
-  "stack": ["Rust", "wgpu", "MCP"],
+  "tags": [
+    "after-effects",
+    "artcraft",
+    "motion-graphics",
+    "rust",
+    "mcp"
+  ],
+  "builtWith": [
+    "Claude Code"
+  ],
+  "stack": [
+    "Rust",
+    "wgpu",
+    "MCP"
+  ],
   "maker": {
     "name": "Brandon Thomas",
     "handle": "storytold",
@@ -24,7 +36,7 @@
   "status": "wip",
   "pricing": "open-source",
   "launchedAt": "2026-11-08",
-  "stars": 1900,
+  "stars": 10028,
   "featured": false,
   "placeholder": false
 }

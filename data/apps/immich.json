@@ -12,9 +12,24 @@
       "note": "Self-hosted mobile photo backup with on-device ML search and zero cloud storage subscriptions."
     }
   ],
-  "tags": ["google-photos", "self-hosted", "photos", "backup", "ai-search"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Flutter", "SvelteKit", "PostgreSQL", "Python"],
+  "tags": [
+    "google-photos",
+    "self-hosted",
+    "photos",
+    "backup",
+    "ai-search"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Flutter",
+    "SvelteKit",
+    "PostgreSQL",
+    "Python"
+  ],
   "maker": {
     "name": "Immich Contributors",
     "handle": "immich-app",
@@ -24,7 +39,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-28",
-  "stars": 62000,
+  "stars": 123355,
   "featured": false,
   "placeholder": false
 }

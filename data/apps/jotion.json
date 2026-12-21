@@ -12,9 +12,23 @@
       "note": "Fast native Rust + Flutter workspace with nested docs, databases and full data ownership."
     }
   ],
-  "tags": ["notion", "workspace", "notes", "rust", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["Rust", "Flutter", "TypeScript", "PostgreSQL"],
+  "tags": [
+    "notion",
+    "workspace",
+    "notes",
+    "rust",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Rust",
+    "Flutter",
+    "TypeScript",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "AppFlowy",
     "handle": "AppFlowy-IO",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2025-11-14",
-  "stars": 62500,
+  "stars": 80734,
   "featured": false,
   "placeholder": false
 }
