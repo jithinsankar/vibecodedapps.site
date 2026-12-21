@@ -1,0 +1,35 @@
+{
+  "name": "Kdenlive",
+  "tagline": "Free open-source multi-track desktop video editor replacing DaVinci Resolve and Final Cut Pro",
+  "description": "A powerful, cross-platform non-linear video editor for Linux, Windows, and macOS featuring multi-track timelines, proxy editing, keyframable effects, color scopes, and hardware-accelerated rendering—completely free and open source under GPL.",
+  "url": "https://kdenlive.org",
+  "repo": "https://github.com/KDE/kdenlive",
+  "category": "Media",
+  "replaces": [
+    {
+      "product": "DaVinci Resolve",
+      "kind": "alternative",
+      "note": "Lightweight open-source multi-track NLE with proxy workflows and color scopes on Linux, Windows and Mac."
+    },
+    {
+      "product": "Final Cut Pro",
+      "kind": "alternative",
+      "note": "Free cross-platform desktop timeline video editor with zero license fee."
+    }
+  ],
+  "tags": ["davinci-resolve", "final-cut-pro", "video-editor", "nle", "open-source"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["C++", "Qt"],
+  "maker": {
+    "name": "KDE Community",
+    "handle": "KDE",
+    "url": "https://github.com/KDE",
+    "avatar": "https://github.com/KDE.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-04",
+  "stars": 3700,
+  "featured": false,
+  "placeholder": false
+}

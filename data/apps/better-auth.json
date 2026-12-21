@@ -1,0 +1,35 @@
+{
+  "name": "Better Auth",
+  "tagline": "Comprehensive TypeScript open-source authentication framework replacing Clerk and Auth0",
+  "description": "The modern MIT-licensed TypeScript authentication library built so your users live in your own database—never locked inside a SaaS vendor. Ships with email/password, OAuth, passkeys, 2FA, multi-tenant organizations, and plugins for Next.js, Astro, Drizzle, and Prisma.",
+  "url": "https://www.better-auth.com",
+  "repo": "https://github.com/better-auth/better-auth",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Clerk",
+      "kind": "alternative",
+      "note": "Self-owned TypeScript auth with organizations, passkeys and zero MAU pricing cliffs."
+    },
+    {
+      "product": "Auth0",
+      "kind": "alternative",
+      "note": "MIT open-source authentication, OAuth and SSO backed directly by your own database."
+    }
+  ],
+  "tags": ["clerk", "auth0", "authentication", "typescript", "open-source"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["TypeScript", "PostgreSQL", "Drizzle ORM", "Prisma"],
+  "maker": {
+    "name": "Better Auth",
+    "handle": "better-auth",
+    "url": "https://github.com/better-auth",
+    "avatar": "https://github.com/better-auth.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-02-28",
+  "stars": 14800,
+  "featured": false,
+  "placeholder": false
+}

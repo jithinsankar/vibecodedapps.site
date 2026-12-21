@@ -1,0 +1,30 @@
+{
+  "name": "LanguageTool",
+  "tagline": "Open-source multilingual grammar, style and spell checker replacing Grammarly with self-hosting",
+  "description": "A privacy-respecting open-source writing assistant supporting 30+ languages across browser extensions, desktop editors, and self-hosted APIs. Catches grammar, punctuation, and style errors without forcing your private drafts through proprietary cloud trackers.",
+  "url": "https://languagetool.org",
+  "repo": "https://github.com/languagetool-org/languagetool",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "Grammarly",
+      "kind": "alternative",
+      "note": "Open-source multilingual grammar and style checker you can self-host privately."
+    }
+  ],
+  "tags": ["grammarly", "writing", "grammar", "self-hosted", "open-source"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["Java", "TypeScript", "Docker"],
+  "maker": {
+    "name": "LanguageTool",
+    "handle": "languagetool-org",
+    "url": "https://github.com/languagetool-org",
+    "avatar": "https://github.com/languagetool-org.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 12700,
+  "featured": false,
+  "placeholder": false
+}

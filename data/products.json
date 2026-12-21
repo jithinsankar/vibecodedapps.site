@@ -1208,5 +1208,25 @@
     "summary": "Live voice-and-vision desktop automation agent that sees your screen and acts on it.",
     "gap": "Low-latency screen vision, safe opt-in action control, BYOK model freedom (Claude, Gemini, Ollama) and cross-platform Windows/Linux support.",
     "aliases": ["skydive", "openai skydive", "chatgpt skydive", "desktop agent", "voice computer use", "screen assistant"]
+  },
+  {
+    "name": "Rewind AI",
+    "slug": "rewind-ai",
+    "vendor": "Limitless",
+    "section": "AI & Agents",
+    "homepage": "https://www.limitless.ai",
+    "summary": "Personalized photographic memory that records your screen and meetings for AI search.",
+    "gap": "100% local-first capture, low CPU/battery footprint and native MCP integration so your own AI agents can query your context privately.",
+    "aliases": ["rewind", "rewind ai", "limitless", "photographic memory", "screen memory", "meeting recorder"]
+  },
+  {
+    "name": "Klack",
+    "slug": "klack",
+    "vendor": "Klack",
+    "section": "Utilities",
+    "homepage": "https://tryklack.com",
+    "summary": "Satisfying mechanical keyboard typing sounds for macOS.",
+    "gap": "Zero-latency audio triggers and cross-platform Windows + macOS support with real recorded switch packs.",
+    "aliases": ["klack", "keyboard sounds", "mechanical keyboard sound", "typing sound app"]
   }
 ]

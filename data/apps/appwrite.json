@@ -1,0 +1,30 @@
+{
+  "name": "Appwrite",
+  "tagline": "Open-source backend-as-a-service replacing Firebase with auth, databases, storage and functions",
+  "description": "A complete, self-hostable open-source backend platform built as a drop-in alternative to Firebase. Includes authentication, real-time databases, file storage, serverless cloud functions, and SDKs for web, Flutter, iOS, and Android.\n\nDeploy via Docker on any server with zero vendor lock-in or surprise Firestore read bills.",
+  "url": "https://appwrite.io",
+  "repo": "https://github.com/appwrite/appwrite",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Firebase",
+      "kind": "alternative",
+      "note": "Self-hosted open-source auth, real-time databases, storage and functions without Firebase billing spikes."
+    }
+  ],
+  "tags": ["firebase", "baas", "self-hosted", "docker", "open-source"],
+  "builtWith": ["GitHub Copilot", "Cursor"],
+  "stack": ["TypeScript", "PHP", "Docker"],
+  "maker": {
+    "name": "Appwrite",
+    "handle": "appwrite",
+    "url": "https://github.com/appwrite",
+    "avatar": "https://github.com/appwrite.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 48600,
+  "featured": false,
+  "placeholder": false
+}

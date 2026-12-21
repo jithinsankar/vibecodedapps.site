@@ -1,0 +1,30 @@
+{
+  "name": "SigNoz",
+  "tagline": "Open-source OpenTelemetry observability platform replacing Datadog for logs, traces and metrics",
+  "description": "A unified open-source APM and observability suite built natively on OpenTelemetry and ClickHouse to replace expensive Datadog bills. View distributed traces, structured logs, service maps, and custom alerts in a single clean interface you can self-host.",
+  "url": "https://signoz.io",
+  "repo": "https://github.com/SigNoz/signoz",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Datadog",
+      "kind": "alternative",
+      "note": "OpenTelemetry logs, APM traces and metrics on ClickHouse without per-host Datadog bills."
+    }
+  ],
+  "tags": ["datadog", "apm", "observability", "clickhouse", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Go", "ClickHouse", "Docker"],
+  "maker": {
+    "name": "SigNoz",
+    "handle": "SigNoz",
+    "url": "https://github.com/SigNoz",
+    "avatar": "https://github.com/SigNoz.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-21",
+  "stars": 21400,
+  "featured": false,
+  "placeholder": false
+}

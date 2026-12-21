@@ -1,0 +1,30 @@
+{
+  "name": "Flow Launcher",
+  "tagline": "Fast open-source keyboard launcher for Windows bringing Raycast-style speed and plugins",
+  "description": "An instant, MIT-licensed keyboard launcher and command palette for Windows that brings Raycast and Alfred-grade productivity beyond macOS. Search files, launch apps, run web queries, calculate, manage clipboard history, and install 100+ community plugins with zero lag.",
+  "url": "https://www.flowlauncher.com",
+  "repo": "https://github.com/Flow-Launcher/Flow.Launcher",
+  "category": "Utilities",
+  "replaces": [
+    {
+      "product": "Raycast",
+      "kind": "alternative",
+      "note": "Open-source instant keyboard launcher and plugin ecosystem built natively for Windows."
+    }
+  ],
+  "tags": ["raycast", "launcher", "windows", "keyboard", "open-source"],
+  "builtWith": ["GitHub Copilot", "Cursor"],
+  "stack": ["C#", "Python", "TypeScript"],
+  "maker": {
+    "name": "Flow Launcher",
+    "handle": "Flow-Launcher",
+    "url": "https://github.com/Flow-Launcher",
+    "avatar": "https://github.com/Flow-Launcher.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-15",
+  "stars": 9800,
+  "featured": false,
+  "placeholder": false
+}

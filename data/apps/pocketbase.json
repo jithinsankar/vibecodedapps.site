@@ -1,0 +1,35 @@
+{
+  "name": "PocketBase",
+  "tagline": "Open-source real-time backend in 1 single Go executable with embedded SQLite, auth and admin UI",
+  "description": "A remarkably fast, single-binary open-source backend that replaces Firebase and heavy SaaS backends for indie apps. Bundles an embedded SQLite database with real-time subscriptions, built-in OAuth/email auth, file storage, and a clean admin dashboard in one zero-dependency Go file.",
+  "url": "https://pocketbase.io",
+  "repo": "https://github.com/pocketbase/pocketbase",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Firebase",
+      "kind": "alternative",
+      "note": "Single-file Go + SQLite real-time backend with built-in auth and admin UI."
+    },
+    {
+      "product": "Supabase",
+      "kind": "alternative",
+      "note": "Ultra-lightweight zero-ops alternative when you want one binary instead of a Postgres stack."
+    }
+  ],
+  "tags": ["firebase", "supabase", "sqlite", "go", "open-source"],
+  "builtWith": ["GitHub Copilot", "Claude Code"],
+  "stack": ["Go", "SQLite", "Svelte"],
+  "maker": {
+    "name": "Gani",
+    "handle": "ganigeorgiev",
+    "url": "https://github.com/ganigeorgiev",
+    "avatar": "https://github.com/ganigeorgiev.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-13",
+  "stars": 45200,
+  "featured": false,
+  "placeholder": false
+}

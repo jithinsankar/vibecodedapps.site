@@ -1,0 +1,30 @@
+{
+  "name": "Medusa",
+  "tagline": "Open-source headless commerce platform replacing Shopify with full code ownership",
+  "description": "A modular, MIT-licensed TypeScript ecommerce engine built for developers and brands outgrowing Shopify's app fees and checkout restrictions. Ships with multi-currency carts, inventory, orders, admin dashboard, and customizable Next.js storefronts.",
+  "url": "https://medusajs.com",
+  "repo": "https://github.com/medusajs/medusa",
+  "category": "Finance",
+  "replaces": [
+    {
+      "product": "Shopify",
+      "kind": "alternative",
+      "note": "Modular open-source TypeScript commerce engine with zero platform transaction cuts."
+    }
+  ],
+  "tags": ["shopify", "ecommerce", "headless", "typescript", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Next.js", "PostgreSQL", "Redis"],
+  "maker": {
+    "name": "Medusa",
+    "handle": "medusajs",
+    "url": "https://github.com/medusajs",
+    "avatar": "https://github.com/medusajs.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-27",
+  "stars": 28600,
+  "featured": false,
+  "placeholder": false
+}

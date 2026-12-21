@@ -1,0 +1,27 @@
+{
+  "name": "ReMynd",
+  "tagline": "Local photographic memory for your Mac and AI agents with MCP, Claude Code and Codex support",
+  "description": "A macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your machine by default.\n\nWorks directly with Claude Code, Codex, or any MCP agent on the free plan, with zero-retention cloud endpoints when you opt in.",
+  "url": "https://remyndai.com",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "Rewind AI",
+      "kind": "alternative",
+      "note": "Local-first macOS screen & audio memory with native MCP integration for Claude Code and Codex."
+    }
+  ],
+  "tags": ["rewind", "mcp", "macos", "local-first", "ai-agents"],
+  "builtWith": ["Claude Code", "Codex"],
+  "stack": ["Swift", "MCP", "macOS"],
+  "maker": {
+    "name": "Tony Udotong",
+    "handle": "uda-eth",
+    "url": "https://x.com/ReMyndAI"
+  },
+  "status": "live",
+  "pricing": "freemium",
+  "launchedAt": "2026-12-10",
+  "featured": false,
+  "placeholder": false
+}
