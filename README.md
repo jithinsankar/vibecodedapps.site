@@ -7,9 +7,11 @@
 <br />
 <br />
 
-# ⚡ Vibecoded Directory
+# ⚡ [vibecodedapps.site](https://vibecodedapps.site)
 
-**Discover real open-source & vibecoded clones of Photoshop, Premiere Pro, Procreate, Logic Pro, Cursor, OpenAI Skydive & more.**
+### The Open-Source Directory of Vibecoded Apps & Software Clones
+
+**🌐 Live at [https://vibecodedapps.site](https://vibecodedapps.site)** — Discover real open-source & vibecoded clones of Photoshop, Premiere Pro, Procreate, Logic Pro, Cursor, OpenAI Skydive & more.
 
 <p>
   <a href="https://vibecodedapps.site"><img src="https://img.shields.io/badge/Live%20Site-vibecodedapps.site-0f0f12?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" /></a>
