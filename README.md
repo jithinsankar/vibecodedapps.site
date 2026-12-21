@@ -1,275 +1,169 @@
-# Vibecoded Directory
+<div align="center">
 
-An open-source directory of apps that people actually shipped with AI coding tools, organised around
-one question:
+<a href="https://vibecodedapps.site">
+  <img src="public/og.png" alt="Vibecoded — Free Open-Source & Vibecoded Software Alternatives" width="100%" />
+</a>
 
-> **Is there a vibecoded clone of ___?**
+<br />
+<br />
 
-Every listing declares what it stands in for: Photoshop, Procreate, Notion, Google Sheets. The
-directory answers the question either way. Where something exists, you get the alternatives with a
-line on what each does differently. Where nothing exists, you get an honest "not yet", what a clone
-would have to get right, and an invitation to build it.
+# ⚡ Vibecoded Directory
 
-The listings **are** the project: one small JSON file per app in [`data/apps/`](data/apps). Add a
-file, open a pull request, and the site rebuilds itself. No database, no admin panel, no CMS.
+**Discover real open-source & vibecoded clones of Photoshop, Premiere Pro, Procreate, Logic Pro, Cursor, OpenAI Skydive & more.**
 
-- **Stack:** Astro 5 (static output) + Zod, hand-written CSS, ~3 kB of client-side JavaScript
-- **Design:** a printed catalogue: bone paper, ink, one vermilion accent, serif display, mono metadata
-- **Licence:** MIT (code, listings and the product catalogue)
+<p>
+  <a href="https://vibecodedapps.site"><img src="https://img.shields.io/badge/Live%20Site-vibecodedapps.site-0f0f12?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" /></a>
+  <a href="https://github.com/jithinsankar/vibecodedapps.site/stargazers"><img src="https://img.shields.io/github/stars/jithinsankar/vibecodedapps.site?style=for-the-badge&color=f59e0b&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/jithinsankar/vibecodedapps.site/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-16a34a?style=for-the-badge" alt="PRs Welcome" /></a>
+  <a href="https://astro.build"><img src="https://img.shields.io/badge/Astro-5-bc52ee?style=for-the-badge&logo=astro&logoColor=white" alt="Astro 5" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2563eb?style=for-the-badge" alt="MIT License" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Verified%20Apps-70-0f0f12?style=flat-square" alt="70 Verified Apps" />
+  <img src="https://img.shields.io/badge/Products%20Covered-78%20%2F%20123-16a34a?style=flat-square" alt="78 of 123 Products Covered" />
+  <img src="https://img.shields.io/badge/Static%20Pages-364-2563eb?style=flat-square" alt="364 Static Pages" />
+  <img src="https://img.shields.io/badge/AI%20Ready-llms.txt-7c3aed?style=flat-square" alt="llms.txt" />
+</p>
+
+<p>
+  <a href="https://vibecodedapps.site"><strong>🌐 Browse Directory</strong></a> ·
+  <a href="https://vibecodedapps.site/clones/"><strong>🔁 All 123 Replacements</strong></a> ·
+  <a href="https://vibecodedapps.site/alternatives/adobe/"><strong>🎨 Open-Source Adobe Suite</strong></a> ·
+  <a href="https://vibecodedapps.site/clone/openai-skydive/"><strong>🤖 OpenAI Skydive Clones</strong></a> ·
+  <a href="https://vibecodedapps.site/submit/"><strong>➕ Submit an App</strong></a>
+</p>
+
+</div>
 
 ---
 
-## Quick start
+## 🎯 What is Vibecoded?
+
+An open-source, git-backed directory of apps actually shipped with AI coding tools (**Claude Code**, **Cursor**, **Codex**, **v0**, **Bolt**, **GitHub Copilot**), organized around one simple question:
+
+> **Is there a vibecoded / open-source clone of ___?**
+
+Every listing declares the incumbent software it replaces (`Adobe Photoshop`, `Premiere Pro`, `Procreate`, `Logic Pro`, `OpenAI Skydive`, `Cursor`, `Notion`, `Zapier`, `1Password`, etc.), what it does differently, and the AI tools + tech stack used to build it. Where nothing exists yet, the directory gives an honest **"Not yet"** alongside the exact bar a replacement would have to clear.
+
+- **Git-backed:** Every listing is one small JSON file in [`data/apps/`](data/apps). Open a PR or submit an issue and the site rebuilds automatically.
+- **Zero bloat:** Built with **Astro 5** (static HTML) + **Zod** schema validation, clean Mobbin-inspired UI, real app & product icons, and ~2 kB of client-side JS.
+- **Verified live links:** CI validates every schema and external URL (`npm run validate:links`).
+
+---
+
+## 🔥 Popular Guides & Replacement Hubs
+
+| Hub | What you'll find | Live Page |
+| --- | --- | --- |
+| **🎨 Open-Source Adobe Suite** | PhotoCraft, Compositor, FilmCraft, OpenCut, EffectCraft, VectorCraft, Graphite, LightCraft, Penpot | [vibecodedapps.site/alternatives/adobe/](https://vibecodedapps.site/alternatives/adobe/) |
+| **🤖 OpenAI Skydive Clones** | Freefall, Opensky, Localdive, OpenSkydive (BYOK & local Ollama desktop agents) | [vibecodedapps.site/best/openai-skydive-clones/](https://vibecodedapps.site/best/openai-skydive-clones/) |
+| **🎬 Best Free Video Editors** | OpenCut, FilmCraft, Kdenlive, Vertov, Cap (Premiere Pro, CapCut, Loom & Descript clones) | [vibecodedapps.site/best/free-video-editors/](https://vibecodedapps.site/best/free-video-editors/) |
+| **🖌️ Best Free Design Tools** | ProCraft (Procreate), Compositor, Graphite, Onlook (Webflow), Penpot (Figma) | [vibecodedapps.site/best/free-design-tools/](https://vibecodedapps.site/best/free-design-tools/) |
+| **⚡ Best Vibe Coding Apps** | Top open-source clones built with Claude Code, Cursor & Codex | [vibecodedapps.site/best/vibe-coding-apps/](https://vibecodedapps.site/best/vibe-coding-apps/) |
+| **🦀 Best Rust Creative Apps** | Native-speed GPU/WASM apps with zero Electron bloat | [vibecodedapps.site/best/rust-creative-apps/](https://vibecodedapps.site/best/rust-creative-apps/) |
+| **🏠 Best Self-Hosted SaaS** | Dokploy, Immich, Rybbit, Vaultwarden, Twenty, Documenso, Nextcloud, Listmonk | [vibecodedapps.site/best/self-hosted-apps/](https://vibecodedapps.site/best/self-hosted-apps/) |
+
+---
+
+## ➕ Submit Your App (in 60 Seconds)
+
+Pick whichever path is fastest for you:
+
+1. **No Git required:** Use the pre-filled form at **[vibecodedapps.site/submit/](https://vibecodedapps.site/submit/)** or [open an issue](https://github.com/jithinsankar/vibecodedapps.site/issues/new).
+2. **Pull Request via CLI:**
 
 ```bash
-git clone https://github.com/vibecoded-apps/directory.git
-cd directory
+git clone https://github.com/jithinsankar/vibecodedapps.site.git
+cd vibecodedapps.site
 npm install
-npm run dev          # http://localhost:4321
+
+npm run new my-app       # scaffolds data/apps/my-app.json
+npm run validate         # validates schema & canonical product names
 ```
 
-```bash
-npm run build        # static site in dist/
-npm run preview      # serve the build locally
-npm run check        # TypeScript + Astro diagnostics
-npm run validate     # validate every listing (same check CI runs)
-```
+### Listing Schema (`data/apps/<slug>.json`)
 
-Requires Node 22 or newer.
-
----
-
-## The product catalogue
-
-`data/products.json` is the curated list of established products a listing can claim to replace. It
-is hand-maintained, and it is what stops the directory dissolving into a pile of tags: a listing can
-only claim a product that is already in the catalogue.
-
-Each entry generates a page at **`/clone/<slug>/`**:
-
-| URL | Answers |
-| --- | --- |
-| `/clone/procreate/` | "Is there a vibecoded clone of Procreate?" → yes, with the alternatives |
-| `/clone/adobe-photoshop/` | …or "not yet", with what a clone would have to get right |
-| `/clones/` | The whole catalogue, replaced and unreplaced, filterable |
-
-Pages exist for **unreplaced products too**. A page that says "not yet, and here is the bar" is a
-real answer to a real search, and it is the page that recruits the person who builds it.
-
-Adding a product is a two-line edit: append to `data/products.json`. The site picks it up, creates
-the page, and starts counting.
-
-## Adding a listing
-
-Three ways, pick whichever suits you:
-
-```bash
-# 1. scaffold a file and edit it
-npm run new my-app
-npm run validate
-
-# 2. let GitHub create the file for you (pre-filled from the template)
-#    → /submit has a deep link that does exactly this
-
-# 3. no git at all: /submit links to a GitHub issue form
-```
-
-A listing is a single file named after the URL slug:
-
-```
-data/apps/orbit-notes.json   →   /apps/orbit-notes/
-```
-
-### The schema
-
-Defined once, in [`src/lib/listing-schema.mjs`](src/lib/listing-schema.mjs), and shared by the site,
-the validator and the scaffolder. A pull request cannot merge a listing the site cannot render.
+Validated once in [`src/lib/listing-schema.mjs`](src/lib/listing-schema.mjs) and shared by the site, CLI, and CI:
 
 | Field | Required | Notes |
-| --- | --- | --- |
-| `name` | ✅ | 2 to 60 characters |
-| `tagline` | ✅ | One sentence, no trailing full stop |
-| `url` | ✅ | Live product page, `http(s)` only |
-| `replaces` | ✅ | What it stands in for, see below |
-| `category` | ✅ | Must be one of `CATEGORIES` |
-| `builtWith` | ✅ | The AI tools actually used (1 to 6) |
-| `maker` | ✅ | `name`, optional `handle` / `url` / `avatar` |
-| `launchedAt` | ✅ | `YYYY-MM-DD`, not in the future |
-| `description` | | Paragraphs separated by a blank line |
-| `repo` | | Required when `pricing` is `open-source` |
-| `icon`, `screenshots` | | Image URLs; a monogram tile is generated when absent |
-| `tags`, `stack` | | Lowercase, hyphenated; max 5 tags |
-| `pricing`, `status` | | `free`/`freemium`/`paid`/`open-source`, `live`/`beta`/`wip`/`archived` |
-| `stars` | | Cached GitHub stars, refreshed weekly by a workflow |
-| `featured` | | Editorial pick. Free, and separate from sponsorship |
-| `sponsor` | | Paid placement: `{ tier, until, url?, label? }` |
-| `placeholder` | | Marks seed data as a sample entry |
-
-Rename a category or add a tool by editing the constants at the top of the schema file.
-
-### `replaces`
-
-```json
-"replaces": [
-  {
-    "product": "Procreate",
-    "kind": "clone",
-    "note": "Same brush-first workflow, no layer limits."
-  }
-]
-```
-
-- **`product`**: must resolve to an entry in `data/products.json` (by name, slug or alias). The
-  build fails otherwise, which is what keeps the vocabulary tight.
-- **`kind`**: `clone` (a deliberate 1:1 rebuild), `alternative` (same job, another way) or
-  `inspired-by` (borrows the idea without claiming to replace it). Optional, defaults to
-  `alternative`.
-- **`note`**: one line on what this one does differently. It is shown next to the listing on that
-  product's page, so it is the single most-read sentence you will write. Keep it under 160
-  characters and make it specific.
-
-Up to three products per listing. `"replaces": []` is allowed and files the app as an original.
+| --- | :---: | --- |
+| `name` | ✅ | 2–60 characters |
+| `tagline` | ✅ | One concise sentence (10–120 chars, no trailing period) |
+| `url` | ✅ | Live product or repo URL (`http(s)` only) |
+| `replaces` | ✅ | Array of `{ product, kind, note }` matching [`data/products.json`](data/products.json) |
+| `category` | ✅ | One of `CATEGORIES` in `listing-schema.mjs` |
+| `builtWith` | ✅ | AI coding tools used (e.g. `Claude Code`, `Cursor`, `Codex`) |
+| `maker` | ✅ | `{ name, handle?, url?, avatar? }` |
+| `launchedAt` | ✅ | `YYYY-MM-DD` (must not be in the future) |
+| `repo` | | Required when `pricing` is `"open-source"` |
+| `stack`, `tags` | | Tech stack & up to 5 lowercase hyphenated tags |
+| `pricing`, `status` | | `free` / `freemium` / `paid` / `open-source`, `live` / `beta` / `wip` / `archived` |
+| `stars` | | Cached GitHub stars (refreshed automatically via workflow) |
 
 ---
 
-## How the site works
+## 🏗️ Architecture & Routes
 
-```
-data/apps/*.json          one file per listing
-data/products.json        the curated list of products they replace
+```text
+data/apps/*.json              70 verified app listings (1 JSON file per app)
+data/products.json            123 catalogued commercial software products
         │
-        ├─ src/lib/products.mjs      the canon: resolve names, aliases, slugs
-        ├─ src/content.config.ts     Astro content collection (glob loader)
-        ├─ src/lib/apps.ts           derived views: slugs, sorting, replacement counts
+        ├─ src/lib/listing-schema.mjs   Single-source Zod schema
+        ├─ src/lib/apps.ts              Derived views, real icon resolver & hubs
+        ├─ src/lib/seo.ts               JSON-LD (SoftwareApplication, FAQPage, ItemList, BreadcrumbList)
         ▼
-   src/pages/*.astro          static HTML at build time
-        ├─ /                     the question, inline in the H1, with live answers
-        ├─ /clones/              every catalogued product, replaced and open
-        ├─ /clone/<product>/     "Is there a vibecoded clone of X?"  ← the point
-        ├─ /apps/<slug>/         detail page
-        ├─ /categories/          sections index
-        ├─ /category/<slug>/     one section
-        ├─ /submit/ /about/ /sponsor/
-        └─ /rss.xml              newest listings
+   dist/ (364 static pages)
+        ├─ /                            Hero pill search, trending icons & 3-col Mobbin card grid
+        ├─ /apps/<slug>/                App detail page + "Is X vibecoded?" FAQ
+        ├─ /clone/<product>/            "Is there a free open-source clone of X?"
+        ├─ /vs/<app>-vs-<product>/      Head-to-head comparison tables
+        ├─ /alternatives/<vendor>/      Vendor suite hubs (Adobe, Google, Apple, Microsoft, Atlassian)
+        ├─ /built-with/<tool>/          Vibe coding tool showcases (Claude Code, Cursor, Codex)
+        ├─ /stack/<tech>/               Tech-stack hubs (Rust, TypeScript, MCP, Ollama, Docker)
+        ├─ /best/<guide>/               Curated 2026 roundups
+        ├─ /llms.txt                    AI search & LLM-friendly directory index
+        ├─ /rss.xml                     Newest listings feed
+        └─ /sitemap-index.xml           Auto-generated sitemap
 ```
 
-### Search intent
+---
 
-The clone pages are built to be the answer, not to rank by accident:
+## 💻 Local Development
 
-- The **H1 is the literal question**: "Is there a vibecoded clone of Photoshop?"
-- The **verdict line** is a single quotable sentence: "Yes: 3 apps in the directory stand in for it."
-- **`FAQPage` structured data** carries the question, the answer, the bar for a clone, and the list
-  of alternatives; `ItemList` and `BreadcrumbList` ride alongside.
-- The **title** puts "vibecoded clone of X" first, with the answer in it.
-- Every page links to its siblings and its section, so the catalogue interlinks itself.
-
-Nothing here guarantees a ranking, but the page is unambiguous about what question it answers,
-which is what those queries are looking for.
-
-Search, filtering, sorting and "load more" run client-side against `data-*` attributes that are
-already in the HTML, so every list is fully server-rendered, crawlable and usable without JavaScript.
-
-### Tuning the paper
-
-The page texture lives in `src/styles/global.css` as two fixed overlays above the page (not behind
-it, or every component that paints its own surface would hide it and leave seams). Both use seamless
-SVG noise, and three things about them are deliberate:
-
-- The tiles are **forced opaque**: `feTurbulence` also randomises the alpha channel, so without the
-  alpha row in `feColorMatrix` the texture arrives semi-transparent and its strength becomes
-  unpredictable.
-- Each tile is **contrast-boosted around mid-grey**, with `intercept = 0.5 - 0.5 * slope`. That pins
-  mid-grey to mid-grey, which is what lets the texture ride on `soft-light`, because soft-light
-  treats mid-grey as a no-op, so grain adds tooth without darkening the sheet. Multiply looked better
-  at first, but pulled the paper from 247 to 226: grey, not papery. Dark mode uses `overlay` at about
-  half strength, since texture there has to be added rather than subtracted.
-- Each **filter region is pinned to the tile size**. This one is easy to miss and it caused a visible
-  grid of squares. `<filter>` defaults to a region of `-10% / -10% / 120% / 120%`, and
-  `stitchTiles='stitch'` stitches to that region, so a 500px tile stitched on a 600px period and the
-  noise never met itself at the tile edge. `filterUnits='userSpaceOnUse'` with `x/y/width/height`
-  equal to the tile makes the stitch period and the repeat period the same number.
-
-To change how strong it is, edit `--grain-opacity` / `--mottle-opacity`. To change how coarse it is,
-edit the `slope` values (and keep the `intercept` in step). After tuning, check the tone has not
-drifted:
+Requires **Node 22+**.
 
 ```bash
-# in the browser, hide the content so only paper remains, then screenshot, then:
-node scripts/sample-patch.mjs shot.png <viewportWidth> <x> <y> <w> <h>
-```
+git clone https://github.com/jithinsankar/vibecodedapps.site.git
+cd vibecodedapps.site
+npm install
 
-It prints the patch's mean colour and per-channel standard deviation. Mean should stay within a few
-levels of `--paper`, and a standard deviation above roughly 1.5 means grain is actually present.
-
-
-```
-scripts/
-  validate-data.mjs    schema + house rules (+ --links to check URLs respond)
-  new-app.mjs          scaffold a listing from data/listing.template.json
-  refresh-stars.mjs    refresh cached GitHub stars (run weekly in CI)
-  make-og.mjs          render public/og.png from the live data
+npm run dev             # start dev server (http://localhost:4321)
+npm run validate        # validate all JSON schemas & canonical product names
+npm run validate:links  # check every live app & GitHub repo URL
+npm run check           # TypeScript + Astro diagnostics
+npm run build           # regenerate og.png + icons + static build in dist/
+npm run preview         # preview production build locally
 ```
 
 ---
 
-## Monetisation, already wired but switched off
+## ⭐ Star History
 
-Both live in [`src/config.ts`](src/config.ts) and default to **off**. Nothing is rendered and nothing
-is requested while they are off.
+<div align="center">
 
-### Paid listings
+<a href="https://star-history.com/#jithinsankar/vibecodedapps.site&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=jithinsankar/vibecodedapps.site&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=jithinsankar/vibecodedapps.site&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=jithinsankar/vibecodedapps.site&type=Date" width="100%" />
+ </picture>
+</a>
 
-```ts
-export const SPONSORSHIP = { enabled: false, tiers: [ /* … */ ] };
-```
-
-Placements are stored in the listing itself:
-
-```json
-"sponsor": { "tier": "gold", "until": "2026-11-30", "label": "Sponsored" }
-```
-
-They are labelled on the row and on the detail page, they **expire on their own** (no stale sponsor
-badge if nobody renews), and they are lifted into a separate Spotlight band so they never reorder the
-organic index. `/sponsor` documents this and shows the tiers.
-
-### Ad slots
-
-```ts
-export const ADS = { enabled: false, provider: null, slots: { homeInline: '', /* … */ } };
-```
-
-`src/components/AdSlot.astro` renders nothing at all while disabled. Each slot reserves its height, so
-turning ads on causes no layout shift and no redesign. Drop your provider snippet into the marked
-block in that component.
+</div>
 
 ---
 
-## Deploying
+## 📄 License
 
-The included workflow (`.github/workflows/deploy.yml`) publishes `dist/` to GitHub Pages on every
-push to `main`. Point the domain by editing `public/CNAME` and, if the domain changes, `site` in
-`astro.config.mjs` (it feeds canonical URLs, the sitemap and RSS).
-
-Any static host works: Netlify, Cloudflare Pages, S3, a folder on a VPS:
-
-```bash
-npm run build   # then serve dist/, that is the whole deployment
-```
-
-## Self-hosting a niche version
-
-Fork it and change three things: `SITE` in `src/config.ts`, `public/CNAME`, and the `CATEGORIES`
-constant in the schema. Then empty `data/apps/` and start adding your own. The name, colours and
-typefaces are all tokens in `src/styles/global.css`.
-
----
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). CI validates schema, types and links on every pull request.
-
-## Licence
-
-MIT, see [LICENSE](LICENSE). The listings are data, and are covered by the same licence.
+MIT © [Vibecoded](https://vibecodedapps.site) — code, listings, and product catalogue are open source. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
