@@ -22,7 +22,7 @@ const projectLinks = [
   { href: `${SITE.repo}/blob/main/CONTRIBUTING.md`, label: 'Contributing', external: true },
   { href: '/submit/', label: 'Submit an app' },
   { href: '/about/', label: 'About' },
-  { href: '/sponsor/', label: 'Sponsorship' },
+  { href: '/legal/', label: 'Disclaimer & Legal' },
   { href: '/rss.xml', label: 'RSS' },
 ];
 ---
@@ -91,6 +91,15 @@ const projectLinks = [
       </div>
     </div>
 
+    <div class="footer-disclaimer">
+      <p class="small muted">
+        <strong>Disclaimer:</strong> Vibecoded is an independent, community-submitted directory. We
+        do not build, own, audit, or endorse any listed third-party apps and are not responsible for
+        their functionality, security, or compliance. All product names and trademarks belong to
+        their respective owners. <a href="/legal/">Full disclaimer &amp; takedown policy</a>.
+      </p>
+    </div>
+
     <div class="footer-base">
       <p class="mono muted">
         © {year} {SITE.name} · MIT
@@ -145,13 +154,26 @@ const projectLinks = [
     color: var(--accent);
   }
 
+  .footer-disclaimer {
+    margin-block-start: var(--s6);
+    padding: var(--s4);
+    border-radius: var(--r);
+    background: var(--sunken);
+    border: 1px solid var(--rule-soft);
+  }
+
+  .footer-disclaimer p {
+    line-height: 1.55;
+    max-width: 92ch;
+  }
+
   .footer-base {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     gap: var(--s3);
     align-items: center;
-    margin-block-start: var(--s7);
+    margin-block-start: var(--s5);
     padding-block-start: var(--s4);
     border-block-start: 1px solid var(--rule);
   }

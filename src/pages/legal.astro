@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config';
+import { breadcrumbLd } from '../lib/seo';
+
+const structuredData = [
+  breadcrumbLd([
+    { name: 'Browse', path: '/' },
+    { name: 'Legal & Disclaimer', path: '/legal/' },
+  ]),
+];
+---
+
+<BaseLayout
+  title="Legal, Disclaimer & Takedown Policy"
+  description="Third-party app disclaimer, trademark non-affiliation notice, and copyright or trademark removal process for Vibecoded."
+  structuredData={structuredData}
+>
+  <div class="container container--narrow">
+    <nav class="crumbs mono" aria-label="Breadcrumb">
+      <a href="/">Browse</a>
+      <span aria-hidden="true">/</span>
+      <span class="muted">Legal &amp; Disclaimer</span>
+    </nav>
+
+    <header class="legal-head">
+      <p class="eyebrow">Legal &amp; Notices</p>
+      <h1>Disclaimer &amp; Takedown Policy</h1>
+      <p class="lede">
+        Vibecoded (<code>vibecodedapps.site</code>) is an independent, community-submitted
+        informational directory.
+      </p>
+    </header>
+
+    <article class="prose legal-body">
+      <h2>1. Third-Party Apps &amp; No Responsibility</h2>
+      <p>
+        We do not develop, own, host, audit, maintain, endorse, or control any of the third-party
+        applications, repositories, or external websites listed in this directory. Listings are
+        compiled from public repositories and community submissions for informational and discovery
+        purposes only.
+      </p>
+      <p>
+        We make no warranties regarding the functionality, security, privacy, accuracy, legality, or
+        intellectual-property compliance of any listed app. Downloading, self-hosting, or using any
+        third-party software linked from this site is strictly at your own risk, and Vibecoded is
+        not responsible or liable for any damages, losses, or disputes arising from third-party
+        projects.
+      </p>
+
+      <h2>2. Trademarks &amp; Non-Affiliation</h2>
+      <p>
+        All product names, software titles, company names, logos, and registered trademarks
+        mentioned on this site are the property of their respective owners. Their use is solely for
+        identification and comparative reference to help users discover independent open-source and
+        community-built alternatives.
+      </p>
+      <p>
+        Vibecoded is not affiliated with, endorsed by, sponsored by, or connected to any commercial
+        software vendor mentioned in the directory.
+      </p>
+
+      <h2>3. Takedown, Trademark &amp; Removal Requests</h2>
+      <p>
+        We respect intellectual property rights and maker preferences. If you are a trademark owner,
+        copyright holder, or app maintainer and believe a listing, description, or reference should
+        be edited or removed, please contact us directly at{' '}
+        <a href={`mailto:${SITE.email}`}>{SITE.email}</a> (or open an issue on{' '}
+        <a href={SITE.repo} target="_blank" rel="noopener noreferrer">GitHub</a>) with the specific
+        URL(s) and requested change. Valid removal or correction requests are handled promptly.
+      </p>
+    </article>
+  </div>
+</BaseLayout>
+
+<style>
+  .crumbs {
+    display: flex;
+    gap: 0.5rem;
+    font-size: var(--step--2);
+    margin-block-end: var(--s5);
+  }
+  .crumbs a {
+    color: var(--ink-3);
+    text-decoration: none;
+  }
+  .legal-head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s3);
+    padding-block-end: var(--s6);
+    border-block-end: 1px solid var(--rule-soft);
+  }
+  .legal-body {
+    margin-block-start: var(--s6);
+  }
+</style>
