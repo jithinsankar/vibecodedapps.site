@@ -20,11 +20,11 @@ const trendingSlugs = [
   'openai-skydive',
   'adobe-photoshop',
   'adobe-premiere-pro',
-  'procreate',
   'logic-pro',
   'adobe-after-effects',
   'adobe-illustrator',
   'figma',
+  'notion',
 ];
 const trending = trendingSlugs
   .map((slug) => products.find((p) => p.slug === slug))
@@ -56,7 +56,7 @@ const index = products.map((product) => ({
         class="m-search__input"
         data-product-input
         type="search"
-        placeholder="Is there a vibecoded clone of Photoshop, Premiere Pro, Procreate…"
+        placeholder="Search alternatives to Photoshop, Premiere Pro, Figma, Notion…"
         aria-label="Search for a product to find a vibecoded clone"
         autocomplete="off"
         spellcheck="false"
@@ -382,7 +382,14 @@ const index = products.map((product) => ({
         if (!link || !name || !vendor || !verdict) continue;
 
         link.href = `/clone/${product.s}/`;
-        if (img) img.src = product.i;
+        if (img) {
+          if (product.i) {
+            img.src = product.i;
+            img.hidden = false;
+          } else {
+            img.hidden = true;
+          }
+        }
         name.textContent = product.n;
         vendor.textContent = product.v === product.n ? '' : product.v;
         verdict.dataset.yes = product.c > 0 ? 'true' : 'false';

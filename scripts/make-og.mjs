@@ -75,7 +75,7 @@ function buildSvg({ apps, products, covered }) {
         font-size="64" font-weight="700" fill="#0f0f12" letter-spacing="-2.2">apps &amp; clones.</text>
 
   <text x="84" y="410" font-family="'Segoe UI', Arial, Helvetica, sans-serif"
-        font-size="26" fill="#52525b">Open-source alternatives to Photoshop, Premiere Pro, Procreate, Logic Pro &amp; more.</text>
+        font-size="26" fill="#52525b">Open-source alternatives to Photoshop, Premiere Pro, Figma, Logic Pro &amp; more.</text>
 
   <line x1="84" y1="486" x2="1116" y2="486" stroke="#e8e8ec" stroke-width="2"/>
 

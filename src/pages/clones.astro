@@ -104,7 +104,9 @@ const structuredData = [
                       .toLowerCase()}
                   >
                     <span class="prod__name-wrap">
-                      <img class="prod-icon prod-icon--md" src={product.icon} alt="" width="22" height="22" loading="lazy" />
+                      {product.icon && (
+                        <img class="prod-icon prod-icon--md" src={product.icon} alt="" width="22" height="22" loading="lazy" />
+                      )}
                       <span class="prod__name">{product.name}</span>
                     </span>
                     <span class="prod__vendor mono">{product.vendor}</span>

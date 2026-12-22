@@ -229,7 +229,8 @@ export function productsWithCounts(apps: AppView[]): ProductView[] {
         app.replacements.some((r) => r.slug === product.slug && r.kind === 'inspired-by'),
       ).length,
       apps: sorted,
-      icon: faviconFor(product.homepage, 64),
+      // Omit Savage Interactive's trademarked logo to stay strictly within text-only nominative fair use.
+      icon: product.slug === 'procreate' ? '' : faviconFor(product.homepage, 64),
     };
   }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }

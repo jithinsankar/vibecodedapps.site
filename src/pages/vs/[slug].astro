@@ -87,9 +87,15 @@ const structuredData = [
       <div class="vs-icons">
         <AppTile name={app.name} initials={app.initials} icon={app.resolvedIcon} size="lg" />
         <span class="vs-badge mono">VS</span>
-        <span class="vs-prod-tile">
-          <img src={product.icon} alt={product.name} width="44" height="44" />
-        </span>
+        {product.icon ? (
+          <span class="vs-prod-tile">
+            <img src={product.icon} alt={product.name} width="44" height="44" />
+          </span>
+        ) : (
+          <span class="vs-prod-tile mono" aria-hidden="true">
+            {product.name.slice(0, 2).toUpperCase()}
+          </span>
+        )}
       </div>
 
       <h1>{app.name} vs {product.name}</h1>
@@ -107,9 +113,16 @@ const structuredData = [
           Full {app.name} listing
         </a>
         <a class="btn btn--ghost" href={`/clone/${product.slug}/`}>
-          All {product.name} clones ({product.count})
+          All {product.name} alternatives ({product.count})
         </a>
       </div>
+
+      {product.slug === 'procreate' && (
+        <p class="small muted">
+          Procreate® is a registered trademark of Savage Interactive Pty Ltd. Neither {app.name} nor
+          Vibecoded is affiliated with, endorsed by, or sponsored by Savage Interactive Pty Ltd.
+        </p>
+      )}
     </header>
 
     <section class="section">

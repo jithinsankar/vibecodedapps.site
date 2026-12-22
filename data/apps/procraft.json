@@ -1,18 +1,18 @@
 {
   "name": "ProCraft",
-  "tagline": "Open-source Rust digital painting studio bringing a Procreate-like experience to Android, Windows and Linux",
-  "description": "A clean-room, pure-Rust raster painting studio with a custom GPU-accelerated renderer designed to bring Procreate's minimalist gestures and fluid brush feel beyond iPadOS.\n\nSupports pressure-sensitive brushes, importing native Procreate .brushset files, layers, clipping masks, blending modes, color adjustments, animation assist, and 3D painting—completely free and open source.",
+  "tagline": "Independent open-source Rust digital painting studio for Android, Windows and Linux",
+  "description": "An independent, open-source raster painting studio built in pure Rust with a custom GPU-accelerated renderer for Android tablets, Windows, and Linux.\n\nSupports pressure-sensitive brushes, layers, clipping masks, blending modes, color adjustments, animation assist, and 3D painting—completely free and open source. ProCraft is an independent project and is not affiliated with or endorsed by Savage Interactive Pty Ltd.",
   "url": "https://github.com/bearcraft-studios/procraft",
   "repo": "https://github.com/bearcraft-studios/procraft",
   "category": "Design",
   "replaces": [
     {
       "product": "Procreate",
-      "kind": "clone",
-      "note": "Custom Rust GPU brush engine with .brushset import, layers and gestures on Android, Windows and Linux."
+      "kind": "alternative",
+      "note": "Independent open-source Rust GPU painting app for Android, Windows and Linux (not affiliated with Savage Interactive)."
     }
   ],
-  "tags": ["procreate", "painting", "rust", "illustration", "brushes"],
+  "tags": ["painting", "rust", "illustration", "brushes", "open-source"],
   "builtWith": ["Claude Code", "Cursor"],
   "stack": ["Rust", "wgpu", "Android", "Linux", "Windows"],
   "maker": {
@@ -25,6 +25,6 @@
   "pricing": "open-source",
   "launchedAt": "2026-10-12",
   "stars": 1500,
-  "featured": true,
+  "featured": false,
   "placeholder": false
 }

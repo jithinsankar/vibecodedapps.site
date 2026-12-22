@@ -11,7 +11,7 @@
 
 ### The Open-Source Directory of Vibecoded Apps & Software Clones
 
-**🌐 Live at [https://vibecodedapps.site](https://vibecodedapps.site)** — Discover real open-source & vibecoded clones of Photoshop, Premiere Pro, Procreate, Logic Pro, Cursor, OpenAI Skydive & more.
+**🌐 Live at [https://vibecodedapps.site](https://vibecodedapps.site)** — Discover real open-source & vibecoded alternatives to Photoshop, Premiere Pro, Figma, Logic Pro, Cursor, OpenAI Skydive & more.
 
 <p>
   <a href="https://vibecodedapps.site"><img src="https://img.shields.io/badge/Live%20Site-vibecodedapps.site-0f0f12?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" /></a>
@@ -61,7 +61,7 @@ Every listing declares the incumbent software it replaces (`Adobe Photoshop`, `P
 | **🎨 Open-Source Adobe Suite** | PhotoCraft, Compositor, FilmCraft, OpenCut, EffectCraft, VectorCraft, Graphite, LightCraft, Penpot | [vibecodedapps.site/alternatives/adobe/](https://vibecodedapps.site/alternatives/adobe/) |
 | **🤖 OpenAI Skydive Clones** | Freefall, Opensky, Localdive, OpenSkydive (BYOK & local Ollama desktop agents) | [vibecodedapps.site/best/openai-skydive-clones/](https://vibecodedapps.site/best/openai-skydive-clones/) |
 | **🎬 Best Free Video Editors** | OpenCut, FilmCraft, Kdenlive, Vertov, Cap (Premiere Pro, CapCut, Loom & Descript clones) | [vibecodedapps.site/best/free-video-editors/](https://vibecodedapps.site/best/free-video-editors/) |
-| **🖌️ Best Free Design Tools** | ProCraft (Procreate), Compositor, Graphite, Onlook (Webflow), Penpot (Figma) | [vibecodedapps.site/best/free-design-tools/](https://vibecodedapps.site/best/free-design-tools/) |
+| **🖌️ Best Free Design Tools** | Compositor, Graphite, Onlook (Webflow), Penpot (Figma), ProCraft | [vibecodedapps.site/best/free-design-tools/](https://vibecodedapps.site/best/free-design-tools/) |
 | **⚡ Best Vibe Coding Apps** | Top open-source clones built with Claude Code, Cursor & Codex | [vibecodedapps.site/best/vibe-coding-apps/](https://vibecodedapps.site/best/vibe-coding-apps/) |
 | **🦀 Best Rust Creative Apps** | Native-speed GPU/WASM apps with zero Electron bloat | [vibecodedapps.site/best/rust-creative-apps/](https://vibecodedapps.site/best/rust-creative-apps/) |
 | **🏠 Best Self-Hosted SaaS** | Dokploy, Immich, Rybbit, Vaultwarden, Twenty, Documenso, Nextcloud, Listmonk | [vibecodedapps.site/best/self-hosted-apps/](https://vibecodedapps.site/best/self-hosted-apps/) |
