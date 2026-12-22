@@ -17,9 +17,20 @@
       "note": "Open-source electronic music production studio for Windows, macOS and Linux."
     }
   ],
-  "tags": ["fl-studio", "ableton", "daw", "beatmaking", "open-source"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["C++", "Qt"],
+  "tags": [
+    "fl-studio",
+    "ableton",
+    "daw",
+    "beatmaking",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "C++",
+    "Qt"
+  ],
   "maker": {
     "name": "LMMS Contributors",
     "handle": "LMMS",
@@ -29,7 +40,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 8400,
+  "stars": 10867,
   "featured": false,
   "placeholder": false
 }

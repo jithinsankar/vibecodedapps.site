@@ -12,9 +12,24 @@
       "note": "Cookieless real-time web analytics, funnels and session replay you can self-host in minutes."
     }
   ],
-  "tags": ["analytics", "privacy", "google-analytics", "clickhouse", "self-hosted"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["TypeScript", "Next.js", "ClickHouse", "PostgreSQL", "Docker"],
+  "tags": [
+    "analytics",
+    "privacy",
+    "google-analytics",
+    "clickhouse",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "ClickHouse",
+    "PostgreSQL",
+    "Docker"
+  ],
   "maker": {
     "name": "Rybbit Team",
     "handle": "rybbit-io",
@@ -24,7 +39,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-07-08",
-  "stars": 8400,
+  "stars": 13514,
   "featured": false,
   "placeholder": false
 }

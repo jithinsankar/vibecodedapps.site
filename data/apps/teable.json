@@ -12,9 +12,23 @@
       "note": "Spreadsheet-style relational database on real Postgres with instant views and zero row caps."
     }
   ],
-  "tags": ["airtable", "database", "spreadsheet", "postgres", "no-code"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Next.js", "NestJS", "PostgreSQL"],
+  "tags": [
+    "airtable",
+    "database",
+    "spreadsheet",
+    "postgres",
+    "no-code"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "NestJS",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Teable Team",
     "handle": "teableio",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-06-02",
-  "stars": 16900,
+  "stars": 22118,
   "featured": false,
   "placeholder": false
 }

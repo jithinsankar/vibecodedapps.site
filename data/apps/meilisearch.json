@@ -12,9 +12,21 @@
       "note": "Sub-50ms typo-tolerant and hybrid vector search written in Rust without per-request billing."
     }
   ],
-  "tags": ["algolia", "search-engine", "rust", "hybrid-search", "open-source"],
-  "builtWith": ["GitHub Copilot", "Cursor"],
-  "stack": ["Rust", "Docker"],
+  "tags": [
+    "algolia",
+    "search-engine",
+    "rust",
+    "hybrid-search",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Cursor"
+  ],
+  "stack": [
+    "Rust",
+    "Docker"
+  ],
   "maker": {
     "name": "Meilisearch",
     "handle": "meilisearch",
@@ -24,7 +36,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-17",
-  "stars": 49500,
+  "stars": 60276,
   "featured": false,
   "placeholder": false
 }

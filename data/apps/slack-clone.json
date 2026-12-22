@@ -12,9 +12,23 @@
       "note": "Organized topic-threaded team chat with unlimited searchable history and self-hosting."
     }
   ],
-  "tags": ["slack", "team-chat", "messaging", "async", "open-source"],
-  "builtWith": ["GitHub Copilot", "Claude Code"],
-  "stack": ["Python", "Django", "TypeScript", "PostgreSQL"],
+  "tags": [
+    "slack",
+    "team-chat",
+    "messaging",
+    "async",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Claude Code"
+  ],
+  "stack": [
+    "Python",
+    "Django",
+    "TypeScript",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Zulip Team",
     "handle": "zulip",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2025-10-14",
-  "stars": 22300,
+  "stars": 26480,
   "featured": false,
   "placeholder": false
 }

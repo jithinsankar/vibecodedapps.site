@@ -12,9 +12,23 @@
       "note": "Drop-in Sentry SDK compatible error tracking that runs in a single lightweight container."
     }
   ],
-  "tags": ["sentry", "error-tracking", "monitoring", "self-hosted", "devtools"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["Python", "Django", "SQLite", "Docker"],
+  "tags": [
+    "sentry",
+    "error-tracking",
+    "monitoring",
+    "self-hosted",
+    "devtools"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "Python",
+    "Django",
+    "SQLite",
+    "Docker"
+  ],
   "maker": {
     "name": "Bugsink",
     "handle": "bugsink",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-12",
-  "stars": 1950,
+  "stars": 2263,
   "featured": false,
   "placeholder": false
 }

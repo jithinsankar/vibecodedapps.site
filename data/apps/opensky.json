@@ -12,9 +12,23 @@
       "note": "Runs on Windows, macOS and Linux with Ollama, Gemini Live and OpenAI Realtime support."
     }
   ],
-  "tags": ["skydive", "desktop-agent", "cross-platform", "ollama", "gemini"],
-  "builtWith": ["Claude Code", "Codex"],
-  "stack": ["TypeScript", "Electron", "Ollama", "WebRTC"],
+  "tags": [
+    "skydive",
+    "desktop-agent",
+    "cross-platform",
+    "ollama",
+    "gemini"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Codex"
+  ],
+  "stack": [
+    "TypeScript",
+    "Electron",
+    "Ollama",
+    "WebRTC"
+  ],
   "maker": {
     "name": "Saad Kamal",
     "handle": "saadkamal",
@@ -24,7 +38,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-12-05",
-  "stars": 1400,
+  "stars": 6894,
   "featured": false,
   "placeholder": false
 }

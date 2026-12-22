@@ -12,9 +12,21 @@
       "note": "Send high-volume newsletters via your own SMTP/SES from a single Go binary with zero subscriber taxes."
     }
   ],
-  "tags": ["mailchimp", "newsletter", "email-marketing", "go", "self-hosted"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["Go", "PostgreSQL", "Docker"],
+  "tags": [
+    "mailchimp",
+    "newsletter",
+    "email-marketing",
+    "go",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Go",
+    "PostgreSQL",
+    "Docker"
+  ],
   "maker": {
     "name": "Kailash Nadh",
     "handle": "knadh",
@@ -24,7 +36,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-14",
-  "stars": 16500,
+  "stars": 24786,
   "featured": false,
   "placeholder": false
 }

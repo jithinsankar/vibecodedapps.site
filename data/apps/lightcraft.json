@@ -12,9 +12,21 @@
       "note": "Scene-referred wide-gamut RAW processing and local cataloguing in pure Rust with no subscription."
     }
   ],
-  "tags": ["lightroom", "artcraft", "raw-editing", "rust", "photography"],
-  "builtWith": ["Claude Code"],
-  "stack": ["Rust", "wgpu", "MCP"],
+  "tags": [
+    "lightroom",
+    "artcraft",
+    "raw-editing",
+    "rust",
+    "photography"
+  ],
+  "builtWith": [
+    "Claude Code"
+  ],
+  "stack": [
+    "Rust",
+    "wgpu",
+    "MCP"
+  ],
   "maker": {
     "name": "Brandon Thomas",
     "handle": "storytold",
@@ -24,7 +36,7 @@
   "status": "wip",
   "pricing": "open-source",
   "launchedAt": "2026-11-07",
-  "stars": 1600,
+  "stars": 17128,
   "featured": false,
   "placeholder": false
 }

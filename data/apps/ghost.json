@@ -17,9 +17,21 @@
       "note": "Clean modern Node.js CMS with built-in SEO, memberships and newsletter delivery out of the box."
     }
   ],
-  "tags": ["substack", "wordpress", "newsletter", "cms", "open-source"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["TypeScript", "Node.js", "Docker"],
+  "tags": [
+    "substack",
+    "wordpress",
+    "newsletter",
+    "cms",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Node.js",
+    "Docker"
+  ],
   "maker": {
     "name": "Ghost Foundation",
     "handle": "TryGhost",
@@ -29,7 +41,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-11",
-  "stars": 48400,
+  "stars": 56070,
   "featured": false,
   "placeholder": false
 }

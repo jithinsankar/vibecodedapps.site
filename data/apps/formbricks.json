@@ -12,9 +12,24 @@
       "note": "Conversational link surveys and in-app feedback forms with conditional logic and no response limits."
     }
   ],
-  "tags": ["typeform", "forms", "surveys", "self-hosted", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "Tailwind CSS"],
+  "tags": [
+    "typeform",
+    "forms",
+    "surveys",
+    "self-hosted",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "Prisma",
+    "PostgreSQL",
+    "Tailwind CSS"
+  ],
   "maker": {
     "name": "Formbricks",
     "handle": "formbricks",
@@ -24,7 +39,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-02-26",
-  "stars": 9100,
+  "stars": 13425,
   "featured": false,
   "placeholder": false
 }

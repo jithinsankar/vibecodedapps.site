@@ -12,9 +12,22 @@
       "note": "Local-first keyboard task capture, timeboxing and Pomodoro timers with zero subscription."
     }
   ],
-  "tags": ["todoist", "tasks", "pomodoro", "local-first", "open-source"],
-  "builtWith": ["GitHub Copilot", "Cursor"],
-  "stack": ["TypeScript", "Electron", "Docker"],
+  "tags": [
+    "todoist",
+    "tasks",
+    "pomodoro",
+    "local-first",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Cursor"
+  ],
+  "stack": [
+    "TypeScript",
+    "Electron",
+    "Docker"
+  ],
   "maker": {
     "name": "Johannes Millan",
     "handle": "johannesjo",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-02-05",
-  "stars": 13600,
+  "stars": 24826,
   "featured": false,
   "placeholder": false
 }

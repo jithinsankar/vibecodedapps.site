@@ -17,9 +17,23 @@
       "note": "Drop-in Rust reimplementation of the Bitwarden server using a fraction of the RAM."
     }
   ],
-  "tags": ["1password", "bitwarden", "passwords", "rust", "self-hosted"],
-  "builtWith": ["GitHub Copilot", "Claude Code"],
-  "stack": ["Rust", "SQLite", "PostgreSQL", "Docker"],
+  "tags": [
+    "1password",
+    "bitwarden",
+    "passwords",
+    "rust",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Claude Code"
+  ],
+  "stack": [
+    "Rust",
+    "SQLite",
+    "PostgreSQL",
+    "Docker"
+  ],
   "maker": {
     "name": "Dani Garcia",
     "handle": "dani-garcia",
@@ -29,7 +43,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-10",
-  "stars": 42800,
+  "stars": 72990,
   "featured": false,
   "placeholder": false
 }

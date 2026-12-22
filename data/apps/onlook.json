@@ -17,9 +17,24 @@
       "note": "Design directly in the real DOM instead of maintaining disconnected mockups."
     }
   ],
-  "tags": ["webflow", "figma", "visual-editor", "react", "tailwind"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["TypeScript", "Next.js", "React", "Tailwind CSS", "Electron"],
+  "tags": [
+    "webflow",
+    "figma",
+    "visual-editor",
+    "react",
+    "tailwind"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "Electron"
+  ],
   "maker": {
     "name": "Onlook Team",
     "handle": "onlook-dev",
@@ -29,7 +44,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-08-18",
-  "stars": 18200,
+  "stars": 28429,
   "featured": false,
   "placeholder": false
 }

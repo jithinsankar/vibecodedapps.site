@@ -17,9 +17,24 @@
       "note": "Open-source self-hostable CRM that teams can customize without a dedicated admin."
     }
   ],
-  "tags": ["hubspot", "salesforce", "crm", "self-hosted", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "React", "NestJS", "PostgreSQL", "Docker"],
+  "tags": [
+    "hubspot",
+    "salesforce",
+    "crm",
+    "self-hosted",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "NestJS",
+    "PostgreSQL",
+    "Docker"
+  ],
   "maker": {
     "name": "Twenty HQ",
     "handle": "twentyhq",
@@ -29,7 +44,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-02-18",
-  "stars": 26400,
+  "stars": 62504,
   "featured": false,
   "placeholder": false
 }

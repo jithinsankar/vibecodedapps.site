@@ -12,9 +12,21 @@
       "note": "Open-source multilingual grammar and style checker you can self-host privately."
     }
   ],
-  "tags": ["grammarly", "writing", "grammar", "self-hosted", "open-source"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["Java", "TypeScript", "Docker"],
+  "tags": [
+    "grammarly",
+    "writing",
+    "grammar",
+    "self-hosted",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Java",
+    "TypeScript",
+    "Docker"
+  ],
   "maker": {
     "name": "LanguageTool",
     "handle": "languagetool-org",
@@ -24,7 +36,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 12700,
+  "stars": 15387,
   "featured": false,
   "placeholder": false
 }

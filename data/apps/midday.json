@@ -17,9 +17,23 @@
       "note": "Built-in project time tracking tied directly to client invoices."
     }
   ],
-  "tags": ["quickbooks", "bookkeeping", "invoicing", "finance", "open-source"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["TypeScript", "Next.js", "Supabase", "Tailwind CSS"],
+  "tags": [
+    "quickbooks",
+    "bookkeeping",
+    "invoicing",
+    "finance",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "Supabase",
+    "Tailwind CSS"
+  ],
   "maker": {
     "name": "Midday",
     "handle": "midday-ai",
@@ -29,7 +43,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-05-25",
-  "stars": 7600,
+  "stars": 15166,
   "featured": false,
   "placeholder": false
 }

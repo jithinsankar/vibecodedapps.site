@@ -12,9 +12,22 @@
       "note": "Open-source instant keyboard launcher and plugin ecosystem built natively for Windows."
     }
   ],
-  "tags": ["raycast", "launcher", "windows", "keyboard", "open-source"],
-  "builtWith": ["GitHub Copilot", "Cursor"],
-  "stack": ["C#", "Python", "TypeScript"],
+  "tags": [
+    "raycast",
+    "launcher",
+    "windows",
+    "keyboard",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Cursor"
+  ],
+  "stack": [
+    "C#",
+    "Python",
+    "TypeScript"
+  ],
   "maker": {
     "name": "Flow Launcher",
     "handle": "Flow-Launcher",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-15",
-  "stars": 9800,
+  "stars": 16389,
   "featured": false,
   "placeholder": false
 }

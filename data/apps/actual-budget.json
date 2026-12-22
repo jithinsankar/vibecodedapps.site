@@ -12,9 +12,23 @@
       "note": "True envelope-method budgeting with local-first speed and no $109/year subscription."
     }
   ],
-  "tags": ["ynab", "budgeting", "personal-finance", "local-first", "open-source"],
-  "builtWith": ["Claude Code", "GitHub Copilot"],
-  "stack": ["TypeScript", "React", "SQLite", "Node.js"],
+  "tags": [
+    "ynab",
+    "budgeting",
+    "personal-finance",
+    "local-first",
+    "open-source"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "SQLite",
+    "Node.js"
+  ],
   "maker": {
     "name": "Actual Community",
     "handle": "actualbudget",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-04-02",
-  "stars": 17800,
+  "stars": 30965,
   "featured": false,
   "placeholder": false
 }

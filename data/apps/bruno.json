@@ -12,9 +12,23 @@
       "note": "Offline-first API client that saves collections directly in Git without forced cloud sync."
     }
   ],
-  "tags": ["postman", "api-client", "git", "offline-first", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "React", "Electron", "Node.js"],
+  "tags": [
+    "postman",
+    "api-client",
+    "git",
+    "offline-first",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Electron",
+    "Node.js"
+  ],
   "maker": {
     "name": "Anoop MD",
     "handle": "usebruno",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-02-11",
-  "stars": 31800,
+  "stars": 48945,
   "featured": false,
   "placeholder": false
 }

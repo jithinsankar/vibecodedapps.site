@@ -17,9 +17,24 @@
       "note": "Permissively MIT-licensed AI agent and SaaS workflow builder."
     }
   ],
-  "tags": ["zapier", "n8n", "automation", "ai-agents", "open-source"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["TypeScript", "React", "Node.js", "PostgreSQL", "Docker"],
+  "tags": [
+    "zapier",
+    "n8n",
+    "automation",
+    "ai-agents",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Docker"
+  ],
   "maker": {
     "name": "Activepieces",
     "handle": "activepieces",
@@ -29,7 +44,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-03-04",
-  "stars": 12400,
+  "stars": 26227,
   "featured": false,
   "placeholder": false
 }

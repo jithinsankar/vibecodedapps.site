@@ -12,9 +12,24 @@
       "note": "Git-push deployments, preview environments and managed databases on your own VPS with zero seat fees."
     }
   ],
-  "tags": ["vercel", "self-hosted", "docker", "devops", "paas"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["TypeScript", "Next.js", "Docker", "Traefik", "PostgreSQL"],
+  "tags": [
+    "vercel",
+    "self-hosted",
+    "docker",
+    "devops",
+    "paas"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "Docker",
+    "Traefik",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Dokploy Team",
     "handle": "Dokploy",
@@ -24,7 +39,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-03-19",
-  "stars": 19600,
+  "stars": 39151,
   "featured": false,
   "placeholder": false
 }

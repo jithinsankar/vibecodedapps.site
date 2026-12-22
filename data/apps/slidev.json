@@ -17,9 +17,22 @@
       "note": "Open-source developer-friendly decks versioned directly in Git."
     }
   ],
-  "tags": ["powerpoint", "slides", "markdown", "presentations", "open-source"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["TypeScript", "Vite", "Tailwind CSS"],
+  "tags": [
+    "powerpoint",
+    "slides",
+    "markdown",
+    "presentations",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS"
+  ],
   "maker": {
     "name": "Anthony Fu",
     "handle": "antfu",
@@ -29,7 +42,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-30",
-  "stars": 36200,
+  "stars": 49895,
   "featured": false,
   "placeholder": false
 }

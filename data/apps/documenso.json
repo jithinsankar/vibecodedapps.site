@@ -12,9 +12,24 @@
       "note": "Self-hosted PDF e-signatures, reusable templates and cryptographic audit trails without envelope fees."
     }
   ],
-  "tags": ["docusign", "esign", "pdf", "self-hosted", "open-source"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "Tailwind CSS"],
+  "tags": [
+    "docusign",
+    "esign",
+    "pdf",
+    "self-hosted",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "Prisma",
+    "PostgreSQL",
+    "Tailwind CSS"
+  ],
   "maker": {
     "name": "Documenso",
     "handle": "documenso",
@@ -24,7 +39,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-22",
-  "stars": 10200,
+  "stars": 16163,
   "featured": false,
   "placeholder": false
 }
