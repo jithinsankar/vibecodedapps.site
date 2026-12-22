@@ -1,7 +1,7 @@
 {
   "name": "Klakk",
   "tagline": "Preview 14 mechanical keyboard sound packs in your browser and hear them as you type on Windows or Mac",
-  "description": "A cross-platform alternative to Klack for people who want realistic mechanical keyboard typing sounds on Windows as well as macOS. Compare all 14 sound packs right in the browser without signing in, then run the lightweight desktop app with per-app volume control.\n\nIncludes a 3-day free trial and a simple one-time license with no subscription.",
+  "description": "A cross-platform alternative to Klack for people who want realistic mechanical keyboard typing sounds on Windows as well as macOS. Compare all 14 sound packs right in the browser without signing in, then run the lightweight desktop app with adjustable typing sound volume.\n\nIncludes a 3-day free trial and a simple one-time license with no subscription.",
   "url": "https://tryklakk.com/en/keyboard-sounds/",
   "category": "Utilities",
   "replaces": [
@@ -13,7 +13,7 @@
   ],
   "tags": ["klack", "keyboard-sounds", "windows", "macos", "utilities"],
   "builtWith": ["Codex"],
-  "stack": ["Swift", "C++", "Web Audio API"],
+  "stack": ["Swift", "C#", "Web Audio API"],
   "maker": {
     "name": "Levin",
     "handle": "levindong2026",
