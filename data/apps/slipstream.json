@@ -1,0 +1,29 @@
+{
+  "name": "Slipstream",
+  "tagline": "MIT open-source macOS voice and screen Skydive alternative with local voice processing and BYOK AI",
+  "description": "A clean, MIT-licensed open-source macOS alternative to OpenAI Skydive with local on-device voice processing and bring-your-own AI model support—no subscription or vendor lock-in.",
+  "url": "https://github.com/SumitTeli/slipstream",
+  "repo": "https://github.com/SumitTeli/slipstream",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "OpenAI Skydive",
+      "kind": "clone",
+      "note": "MIT macOS voice & screen assistant with local voice processing and bring-your-own AI."
+    }
+  ],
+  "tags": ["skydive", "macos", "voice-ai", "local-first", "open-source"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["Swift", "SwiftUI", "macOS"],
+  "maker": {
+    "name": "Sumit Teli",
+    "handle": "SumitTeli",
+    "url": "https://github.com/SumitTeli",
+    "avatar": "https://github.com/SumitTeli.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-12-21",
+  "featured": false,
+  "placeholder": false
+}

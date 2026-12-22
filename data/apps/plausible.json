@@ -1,0 +1,30 @@
+{
+  "name": "Plausible",
+  "tagline": "Lightweight, cookie-free, GDPR-compliant open-source web analytics replacing Google Analytics",
+  "description": "A simple, fast, privacy-friendly Google Analytics alternative with a tiny <1KB script, zero cookies, and no invasive consent banners required. Built in the open with Elixir and ClickHouse so you can self-host or use their EU-hosted cloud.",
+  "url": "https://plausible.io",
+  "repo": "https://github.com/plausible/analytics",
+  "category": "Marketing",
+  "replaces": [
+    {
+      "product": "Google Analytics",
+      "kind": "alternative",
+      "note": "Cookie-free, GDPR-compliant <1KB web analytics dashboard you can self-host."
+    }
+  ],
+  "tags": ["google-analytics", "privacy", "gdpr", "analytics", "open-source"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["Elixir", "ClickHouse", "PostgreSQL", "Docker"],
+  "maker": {
+    "name": "Plausible Analytics",
+    "handle": "plausible",
+    "url": "https://github.com/plausible",
+    "avatar": "https://github.com/plausible.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-03",
+  "stars": 22100,
+  "featured": false,
+  "placeholder": false
+}

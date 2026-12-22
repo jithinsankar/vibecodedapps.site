@@ -1,0 +1,35 @@
+{
+  "name": "Coolify",
+  "tagline": "Open-source self-hosted Heroku, Netlify and Vercel alternative for deploying apps and databases",
+  "description": "An open-source, self-hostable PaaS that turns any VPS, Raspberry Pi, or bare-metal server into your own Heroku and Vercel. Push from Git for automatic SSL, preview deployments, Docker Compose stacks, and one-click PostgreSQL, Redis, or MySQL databases with zero per-seat pricing.",
+  "url": "https://coolify.io",
+  "repo": "https://github.com/coollabsio/coolify",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Heroku",
+      "kind": "alternative",
+      "note": "Self-hosted Git-push PaaS with automatic SSL and one-click databases on your own server."
+    },
+    {
+      "product": "Vercel",
+      "kind": "alternative",
+      "note": "Preview deployments and static/full-stack hosting with zero bandwidth surprise bills."
+    }
+  ],
+  "tags": ["heroku", "vercel", "self-hosted", "docker", "paas"],
+  "builtWith": ["GitHub Copilot", "Cursor"],
+  "stack": ["PHP", "Docker", "PostgreSQL", "Tailwind CSS"],
+  "maker": {
+    "name": "Andras Bacsai",
+    "handle": "coollabsio",
+    "url": "https://github.com/coollabsio",
+    "avatar": "https://github.com/coollabsio.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-06",
+  "stars": 39400,
+  "featured": false,
+  "placeholder": false
+}

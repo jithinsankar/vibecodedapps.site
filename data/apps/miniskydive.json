@@ -1,0 +1,29 @@
+{
+  "name": "MiniSkydive",
+  "tagline": "Apache-2.0 full-duplex open-source Skydive with 320ms latency, 5 actions/s and 128K context",
+  "description": "An Apache-2.0 open-source Skydive research and desktop-agent implementation from MiG-NJU featuring ~320ms response latency, full-duplex streaming voice interaction, long-term memory, 5 actions per second, and a 128K context window.",
+  "url": "https://miniskydive.github.io/",
+  "repo": "https://github.com/MiG-NJU/MiniSkydive",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "OpenAI Skydive",
+      "kind": "clone",
+      "note": "Apache-2.0 full-duplex streaming Skydive with ~320ms latency and long-term memory."
+    }
+  ],
+  "tags": ["skydive", "desktop-agent", "full-duplex", "voice-ai", "open-source"],
+  "builtWith": ["Claude Code"],
+  "stack": ["Python", "PyTorch", "WebRTC"],
+  "maker": {
+    "name": "MiG-NJU",
+    "handle": "MiG-NJU",
+    "url": "https://github.com/MiG-NJU",
+    "avatar": "https://github.com/MiG-NJU.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-12-16",
+  "featured": false,
+  "placeholder": false
+}

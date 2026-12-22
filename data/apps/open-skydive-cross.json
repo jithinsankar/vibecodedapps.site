@@ -1,0 +1,29 @@
+{
+  "name": "Open-Skydive",
+  "tagline": "Cross-platform open-source Skydive alternative for Windows, Ubuntu and macOS with any AI model",
+  "description": "A free, open-source cross-platform Skydive alternative built to run natively on Windows, Ubuntu Linux, and macOS. Connects with your existing AI subscriptions or any model provider while keeping screen data under your own control.",
+  "url": "https://github.com/Anil-matcha/open-skydive",
+  "repo": "https://github.com/Anil-matcha/open-skydive",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "OpenAI Skydive",
+      "kind": "clone",
+      "note": "Cross-platform Windows, Ubuntu and macOS Skydive alternative compatible with any AI model."
+    }
+  ],
+  "tags": ["skydive", "cross-platform", "desktop-agent", "voice-ai", "open-source"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["Python", "TypeScript", "Electron"],
+  "maker": {
+    "name": "Anil Chandra Naidu Matcha",
+    "handle": "Anil-matcha",
+    "url": "https://github.com/Anil-matcha",
+    "avatar": "https://github.com/Anil-matcha.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-12-19",
+  "featured": false,
+  "placeholder": false
+}

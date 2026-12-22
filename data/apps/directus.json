@@ -1,0 +1,35 @@
+{
+  "name": "Directus",
+  "tagline": "Open-source headless CMS and instant REST/GraphQL data studio over any SQL database",
+  "description": "A sleek open-source data platform that wraps any existing PostgreSQL, MySQL, or SQLite database in an instant Airtable-like admin studio plus REST, GraphQL, and real-time WebSocket APIs.\n\nNo proprietary schema lock-in—your data stays in pure SQL.",
+  "url": "https://directus.io",
+  "repo": "https://github.com/directus/directus",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Airtable",
+      "kind": "alternative",
+      "note": "No-code visual data studio, flows and APIs layered directly over your own SQL database."
+    },
+    {
+      "product": "WordPress",
+      "kind": "alternative",
+      "note": "Modern TypeScript headless CMS with instant REST and GraphQL APIs."
+    }
+  ],
+  "tags": ["airtable", "cms", "headless", "sql", "open-source"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Node.js", "PostgreSQL", "Docker"],
+  "maker": {
+    "name": "Directus",
+    "handle": "directus",
+    "url": "https://github.com/directus",
+    "avatar": "https://github.com/directus.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-12",
+  "stars": 29800,
+  "featured": false,
+  "placeholder": false
+}

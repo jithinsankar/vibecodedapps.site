@@ -1,0 +1,29 @@
+{
+  "name": "Airglide",
+  "tagline": "MIT open-source voice Skydive alternative for macOS and Windows with offline mode and BYOK AI",
+  "description": "An MIT-licensed, open-source voice-controlled desktop assistant for macOS (.dmg) and Windows (.exe). Handles common desktop and browser actions completely offline without an API key or LLM, and connects to local models, Claude, OpenAI, or Gemini for complex multi-step tasks.",
+  "url": "https://github.com/castor639/airglide",
+  "repo": "https://github.com/castor639/airglide",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "OpenAI Skydive",
+      "kind": "clone",
+      "note": "MIT macOS & Windows voice desktop agent that works offline for basic actions plus BYOK Claude/Gemini/Ollama."
+    }
+  ],
+  "tags": ["skydive", "desktop-agent", "voice-ai", "offline-first", "open-source"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["Python", "TypeScript", "Electron"],
+  "maker": {
+    "name": "Castor",
+    "handle": "castor639",
+    "url": "https://github.com/castor639",
+    "avatar": "https://github.com/castor639.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-12-18",
+  "featured": false,
+  "placeholder": false
+}

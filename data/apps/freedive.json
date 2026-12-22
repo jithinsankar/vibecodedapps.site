@@ -1,0 +1,29 @@
+{
+  "name": "Freedive",
+  "tagline": "Open-source real-time Android alternative to OpenAI Skydive with screen understanding and voice control",
+  "description": "An open-source, real-time Android alternative to OpenAI Skydive (also known as pip) that understands your mobile screen and executes tasks from natural voice commands.\n\nBrings hands-free screen-aware AI automation natively to Android devices without vendor lock-in.",
+  "url": "https://github.com/LarryWg/freedive",
+  "repo": "https://github.com/LarryWg/freedive",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "OpenAI Skydive",
+      "kind": "clone",
+      "note": "Open-source real-time voice & screen-aware Skydive alternative built natively for Android."
+    }
+  ],
+  "tags": ["skydive", "android", "voice-ai", "mobile-agent", "open-source"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["Kotlin", "Android", "Python"],
+  "maker": {
+    "name": "Larry",
+    "handle": "LarryWg",
+    "url": "https://github.com/LarryWg",
+    "avatar": "https://github.com/LarryWg.png"
+  },
+  "status": "beta",
+  "pricing": "open-source",
+  "launchedAt": "2026-12-19",
+  "featured": false,
+  "placeholder": false
+}
