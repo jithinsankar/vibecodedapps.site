@@ -1,0 +1,40 @@
+{
+  "name": "Huly",
+  "tagline": "All-in-one open-source workspace replacing Asana, ClickUp, Monday.com, and Linear",
+  "description": "A unified open-source project management, issue tracking, team chat, docs, and virtual office platform built for product teams. Self-host everything in Docker to replace fragmented SaaS subscriptions with one fast, keyboard-first workspace.",
+  "url": "https://huly.io",
+  "repo": "https://github.com/hcengineering/platform",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Asana",
+      "kind": "alternative",
+      "note": "Projects, milestones, Gantt views, and team assignments in a self-hostable open-source workspace."
+    },
+    {
+      "product": "ClickUp",
+      "kind": "alternative",
+      "note": "Combines tasks, docs, chat, and sprints in one platform without ClickUp's sluggish UI or per-seat tiers."
+    },
+    {
+      "product": "Monday.com",
+      "kind": "alternative",
+      "note": "Customizable work boards, workflows, and cross-team tracking with full open-source control."
+    }
+  ],
+  "tags": ["asana", "clickup", "monday", "project-management", "self-hosted"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Svelte", "Docker", "PostgreSQL"],
+  "maker": {
+    "name": "Hardcore Engineering",
+    "handle": "hcengineering",
+    "url": "https://github.com/hcengineering",
+    "avatar": "https://github.com/hcengineering.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 28374,
+  "featured": false,
+  "placeholder": false
+}

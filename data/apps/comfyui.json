@@ -1,0 +1,35 @@
+{
+  "name": "ComfyUI",
+  "tagline": "Open-source node-based AI image, video, and 3D generation studio running locally",
+  "description": "The most powerful open-source modular diffusion and AI video graph engine. Build reproducible image and video workflows locally with Flux, Stable Diffusion, Wan, and ControlNet on your own GPU with zero monthly credits or censorship.",
+  "url": "https://www.comfy.org",
+  "repo": "https://github.com/Comfy-Org/ComfyUI",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "Midjourney",
+      "kind": "alternative",
+      "note": "Run local open-weight image models like Flux and SDXL with full node-graph control and zero per-image fees."
+    },
+    {
+      "product": "Runway",
+      "kind": "alternative",
+      "note": "Local AI video generation, img2vid, and inpainting pipelines using open video diffusion models."
+    }
+  ],
+  "tags": ["midjourney", "runway", "ai-image", "ai-video", "local-ai"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["Python", "TypeScript", "PyTorch", "Vue"],
+  "maker": {
+    "name": "Comfy Org",
+    "handle": "Comfy-Org",
+    "url": "https://github.com/Comfy-Org",
+    "avatar": "https://github.com/Comfy-Org.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 152597,
+  "featured": false,
+  "placeholder": false
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Element",
+  "tagline": "Open-source end-to-end encrypted team chat, voice, and video built on Matrix",
+  "description": "A secure, decentralized open-source messaging and collaboration client powered by the Matrix protocol. Host your own server for encrypted channels, spaces, threads, voice rooms, and video calls as a sovereign alternative to Discord and Microsoft Teams.",
+  "url": "https://element.io",
+  "repo": "https://github.com/element-hq/element-web",
+  "category": "Community",
+  "replaces": [
+    {
+      "product": "Discord",
+      "kind": "alternative",
+      "note": "Spaces, channels, voice rooms, and community moderation on the open federated Matrix protocol."
+    },
+    {
+      "product": "Microsoft Teams",
+      "kind": "alternative",
+      "note": "Self-hosted enterprise chat, video meetings, and file sharing with end-to-end encryption."
+    }
+  ],
+  "tags": ["discord", "microsoft-teams", "matrix", "chat", "encrypted"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["TypeScript", "React", "Electron"],
+  "maker": {
+    "name": "Element HQ",
+    "handle": "element-hq",
+    "url": "https://github.com/element-hq",
+    "avatar": "https://github.com/element-hq.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 13720,
+  "featured": false,
+  "placeholder": false
+}

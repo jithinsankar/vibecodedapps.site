@@ -1,0 +1,35 @@
+{
+  "name": "Joplin",
+  "tagline": "Open-source Markdown note-taking and to-do app with end-to-end encryption",
+  "description": "A free, open-source alternative to Evernote and Apple Notes with offline-first Markdown notebooks, web clipper, PDF annotation, and end-to-end encrypted sync across desktop, mobile, and CLI via Nextcloud, Dropbox, S3, or Joplin Server.",
+  "url": "https://joplinapp.org",
+  "repo": "https://github.com/laurent22/joplin",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Evernote",
+      "kind": "alternative",
+      "note": "Imports Evernote ENEX notebooks directly with offline Markdown storage and zero subscription lock-in."
+    },
+    {
+      "product": "Apple Notes",
+      "kind": "alternative",
+      "note": "Cross-platform encrypted notes across macOS, Windows, Linux, iOS, and Android."
+    }
+  ],
+  "tags": ["evernote", "apple-notes", "markdown", "notes", "encrypted"],
+  "builtWith": ["GitHub Copilot", "Cursor"],
+  "stack": ["TypeScript", "React", "Electron", "SQLite"],
+  "maker": {
+    "name": "Laurent Cozic",
+    "handle": "laurent22",
+    "url": "https://github.com/laurent22",
+    "avatar": "https://github.com/laurent22.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 57785,
+  "featured": false,
+  "placeholder": false
+}

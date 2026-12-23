@@ -1,0 +1,35 @@
+{
+  "name": "Typst",
+  "tagline": "Modern Rust-powered open-source typesetting and page-layout system",
+  "description": "A fast, programmable open-source document and publishing engine written in Rust. Compiles complex multi-column layouts, books, resumes, and math-heavy papers to crisp PDFs in milliseconds with clean syntax replacing Adobe InDesign and LaTeX.",
+  "url": "https://typst.app",
+  "repo": "https://github.com/typst/typst",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Adobe InDesign",
+      "kind": "alternative",
+      "note": "Programmable multi-column page layout, typography, and print-ready PDF generation in a single Rust binary."
+    },
+    {
+      "product": "Microsoft Word",
+      "kind": "alternative",
+      "note": "Clean plain-text documents with instant live PDF preview and publication-grade typography."
+    }
+  ],
+  "tags": ["indesign", "microsoft-word", "rust", "publishing", "pdf"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["Rust", "WebAssembly"],
+  "maker": {
+    "name": "Typst",
+    "handle": "typst",
+    "url": "https://github.com/typst",
+    "avatar": "https://github.com/typst.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 58042,
+  "featured": false,
+  "placeholder": false
+}

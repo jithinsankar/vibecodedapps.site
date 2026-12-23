@@ -1,0 +1,40 @@
+{
+  "name": "Umami",
+  "tagline": "Simple, fast, privacy-focused open-source web and product analytics",
+  "description": "A lightweight, GDPR-compliant open-source analytics platform with a sub-2KB tracking script, custom events, funnels, retention reports, and real-time dashboards. Self-host on Vercel or Docker with PostgreSQL or ClickHouse.",
+  "url": "https://umami.is",
+  "repo": "https://github.com/umami-software/umami",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "Mixpanel",
+      "kind": "alternative",
+      "note": "Custom event tracking, conversion funnels, and retention cohorts without Mixpanel's event-volume pricing."
+    },
+    {
+      "product": "PostHog",
+      "kind": "alternative",
+      "note": "Ultra-lightweight self-hosted web and product analytics that deploys cleanly on a single Postgres database."
+    },
+    {
+      "product": "Google Analytics",
+      "kind": "alternative",
+      "note": "Cookieless, privacy-first website traffic analytics with clean real-time dashboards."
+    }
+  ],
+  "tags": ["mixpanel", "posthog", "google-analytics", "analytics", "privacy"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Next.js", "PostgreSQL", "Docker"],
+  "maker": {
+    "name": "Umami Software",
+    "handle": "umami-software",
+    "url": "https://github.com/umami-software",
+    "avatar": "https://github.com/umami-software.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 40995,
+  "featured": false,
+  "placeholder": false
+}

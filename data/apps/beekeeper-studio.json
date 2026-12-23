@@ -1,0 +1,30 @@
+{
+  "name": "Beekeeper Studio",
+  "tagline": "Modern open-source SQL editor and database manager replacing TablePlus",
+  "description": "A fast, cross-platform open-source SQL client and database GUI for PostgreSQL, MySQL, SQLite, SQL Server, CockroachDB, and Redshift. Features tabbed query editing, syntax highlighting, inline table editing, SSH tunneling, and saved queries.",
+  "url": "https://www.beekeeperstudio.io",
+  "repo": "https://github.com/beekeeper-studio/beekeeper-studio",
+  "category": "Developer Tools",
+  "replaces": [
+    {
+      "product": "TablePlus",
+      "kind": "alternative",
+      "note": "Clean, modern cross-platform SQL GUI with tabbed queries, inline cell editing, and SSH tunnels."
+    }
+  ],
+  "tags": ["tableplus", "sql", "database", "postgres", "sqlite"],
+  "builtWith": ["GitHub Copilot", "Cursor"],
+  "stack": ["TypeScript", "Vue", "Electron", "SQLite"],
+  "maker": {
+    "name": "Beekeeper Studio",
+    "handle": "beekeeper-studio",
+    "url": "https://github.com/beekeeper-studio",
+    "avatar": "https://github.com/beekeeper-studio.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 24001,
+  "featured": false,
+  "placeholder": false
+}

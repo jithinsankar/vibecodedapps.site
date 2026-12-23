@@ -1,0 +1,30 @@
+{
+  "name": "Zen Browser",
+  "tagline": "Open-source, privacy-focused vertical-tab browser built as an Arc Browser alternative",
+  "description": "A beautifully crafted open-source browser built on Firefox that brings Arc-style vertical tabs, Workspaces, Split View, Glance previews, and compact sidebar mode to macOS, Windows, and Linux without Chromium telemetry or forced accounts.",
+  "url": "https://zen-browser.app",
+  "repo": "https://github.com/zen-browser/desktop",
+  "category": "Utilities",
+  "replaces": [
+    {
+      "product": "Arc Browser",
+      "kind": "alternative",
+      "note": "Vertical tabs, Workspaces, Split View, and Compact Mode on an open-source Firefox engine across Windows, macOS, and Linux."
+    }
+  ],
+  "tags": ["arc-browser", "browser", "vertical-tabs", "firefox", "privacy"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "C++", "CSS", "Rust"],
+  "maker": {
+    "name": "Zen Browser Team",
+    "handle": "zen-browser",
+    "url": "https://github.com/zen-browser",
+    "avatar": "https://github.com/zen-browser.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 46522,
+  "featured": false,
+  "placeholder": false
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Polar",
+  "tagline": "Open-source monetization platform and Merchant of Record for developers and SaaS",
+  "description": "An open-source alternative to Gumroad and Stripe Billing built for indie hackers and software teams. Sell SaaS subscriptions, digital products, license keys, and usage-based API credits with automated global VAT and sales tax handling.",
+  "url": "https://polar.sh",
+  "repo": "https://github.com/polarsource/polar",
+  "category": "Finance",
+  "replaces": [
+    {
+      "product": "Gumroad",
+      "kind": "alternative",
+      "note": "Lower fees, license keys, GitHub repo access perks, and built-in Merchant of Record tax handling."
+    },
+    {
+      "product": "Stripe",
+      "kind": "alternative",
+      "note": "Open-source checkout, subscriptions, and usage-based billing with global tax compliance handled out of the box."
+    }
+  ],
+  "tags": ["gumroad", "stripe", "payments", "saas", "billing"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["Python", "TypeScript", "Next.js", "PostgreSQL"],
+  "maker": {
+    "name": "Polar Software",
+    "handle": "polarsource",
+    "url": "https://github.com/polarsource",
+    "avatar": "https://github.com/polarsource.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-07",
+  "stars": 10579,
+  "featured": false,
+  "placeholder": false
+}
