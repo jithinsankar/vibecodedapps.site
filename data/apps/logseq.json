@@ -1,0 +1,30 @@
+{
+  "name": "Logseq",
+  "tagline": "Privacy-first open-source knowledge base with built-in spaced-repetition flashcards",
+  "description": "A local-first outliner, backlinked note graph, PDF annotator, and spaced-repetition flashcard system stored as plain Markdown and Org-mode files. Study flashcards directly inside your notes without switching to separate apps.",
+  "url": "https://logseq.com",
+  "repo": "https://github.com/logseq/logseq",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Anki",
+      "kind": "alternative",
+      "note": "Built-in spaced-repetition flashcards (#card) right inside your Markdown notes and PDF highlights."
+    }
+  ],
+  "tags": ["anki", "flashcards", "spaced-repetition", "markdown", "local-first"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["ClojureScript", "TypeScript", "Electron"],
+  "maker": {
+    "name": "Logseq",
+    "handle": "logseq",
+    "url": "https://github.com/logseq",
+    "avatar": "https://github.com/logseq.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 46045,
+  "featured": false,
+  "placeholder": false
+}

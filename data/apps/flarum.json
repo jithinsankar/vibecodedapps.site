@@ -1,0 +1,30 @@
+{
+  "name": "Flarum",
+  "tagline": "Fast, lightweight open-source community forum software replacing Discourse",
+  "description": "A delightfully simple, mobile-first open-source discussion forum engineered for speed and extensibility. Runs on minimal hosting resources with rich extensions, tags, real-time notifications, and clean modern typography.",
+  "url": "https://flarum.org",
+  "repo": "https://github.com/flarum/flarum",
+  "category": "Community",
+  "replaces": [
+    {
+      "product": "Discourse",
+      "kind": "alternative",
+      "note": "Lightweight, ultra-fast community forum that runs on modest servers without heavy Ruby/Docker overhead."
+    }
+  ],
+  "tags": ["discourse", "forum", "community", "self-hosted"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["PHP", "TypeScript", "Docker"],
+  "maker": {
+    "name": "Flarum Foundation",
+    "handle": "flarum",
+    "url": "https://github.com/flarum",
+    "avatar": "https://github.com/flarum.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 16455,
+  "featured": false,
+  "placeholder": false
+}

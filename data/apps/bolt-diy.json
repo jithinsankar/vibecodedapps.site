@@ -1,0 +1,30 @@
+{
+  "name": "bolt.diy",
+  "tagline": "Open-source browser AI full-stack app builder and Replit alternative using any LLM",
+  "description": "The official open-source community edition of Bolt that lets you prompt, run, edit, and deploy full-stack web applications right in the browser using WebContainers and your choice of Claude, OpenAI, Gemini, DeepSeek, or local Ollama models.",
+  "url": "https://bolt.diy",
+  "repo": "https://github.com/stackblitz-labs/bolt.diy",
+  "category": "AI & Agents",
+  "replaces": [
+    {
+      "product": "Replit",
+      "kind": "alternative",
+      "note": "In-browser AI coding environment with instant live previews, terminal, and bring-your-own-LLM support."
+    }
+  ],
+  "tags": ["replit", "vibe-coding", "ai-coding", "webcontainers", "ollama"],
+  "builtWith": ["Claude Code", "Cursor"],
+  "stack": ["TypeScript", "React", "Ollama", "Docker"],
+  "maker": {
+    "name": "StackBlitz Labs",
+    "handle": "stackblitz-labs",
+    "url": "https://github.com/stackblitz-labs",
+    "avatar": "https://github.com/stackblitz-labs.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 20239,
+  "featured": false,
+  "placeholder": false
+}

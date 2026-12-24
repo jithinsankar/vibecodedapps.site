@@ -1,0 +1,40 @@
+{
+  "name": "Ardour",
+  "tagline": "Open-source multi-track audio editor and DAW replacing Adobe Audition, Audacity, and GarageBand",
+  "description": "A professional open-source digital audio workstation for macOS, Windows, and Linux. Record, edit, mix, and master multi-track audio and MIDI with non-destructive editing, VST/AU/LV2 plugin support, video timeline sync, and zero subscriptions.",
+  "url": "https://ardour.org",
+  "repo": "https://github.com/Ardour/ardour",
+  "category": "Media",
+  "replaces": [
+    {
+      "product": "Adobe Audition",
+      "kind": "alternative",
+      "note": "Non-destructive multi-track audio editing, podcast mixing, and mastering without Creative Cloud."
+    },
+    {
+      "product": "Audacity",
+      "kind": "alternative",
+      "note": "Full non-destructive DAW workflow with real-time plugin chains and MIDI support."
+    },
+    {
+      "product": "GarageBand",
+      "kind": "alternative",
+      "note": "Cross-platform multi-track recording and MIDI sequencing on macOS, Windows, and Linux."
+    }
+  ],
+  "tags": ["adobe-audition", "audacity", "garageband", "daw", "audio"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["C++", "Lua"],
+  "maker": {
+    "name": "Paul Davis",
+    "handle": "Ardour",
+    "url": "https://github.com/Ardour",
+    "avatar": "https://github.com/Ardour.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 5552,
+  "featured": false,
+  "placeholder": false
+}

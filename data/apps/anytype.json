@@ -1,0 +1,30 @@
+{
+  "name": "Anytype",
+  "tagline": "Local-first, encrypted object-based workspace and Coda alternative",
+  "description": "A local-first, peer-to-peer open-source workspace for docs, structured objects, relational databases, and knowledge graphs. Everything works offline with end-to-end encryption and syncs across your devices without cloud lock-in.",
+  "url": "https://anytype.io",
+  "repo": "https://github.com/anyproto/anytype-ts",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Coda",
+      "kind": "alternative",
+      "note": "Combine docs, relational collections, and custom object types in an offline-first encrypted workspace."
+    }
+  ],
+  "tags": ["coda", "local-first", "knowledge-base", "encrypted", "p2p"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Go", "React", "Electron"],
+  "maker": {
+    "name": "Any Association",
+    "handle": "anyproto",
+    "url": "https://github.com/anyproto",
+    "avatar": "https://github.com/anyproto.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 9241,
+  "featured": false,
+  "placeholder": false
+}

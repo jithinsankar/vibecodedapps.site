@@ -1,0 +1,30 @@
+{
+  "name": "LinkStack",
+  "tagline": "Self-hosted open-source Linktree alternative for bio link pages and creator hubs",
+  "description": "An open-source, self-hostable link-in-bio platform that lets you host unlimited custom-branded link pages on your own domain with themes, click analytics, multi-user support, and zero monthly fees.",
+  "url": "https://linkstack.org",
+  "repo": "https://github.com/LinkStackOrg/linkstack",
+  "category": "Marketing",
+  "replaces": [
+    {
+      "product": "Linktree",
+      "kind": "alternative",
+      "note": "Self-hosted bio link pages with custom themes, analytics, and your own domain."
+    }
+  ],
+  "tags": ["linktree", "bio-links", "self-hosted", "creator-tools"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["PHP", "Docker", "SQLite"],
+  "maker": {
+    "name": "LinkStackOrg",
+    "handle": "LinkStackOrg",
+    "url": "https://github.com/LinkStackOrg",
+    "avatar": "https://github.com/LinkStackOrg.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 4000,
+  "featured": false,
+  "placeholder": false
+}

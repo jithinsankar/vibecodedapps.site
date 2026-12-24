@@ -1,0 +1,30 @@
+{
+  "name": "Akaunting",
+  "tagline": "Free open-source accounting and invoicing software replacing Xero",
+  "description": "A complete self-hosted open-source accounting suite for small businesses and freelancers. Manage double-entry bookkeeping, invoices, expenses, recurring bills, cash flow reports, and multi-currency bank feeds without paying per-month SaaS fees.",
+  "url": "https://akaunting.com",
+  "repo": "https://github.com/akaunting/akaunting",
+  "category": "Finance",
+  "replaces": [
+    {
+      "product": "Xero",
+      "kind": "alternative",
+      "note": "Full double-entry accounting, invoicing, expense tracking, and financial reports you can self-host."
+    }
+  ],
+  "tags": ["xero", "accounting", "invoicing", "bookkeeping", "self-hosted"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["PHP", "Vue", "Tailwind CSS", "Docker"],
+  "maker": {
+    "name": "Akaunting",
+    "handle": "akaunting",
+    "url": "https://github.com/akaunting",
+    "avatar": "https://github.com/akaunting.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 10410,
+  "featured": false,
+  "placeholder": false
+}

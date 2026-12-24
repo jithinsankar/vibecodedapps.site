@@ -1,0 +1,30 @@
+{
+  "name": "Webamp",
+  "tagline": "Pixel-faithful open-source Winamp 2.9 clone running natively in the browser",
+  "description": "A faithful HTML5, JavaScript, and Web Audio API reimplementation of classic Winamp 2.9 complete with Milkdrop Butterchurn visualizers, equalizer, playlist window, and full support for original .wsz Winamp skins.",
+  "url": "https://webamp.org",
+  "repo": "https://github.com/captbaritone/webamp",
+  "category": "Media",
+  "replaces": [
+    {
+      "product": "Winamp",
+      "kind": "clone",
+      "note": "Exact browser-based Winamp 2.9 reimplementation supporting classic .wsz skins and Milkdrop visuals."
+    }
+  ],
+  "tags": ["winamp", "audio-player", "retro", "web-audio", "skins"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["TypeScript", "React", "Web Audio"],
+  "maker": {
+    "name": "Jordan Eldredge",
+    "handle": "captbaritone",
+    "url": "https://github.com/captbaritone",
+    "avatar": "https://github.com/captbaritone.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 11413,
+  "featured": false,
+  "placeholder": false
+}

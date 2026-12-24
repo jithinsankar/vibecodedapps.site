@@ -1,0 +1,35 @@
+{
+  "name": "Krita",
+  "tagline": "Open-source digital painting, illustration, and comic studio replacing Clip Studio Paint and Affinity Photo",
+  "description": "A full-featured open-source painting and raster art studio built for illustrators, concept artists, and animators. Includes over 100 customizable brush engines, CMYK and HDR color management, vector layers, halftone filters, and 2D frame-by-frame animation.",
+  "url": "https://krita.org",
+  "repo": "https://github.com/KDE/krita",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Clip Studio Paint",
+      "kind": "alternative",
+      "note": "Comic panel tools, brush stabilizers, halftone layers, and 2D animation completely free and open source."
+    },
+    {
+      "product": "Affinity Photo",
+      "kind": "alternative",
+      "note": "Non-destructive filter masks, PSD support, RAW editing, and color-managed raster workflows."
+    }
+  ],
+  "tags": ["clip-studio-paint", "affinity-photo", "digital-painting", "illustration", "animation"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["C++", "Python", "Qt"],
+  "maker": {
+    "name": "KDE Community",
+    "handle": "KDE",
+    "url": "https://github.com/KDE",
+    "avatar": "https://github.com/KDE.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 11043,
+  "featured": false,
+  "placeholder": false
+}

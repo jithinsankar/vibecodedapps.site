@@ -1,0 +1,30 @@
+{
+  "name": "Owncast",
+  "tagline": "Self-hosted open-source live video streaming and chat server",
+  "description": "Take control over your live video streams with a single-binary open-source broadcast server featuring built-in viewer chat, Fediverse integration, adaptive HLS transcoding, and full ownership over your audience.",
+  "url": "https://owncast.online",
+  "repo": "https://github.com/owncast/owncast",
+  "category": "Media",
+  "replaces": [
+    {
+      "product": "OBS Studio",
+      "kind": "alternative",
+      "note": "Self-hosted live streaming server and broadcast web studio with built-in chat and HLS delivery."
+    }
+  ],
+  "tags": ["obs-studio", "live-streaming", "video", "self-hosted", "hls"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["Go", "TypeScript", "Next.js", "Docker"],
+  "maker": {
+    "name": "Gabe Kangas",
+    "handle": "owncast",
+    "url": "https://github.com/owncast",
+    "avatar": "https://github.com/owncast.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 11778,
+  "featured": false,
+  "placeholder": false
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Zero",
+  "tagline": "Open-source AI-native email client built as a fast Superhuman alternative",
+  "description": "A modern, keyboard-first open-source email client designed to replace Superhuman and Gmail's bloated interface. Features AI inbox triage, instant command palette shortcuts, multi-account support, and self-hostable privacy.",
+  "url": "https://0.email",
+  "repo": "https://github.com/Mail-0/Zero",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Superhuman",
+      "kind": "alternative",
+      "note": "Keyboard-first AI email triage, command menu, and blazing-fast inbox without the $30/month subscription."
+    }
+  ],
+  "tags": ["superhuman", "email", "ai-inbox", "keyboard-first", "self-hosted"],
+  "builtWith": ["Cursor", "Claude Code"],
+  "stack": ["TypeScript", "Next.js", "Tailwind CSS", "PostgreSQL"],
+  "maker": {
+    "name": "Mail-0",
+    "handle": "Mail-0",
+    "url": "https://github.com/Mail-0",
+    "avatar": "https://github.com/Mail-0.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 10940,
+  "featured": false,
+  "placeholder": false
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Webstudio",
+  "tagline": "Open-source visual website builder replacing Framer, Wix, Squarespace, and Carrd",
+  "description": "A fast, standards-based open-source visual web builder with full CSS control, design tokens, CMS bindings, and zero platform lock-in. Export or deploy anywhere on Cloudflare, Vercel, or Netlify without per-site SaaS limits.",
+  "url": "https://github.com/webstudio-is/webstudio",
+  "repo": "https://github.com/webstudio-is/webstudio",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Framer",
+      "kind": "alternative",
+      "note": "Visual CSS canvas with responsive breakpoints, animations, and self-hostable deployment."
+    },
+    {
+      "product": "Wix",
+      "kind": "alternative",
+      "note": "Clean semantic HTML and modern CSS output without Wix bloat or monthly hosting lock-in."
+    },
+    {
+      "product": "Squarespace",
+      "kind": "alternative",
+      "note": "Build portfolios and marketing sites visually and host anywhere for free."
+    }
+  ],
+  "tags": ["framer", "wix", "squarespace", "carrd", "website-builder"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "React", "Tailwind CSS", "PostgreSQL"],
+  "maker": {
+    "name": "Webstudio",
+    "handle": "webstudio-is",
+    "url": "https://github.com/webstudio-is",
+    "avatar": "https://github.com/webstudio-is.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-08",
+  "stars": 9258,
+  "featured": false,
+  "placeholder": false
+}
