@@ -1,0 +1,37 @@
+{
+  "name": "Matlack",
+  "tagline": "Write proposals and quotes, and get PDFs signed",
+  "description": "Matlack combines proposals, quotes, and electronic signatures in a web app for consultants and small teams. Create and preview a quote PDF without an account. With a free account, send a proposal, quote, or existing PDF for signature and track when recipients open and sign it.\n\nThe hosted MCP server can prepare a draft. The sender reviews the document and confirms the send in Matlack.",
+  "url": "https://matlack.io/",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "DocuSign",
+      "kind": "alternative",
+      "note": "Create priced proposals and quotes for signature, or send an existing PDF. Try the free quote generator without an account."
+    }
+  ],
+  "tags": [
+    "e-signature",
+    "pdf",
+    "proposals",
+    "quotes"
+  ],
+  "builtWith": [
+    "Claude"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Cloudflare Workers"
+  ],
+  "maker": {
+    "name": "Ankur Shrestha",
+    "handle": "ankurmans",
+    "url": "https://github.com/ankurmans"
+  },
+  "status": "live",
+  "pricing": "freemium",
+  "launchedAt": "2026-12-24"
+}
