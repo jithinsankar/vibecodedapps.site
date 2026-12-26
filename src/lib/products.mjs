@@ -38,8 +38,8 @@ for (const product of PRODUCTS) {
 }
 
 /**
- * Resolve whatever a contributor wrote, such as "Procreate", "procreate" or
- * "ipad drawing", to a canonical product. Returns undefined when nothing fits.
+ * Resolve whatever a contributor wrote, such as "Photoshop", "photoshop" or
+ * "image editing", to a canonical product. Returns undefined when nothing fits.
  *
  * @param {string} value
  * @returns {Product | undefined}

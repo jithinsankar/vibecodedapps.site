@@ -1,17 +1,11 @@
 {
   "name": "ProCraft",
   "tagline": "Independent open-source Rust digital painting studio for Android, Windows and Linux",
-  "description": "An independent, open-source raster painting studio built in pure Rust with a custom GPU-accelerated renderer for Android tablets, Windows, and Linux.\n\nSupports pressure-sensitive brushes, layers, clipping masks, blending modes, color adjustments, animation assist, and 3D painting—completely free and open source. ProCraft is an independent project and is not affiliated with or endorsed by Savage Interactive Pty Ltd.",
+  "description": "An independent, open-source raster painting studio built in pure Rust with a custom GPU-accelerated renderer for Android tablets, Windows, and Linux.\n\nSupports pressure-sensitive brushes, layers, clipping masks, blending modes, color adjustments, animation assist, and 3D painting—completely free and open source.",
   "url": "https://github.com/bearcraft-studios/procraft",
   "repo": "https://github.com/bearcraft-studios/procraft",
   "category": "Design",
-  "replaces": [
-    {
-      "product": "Procreate",
-      "kind": "alternative",
-      "note": "Independent open-source Rust GPU painting app for Android, Windows and Linux (not affiliated with Savage Interactive)."
-    }
-  ],
+  "replaces": [],
   "tags": ["painting", "rust", "illustration", "brushes", "open-source"],
   "builtWith": ["Claude Code", "Cursor"],
   "stack": ["Rust", "wgpu", "Android", "Linux", "Windows"],

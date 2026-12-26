@@ -1,0 +1,30 @@
+{
+  "name": "Excalidraw",
+  "tagline": "Open-source virtual whiteboard for hand-drawn UI sketching, wireframes, and diagrams",
+  "description": "A fast, end-to-end encrypted open-source canvas for UI wireframing, architecture diagrams, and collaborative sketching with a signature hand-drawn aesthetic, infinite canvas, SVG/PNG export, and offline PWA support.",
+  "url": "https://excalidraw.com",
+  "repo": "https://github.com/excalidraw/excalidraw",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Sketch",
+      "kind": "alternative",
+      "note": "Instant cross-platform UI sketching, wireframing, and vector diagramming right in the browser."
+    }
+  ],
+  "tags": ["sketch", "wireframing", "whiteboard", "diagrams", "svg"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "React", "Canvas"],
+  "maker": {
+    "name": "Excalidraw",
+    "handle": "excalidraw",
+    "url": "https://github.com/excalidraw",
+    "avatar": "https://github.com/excalidraw.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 138096,
+  "featured": false,
+  "placeholder": false
+}

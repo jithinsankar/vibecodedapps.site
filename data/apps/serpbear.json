@@ -1,0 +1,30 @@
+{
+  "name": "SerpBear",
+  "tagline": "Open-source self-hosted Google SERP keyword rank tracker replacing Semrush",
+  "description": "Track your website's daily Google search engine rankings, monitor keyword position movements, integrate Google Search Console insights, and receive email notifications—all self-hosted in Docker.",
+  "url": "https://github.com/towfiqi/serpbear",
+  "repo": "https://github.com/towfiqi/serpbear",
+  "category": "Marketing",
+  "replaces": [
+    {
+      "product": "Semrush",
+      "kind": "alternative",
+      "note": "Self-hosted daily Google keyword position tracking and GSC integration without $130/month SEO subscriptions."
+    }
+  ],
+  "tags": ["semrush", "seo", "rank-tracker", "gsc", "self-hosted"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "Next.js", "SQLite", "Docker"],
+  "maker": {
+    "name": "Towfiq I.",
+    "handle": "towfiqi",
+    "url": "https://github.com/towfiqi",
+    "avatar": "https://github.com/towfiqi.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 2235,
+  "featured": false,
+  "placeholder": false
+}

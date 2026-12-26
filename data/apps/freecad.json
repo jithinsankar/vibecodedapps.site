@@ -1,0 +1,30 @@
+{
+  "name": "FreeCAD",
+  "tagline": "Open-source parametric 3D CAD modeler, renderer, and Blender alternative",
+  "description": "A multiplatform open-source parametric 3D modeler made for designing real-world objects of any size. Build assemblies, meshes, architectural BIM models, and 2D technical drawings with Python scripting and zero licensing fees.",
+  "url": "https://www.freecad.org",
+  "repo": "https://github.com/FreeCAD/FreeCAD",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Blender",
+      "kind": "alternative",
+      "note": "Parametric 3D CAD and engineering-grade solid modeling with Python extensibility."
+    }
+  ],
+  "tags": ["blender", "3d", "cad", "parametric", "modeling"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["C++", "Python", "Qt"],
+  "maker": {
+    "name": "FreeCAD",
+    "handle": "FreeCAD",
+    "url": "https://github.com/FreeCAD",
+    "avatar": "https://github.com/FreeCAD.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 36985,
+  "featured": false,
+  "placeholder": false
+}

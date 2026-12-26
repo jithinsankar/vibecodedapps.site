@@ -1,0 +1,30 @@
+{
+  "name": "hello wordl",
+  "tagline": "Unlimited open-source Wordle clone with 4-to-11-letter words and custom puzzles",
+  "description": "Play unlimited Wordle puzzles directly in the browser with configurable word lengths (4 to 11 letters), hard mode, colorblind accessibility, challenge links, and zero daily lockouts or NYT paywalls.",
+  "url": "https://hellowordl.net",
+  "repo": "https://github.com/lynn/hello-wordl",
+  "category": "Games",
+  "replaces": [
+    {
+      "product": "Wordle",
+      "kind": "clone",
+      "note": "Unlimited browser Wordle with adjustable word length, custom seed sharing, and zero paywalls."
+    }
+  ],
+  "tags": ["wordle", "word-game", "puzzle", "browser-game"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["TypeScript", "React", "CSS"],
+  "maker": {
+    "name": "Lynn",
+    "handle": "lynn",
+    "url": "https://github.com/lynn",
+    "avatar": "https://github.com/lynn.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 381,
+  "featured": false,
+  "placeholder": false
+}

@@ -1,0 +1,30 @@
+{
+  "name": "wger",
+  "tagline": "Self-hosted open-source workout, nutrition, and weight tracker replacing MyFitnessPal",
+  "description": "A free, open-source fitness and nutrition manager that tracks daily calories, macros, meal plans, body weight, and gym routines. Self-host on Docker with a companion mobile app and zero subscription paywalls or ad tracking.",
+  "url": "https://wger.de",
+  "repo": "https://github.com/wger-project/wger",
+  "category": "Health",
+  "replaces": [
+    {
+      "product": "MyFitnessPal",
+      "kind": "alternative",
+      "note": "Track calories, macros, nutrition plans, and workouts privately without MyFitnessPal ads or paywalls."
+    }
+  ],
+  "tags": ["myfitnesspal", "fitness", "nutrition", "calories", "self-hosted"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["Python", "Django", "Docker", "PostgreSQL"],
+  "maker": {
+    "name": "wger Project",
+    "handle": "wger-project",
+    "url": "https://github.com/wger-project",
+    "avatar": "https://github.com/wger-project.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 7460,
+  "featured": false,
+  "placeholder": false
+}

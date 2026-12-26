@@ -1,0 +1,30 @@
+{
+  "name": "Fider",
+  "tagline": "Open-source customer feedback, voting board, and product updates portal replacing Beamer",
+  "description": "A clean, self-hosted open-source feedback and product changelog portal. Collect feature requests, let users upvote ideas, publish status updates, and keep customers in the loop on your own domain.",
+  "url": "https://fider.io",
+  "repo": "https://github.com/getfider/fider",
+  "category": "Productivity",
+  "replaces": [
+    {
+      "product": "Beamer",
+      "kind": "alternative",
+      "note": "Self-hosted customer feedback portal, roadmap voting, and product announcements without per-user SaaS pricing."
+    }
+  ],
+  "tags": ["beamer", "feedback", "changelog", "roadmap", "self-hosted"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["Go", "TypeScript", "React", "PostgreSQL"],
+  "maker": {
+    "name": "Fider",
+    "handle": "getfider",
+    "url": "https://github.com/getfider",
+    "avatar": "https://github.com/getfider.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 4692,
+  "featured": false,
+  "placeholder": false
+}

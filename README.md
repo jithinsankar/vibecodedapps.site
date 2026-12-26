@@ -46,7 +46,7 @@ An open-source, git-backed directory of apps actually shipped with AI coding too
 
 > **Is there a vibecoded / open-source clone of ___?**
 
-Every listing declares the incumbent software it replaces (`Adobe Photoshop`, `Premiere Pro`, `Procreate`, `Logic Pro`, `OpenAI Skydive`, `Cursor`, `Notion`, `Zapier`, `1Password`, etc.), what it does differently, and the AI tools + tech stack used to build it. Where nothing exists yet, the directory gives an honest **"Not yet"** alongside the exact bar a replacement would have to clear.
+Every listing declares the incumbent software it replaces (`Adobe Photoshop`, `Premiere Pro`, `Figma`, `Logic Pro`, `OpenAI Skydive`, `Cursor`, `Notion`, `Zapier`, `1Password`, etc.), what it does differently, and the AI tools + tech stack used to build it. Where nothing exists yet, the directory gives an honest **"Not yet"** alongside the exact bar a replacement would have to clear.
 
 - **Git-backed:** Every listing is one small JSON file in [`data/apps/`](data/apps). Open a PR or submit an issue and the site rebuilds automatically.
 - **Zero bloat:** Built with **Astro 5** (static HTML) + **Zod** schema validation, clean Mobbin-inspired UI, real app & product icons, and ~2 kB of client-side JS.

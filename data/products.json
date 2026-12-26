@@ -1,15 +1,5 @@
 [
   {
-    "name": "Procreate",
-    "slug": "procreate",
-    "vendor": "Savage Interactive",
-    "section": "Design",
-    "homepage": "https://procreate.com",
-    "summary": "The iPad painting app most digital illustrators start with.",
-    "gap": "Brush feel and Apple Pencil latency are the entire product. A clone that misses those is a drawing app nobody opens twice.",
-    "aliases": ["ipad drawing", "digital painting", "illustration", "sketching"]
-  },
-  {
     "name": "Adobe Photoshop",
     "slug": "adobe-photoshop",
     "vendor": "Adobe",

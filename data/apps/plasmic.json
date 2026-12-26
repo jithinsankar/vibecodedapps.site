@@ -1,0 +1,30 @@
+{
+  "name": "Plasmic",
+  "tagline": "Open-source visual design-to-React builder and Anima alternative",
+  "description": "An open-source visual builder that turns designs into clean, maintainable React and Next.js components. Integrate directly with your existing codebase, design system tokens, and Figma imports.",
+  "url": "https://www.plasmic.app",
+  "repo": "https://github.com/plasmicapp/plasmic",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Anima",
+      "kind": "alternative",
+      "note": "Visual design-to-code studio that syncs clean React/Next.js components directly into your repo."
+    }
+  ],
+  "tags": ["anima", "design-to-code", "react", "nextjs", "visual-builder"],
+  "builtWith": ["Cursor", "GitHub Copilot"],
+  "stack": ["TypeScript", "React", "Next.js", "PostgreSQL"],
+  "maker": {
+    "name": "Plasmic",
+    "handle": "plasmicapp",
+    "url": "https://github.com/plasmicapp",
+    "avatar": "https://github.com/plasmicapp.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 7211,
+  "featured": false,
+  "placeholder": false
+}

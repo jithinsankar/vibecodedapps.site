@@ -46,7 +46,7 @@ export type AppView = AppEntry['data'] & {
   host: string;
   /** Resolved replacements, canonicalised against data/products.json. */
   replacements: Replacement[];
-  /** "Photoshop" or "Photoshop, Procreate", empty for originals. */
+  /** "Photoshop" or "Photoshop, Figma", empty for originals. */
   replacementLabel: string;
   /** True when the listing claims no incumbent. */
   isOriginal: boolean;
@@ -229,8 +229,7 @@ export function productsWithCounts(apps: AppView[]): ProductView[] {
         app.replacements.some((r) => r.slug === product.slug && r.kind === 'inspired-by'),
       ).length,
       apps: sorted,
-      // Omit Savage Interactive's trademarked logo to stay strictly within text-only nominative fair use.
-      icon: product.slug === 'procreate' ? '' : faviconFor(product.homepage, 64),
+      icon: faviconFor(product.homepage, 64),
     };
   }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }

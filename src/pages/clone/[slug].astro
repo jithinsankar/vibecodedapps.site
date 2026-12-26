@@ -49,23 +49,16 @@ const siblings = products
   .slice(0, 6);
 
 const year = new Date().getFullYear();
-const isProcreate = product.slug === 'procreate';
-const question = isProcreate
-  ? `Independent open-source alternatives to ${product.name}`
-  : `Is there a vibecoded clone of ${product.name}?`;
+const question = `Is there a vibecoded clone of ${product.name}?`;
 const topNames = product.apps.slice(0, 2).map((app) => app.name).join(' & ');
 
-const title = isProcreate
-  ? `Independent Open-Source Alternatives to ${product.name} (${year})`
-  : has
-    ? `Free ${product.name} Clone & Alternative (${year}) — ${topNames}`
-    : `Free Open-Source ${product.name} Alternative? Not Yet — Build Spec`;
+const title = has
+  ? `Free ${product.name} Clone & Alternative (${year}) — ${topNames}`
+  : `Free Open-Source ${product.name} Alternative? Not Yet — Build Spec`;
 
-const description = isProcreate
-  ? `Compare independent open-source digital painting alternatives to ${product.name} (${product.vendor}) for Android, Windows, Linux and Web. Not affiliated with Savage Interactive Pty Ltd.`
-  : has
-    ? `Looking for a free, open-source ${product.name} alternative? Try ${topNames} — ${product.count === 1 ? 'a vibecoded clone' : `${product.count} vibecoded clones`} built with AI coding tools. Compare features, Windows/Mac/Web support, and GitHub repos.`
-    : `Not yet. Nobody in the Vibecoded directory has shipped a free open-source ${product.name} clone yet. See what a replacement must get right and submit yours.`;
+const description = has
+  ? `Looking for a free, open-source ${product.name} alternative? Try ${topNames} — ${product.count === 1 ? 'a vibecoded clone' : `${product.count} vibecoded clones`} built with AI coding tools. Compare features, Windows/Mac/Web support, and GitHub repos.`
+  : `Not yet. Nobody in the Vibecoded directory has shipped a free open-source ${product.name} clone yet. See what a replacement must get right and submit yours.`;
 
 const answerText = has
   ? `Yes. ${product.apps.length} ${product.apps.length === 1 ? 'app' : 'apps'} in the directory ${product.apps.length === 1 ? 'replaces' : 'replace'} ${product.name}: ${product.apps
@@ -160,14 +153,6 @@ const structuredData = [
           {productHost} <Icon name="arrow-up-right" size={12} />
         </a>
       </p>
-
-      {isProcreate && (
-        <p class="small muted">
-          Procreate® is a registered trademark of Savage Interactive Pty Ltd. Vibecoded is an
-          independent directory and is not affiliated with, endorsed by, or sponsored by Savage
-          Interactive Pty Ltd. Listed applications are independent third-party alternatives.
-        </p>
-      )}
     </header>
 
     {

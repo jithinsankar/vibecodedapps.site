@@ -1,0 +1,30 @@
+{
+  "name": "GrapesJS",
+  "tagline": "Open-source drag-and-drop web and landing page builder replacing Carrd",
+  "description": "A free, open-source visual web builder framework for crafting responsive one-page sites, landing pages, and HTML email templates with clean exportable HTML/CSS and zero vendor lock-in.",
+  "url": "https://grapesjs.com",
+  "repo": "https://github.com/GrapesJS/grapesjs",
+  "category": "Design",
+  "replaces": [
+    {
+      "product": "Carrd",
+      "kind": "alternative",
+      "note": "Drag-and-drop responsive landing pages with full HTML/CSS export and unlimited custom domains."
+    }
+  ],
+  "tags": ["carrd", "landing-page", "website-builder", "html", "css"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["TypeScript", "JavaScript", "CSS"],
+  "maker": {
+    "name": "Artur Arseniev",
+    "handle": "GrapesJS",
+    "url": "https://github.com/GrapesJS",
+    "avatar": "https://github.com/GrapesJS.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 26546,
+  "featured": false,
+  "placeholder": false
+}

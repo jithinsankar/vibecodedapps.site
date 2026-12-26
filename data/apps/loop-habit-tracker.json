@@ -1,0 +1,30 @@
+{
+  "name": "Loop Habit Tracker",
+  "tagline": "Clean, ad-free open-source habit tracker and streak builder replacing Habitica",
+  "description": "An offline-first open-source habit tracker with detailed habit strength scores, flexible schedules, reminders, home-screen widgets, and CSV/SQLite export. Zero ads, zero accounts, and zero subscription traps.",
+  "url": "https://loophabits.org",
+  "repo": "https://github.com/iSoron/uhabits",
+  "category": "Health",
+  "replaces": [
+    {
+      "product": "Habitica",
+      "kind": "alternative",
+      "note": "Distraction-free, offline habit streaks and analytics without gamified microtransactions."
+    }
+  ],
+  "tags": ["habitica", "habits", "streaks", "android", "offline-first"],
+  "builtWith": ["GitHub Copilot"],
+  "stack": ["Kotlin", "SQLite"],
+  "maker": {
+    "name": "Alinson S Xavier",
+    "handle": "iSoron",
+    "url": "https://github.com/iSoron",
+    "avatar": "https://github.com/iSoron.png"
+  },
+  "status": "live",
+  "pricing": "open-source",
+  "launchedAt": "2026-01-09",
+  "stars": 10550,
+  "featured": false,
+  "placeholder": false
+}

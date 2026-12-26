@@ -9,7 +9,7 @@ listing has to answer **what does it replace?**
 
 ```json
 "replaces": [
-  { "product": "Procreate", "kind": "clone", "note": "Pencil-first canvas in a tab." }
+  { "product": "Adobe Photoshop", "kind": "clone", "note": "Layer-based image editor in a tab." }
 ]
 ```
 
@@ -42,22 +42,22 @@ If the thing you replace is not in `data/products.json`, add it in the same pull
 
 ```json
 {
-  "name": "Procreate",
-  "slug": "procreate",
-  "vendor": "Savage Interactive",
+  "name": "Adobe Photoshop",
+  "slug": "adobe-photoshop",
+  "vendor": "Adobe",
   "section": "Design",
-  "homepage": "https://procreate.com",
-  "summary": "The iPad painting app most digital illustrators start with.",
-  "gap": "Brush feel and Apple Pencil latency are the entire product.",
-  "aliases": ["ipad drawing", "digital painting"]
+  "homepage": "https://www.adobe.com/products/photoshop.html",
+  "summary": "The raster editor that the word 'photoshopped' comes from.",
+  "gap": "Nobody wants another layer stack. They want the dozen features they actually open Photoshop for.",
+  "aliases": ["photoshop", "photo editing"]
 }
 ```
 
 - `section` must be one of the categories in `src/lib/listing-schema.mjs`.
 - `gap` is your one-line editorial answer to *what would a clone have to get right?* It appears on
   the product's page for everyone who comes after you, so make it a judgement, not a description.
-- `aliases` are the words people type when searching. They are what makes "ipad drawing" find
-  Procreate.
+- `aliases` are the words people type when searching. They are what makes "photo editing" find
+  Adobe Photoshop.
 
 Adding a product is worth doing even when nothing replaces it yet: that page says "not yet", which
 is a real answer and the best possible invitation for someone to build one.
