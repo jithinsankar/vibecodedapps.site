@@ -1,7 +1,7 @@
 {
   "name": "Parle Français",
   "tagline": "Practise everyday French with scene videos, line replay and spoken replies",
-  "description": "Watch a French conversation, replay an individual line, then rehearse and record your answer on iPhone or iPad. The First Contact browser lessons let learners try greetings and introductions without an installation. The app includes four free missions and 35 sound references. Premium unlocks the full course. Codex assisted development of the practice interface and web materials.",
+  "description": "Watch a French conversation, replay an individual line, then rehearse and record your answer on iPhone, iPad or Android. The First Contact browser lessons let learners try greetings and introductions without an installation. The app includes four free missions and 35 sound references. Premium unlocks the full course. Codex assisted development of the practice interface and web materials.",
   "url": "https://getparle.app/app/",
   "category": "Education",
   "replaces": [
@@ -11,7 +11,7 @@
       "note": "Focused on French conversation: watch a scene, replay a line and rehearse your own answer before moving on."
     }
   ],
-  "tags": ["french", "conversation", "pronunciation", "ios"],
+  "tags": ["french", "conversation", "pronunciation", "ios", "android"],
   "builtWith": ["Codex"],
   "stack": ["SwiftUI", "Astro"],
   "maker": {
