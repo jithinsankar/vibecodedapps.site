@@ -22,9 +22,23 @@
       "note": "Cookieless, privacy-first website traffic analytics with clean real-time dashboards."
     }
   ],
-  "tags": ["mixpanel", "posthog", "google-analytics", "analytics", "privacy"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Next.js", "PostgreSQL", "Docker"],
+  "tags": [
+    "mixpanel",
+    "posthog",
+    "google-analytics",
+    "analytics",
+    "privacy"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "PostgreSQL",
+    "Docker"
+  ],
   "maker": {
     "name": "Umami Software",
     "handle": "umami-software",
@@ -34,7 +48,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 40995,
+  "stars": 41105,
   "featured": false,
   "placeholder": false
 }

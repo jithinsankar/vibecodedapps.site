@@ -17,9 +17,23 @@
       "note": "Modern TypeScript headless CMS with instant REST and GraphQL APIs."
     }
   ],
-  "tags": ["airtable", "cms", "headless", "sql", "open-source"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Node.js", "PostgreSQL", "Docker"],
+  "tags": [
+    "airtable",
+    "cms",
+    "headless",
+    "sql",
+    "open-source"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "Docker"
+  ],
   "maker": {
     "name": "Directus",
     "handle": "directus",
@@ -29,7 +43,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-12",
-  "stars": 29800,
+  "stars": 39627,
   "featured": false,
   "placeholder": false
 }

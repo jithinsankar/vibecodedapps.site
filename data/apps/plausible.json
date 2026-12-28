@@ -12,9 +12,22 @@
       "note": "Cookie-free, GDPR-compliant <1KB web analytics dashboard you can self-host."
     }
   ],
-  "tags": ["google-analytics", "privacy", "gdpr", "analytics", "open-source"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["Elixir", "ClickHouse", "PostgreSQL", "Docker"],
+  "tags": [
+    "google-analytics",
+    "privacy",
+    "gdpr",
+    "analytics",
+    "open-source"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Elixir",
+    "ClickHouse",
+    "PostgreSQL",
+    "Docker"
+  ],
   "maker": {
     "name": "Plausible Analytics",
     "handle": "plausible",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-03",
-  "stars": 22100,
+  "stars": 30250,
   "featured": false,
   "placeholder": false
 }

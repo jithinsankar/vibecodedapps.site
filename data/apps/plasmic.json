@@ -12,9 +12,23 @@
       "note": "Visual design-to-code studio that syncs clean React/Next.js components directly into your repo."
     }
   ],
-  "tags": ["anima", "design-to-code", "react", "nextjs", "visual-builder"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "React", "Next.js", "PostgreSQL"],
+  "tags": [
+    "anima",
+    "design-to-code",
+    "react",
+    "nextjs",
+    "visual-builder"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Plasmic",
     "handle": "plasmicapp",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-09",
-  "stars": 7211,
+  "stars": 7213,
   "featured": false,
   "placeholder": false
 }

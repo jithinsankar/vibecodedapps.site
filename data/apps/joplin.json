@@ -17,9 +17,23 @@
       "note": "Cross-platform encrypted notes across macOS, Windows, Linux, iOS, and Android."
     }
   ],
-  "tags": ["evernote", "apple-notes", "markdown", "notes", "encrypted"],
-  "builtWith": ["GitHub Copilot", "Cursor"],
-  "stack": ["TypeScript", "React", "Electron", "SQLite"],
+  "tags": [
+    "evernote",
+    "apple-notes",
+    "markdown",
+    "notes",
+    "encrypted"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Cursor"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Electron",
+    "SQLite"
+  ],
   "maker": {
     "name": "Laurent Cozic",
     "handle": "laurent22",
@@ -29,7 +43,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 57785,
+  "stars": 57865,
   "featured": false,
   "placeholder": false
 }

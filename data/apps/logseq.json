@@ -12,9 +12,21 @@
       "note": "Built-in spaced-repetition flashcards (#card) right inside your Markdown notes and PDF highlights."
     }
   ],
-  "tags": ["anki", "flashcards", "spaced-repetition", "markdown", "local-first"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["ClojureScript", "TypeScript", "Electron"],
+  "tags": [
+    "anki",
+    "flashcards",
+    "spaced-repetition",
+    "markdown",
+    "local-first"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "ClojureScript",
+    "TypeScript",
+    "Electron"
+  ],
   "maker": {
     "name": "Logseq",
     "handle": "logseq",
@@ -24,7 +36,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 46045,
+  "stars": 46111,
   "featured": false,
   "placeholder": false
 }

@@ -12,9 +12,22 @@
       "note": "Open-source real-time voice & screen-aware Skydive alternative built natively for Android."
     }
   ],
-  "tags": ["skydive", "android", "voice-ai", "mobile-agent", "open-source"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["Kotlin", "Android", "Python"],
+  "tags": [
+    "skydive",
+    "android",
+    "voice-ai",
+    "mobile-agent",
+    "open-source"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "Kotlin",
+    "Android",
+    "Python"
+  ],
   "maker": {
     "name": "Larry",
     "handle": "LarryWg",
@@ -25,5 +38,6 @@
   "pricing": "open-source",
   "launchedAt": "2026-12-19",
   "featured": false,
-  "placeholder": false
+  "placeholder": false,
+  "stars": 372
 }

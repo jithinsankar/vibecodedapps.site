@@ -12,9 +12,22 @@
       "note": "Self-hosted Git repositories, pull requests, issue tracking, and GitHub Actions-compatible CI/CD in one Go binary."
     }
   ],
-  "tags": ["github", "git", "self-hosted", "devops", "ci-cd"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["Go", "TypeScript", "Vue", "Docker"],
+  "tags": [
+    "github",
+    "git",
+    "self-hosted",
+    "devops",
+    "ci-cd"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Go",
+    "TypeScript",
+    "Vue",
+    "Docker"
+  ],
   "maker": {
     "name": "Gitea",
     "handle": "go-gitea",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 59793,
+  "stars": 59897,
   "featured": false,
   "placeholder": false
 }

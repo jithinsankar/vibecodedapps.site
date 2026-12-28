@@ -17,9 +17,23 @@
       "note": "Local AI video generation, img2vid, and inpainting pipelines using open video diffusion models."
     }
   ],
-  "tags": ["midjourney", "runway", "ai-image", "ai-video", "local-ai"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["Python", "TypeScript", "PyTorch", "Vue"],
+  "tags": [
+    "midjourney",
+    "runway",
+    "ai-image",
+    "ai-video",
+    "local-ai"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "PyTorch",
+    "Vue"
+  ],
   "maker": {
     "name": "Comfy Org",
     "handle": "Comfy-Org",
@@ -29,7 +43,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 152597,
+  "stars": 153570,
   "featured": false,
   "placeholder": false
 }

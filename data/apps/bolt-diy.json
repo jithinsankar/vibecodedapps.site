@@ -12,9 +12,23 @@
       "note": "In-browser AI coding environment with instant live previews, terminal, and bring-your-own-LLM support."
     }
   ],
-  "tags": ["replit", "vibe-coding", "ai-coding", "webcontainers", "ollama"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["TypeScript", "React", "Ollama", "Docker"],
+  "tags": [
+    "replit",
+    "vibe-coding",
+    "ai-coding",
+    "webcontainers",
+    "ollama"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Ollama",
+    "Docker"
+  ],
   "maker": {
     "name": "StackBlitz Labs",
     "handle": "stackblitz-labs",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 20239,
+  "stars": 20249,
   "featured": false,
   "placeholder": false
 }

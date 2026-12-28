@@ -6,9 +6,24 @@
   "repo": "https://github.com/bearcraft-studios/procraft",
   "category": "Design",
   "replaces": [],
-  "tags": ["painting", "rust", "illustration", "brushes", "open-source"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["Rust", "wgpu", "Android", "Linux", "Windows"],
+  "tags": [
+    "painting",
+    "rust",
+    "illustration",
+    "brushes",
+    "open-source"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "Rust",
+    "wgpu",
+    "Android",
+    "Linux",
+    "Windows"
+  ],
   "maker": {
     "name": "BearCraft Studios",
     "handle": "bearcraft-studios",
@@ -18,7 +33,7 @@
   "status": "beta",
   "pricing": "open-source",
   "launchedAt": "2026-10-12",
-  "stars": 1609,
+  "stars": 1703,
   "featured": false,
   "placeholder": false
 }

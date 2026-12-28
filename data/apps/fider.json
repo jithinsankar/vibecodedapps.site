@@ -12,9 +12,22 @@
       "note": "Self-hosted customer feedback portal, roadmap voting, and product announcements without per-user SaaS pricing."
     }
   ],
-  "tags": ["beamer", "feedback", "changelog", "roadmap", "self-hosted"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["Go", "TypeScript", "React", "PostgreSQL"],
+  "tags": [
+    "beamer",
+    "feedback",
+    "changelog",
+    "roadmap",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Go",
+    "TypeScript",
+    "React",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Fider",
     "handle": "getfider",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-09",
-  "stars": 4692,
+  "stars": 4696,
   "featured": false,
   "placeholder": false
 }

@@ -12,9 +12,20 @@
       "note": "Lightweight, ultra-fast community forum that runs on modest servers without heavy Ruby/Docker overhead."
     }
   ],
-  "tags": ["discourse", "forum", "community", "self-hosted"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["PHP", "TypeScript", "Docker"],
+  "tags": [
+    "discourse",
+    "forum",
+    "community",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "PHP",
+    "TypeScript",
+    "Docker"
+  ],
   "maker": {
     "name": "Flarum Foundation",
     "handle": "flarum",

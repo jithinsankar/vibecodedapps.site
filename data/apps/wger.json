@@ -12,9 +12,22 @@
       "note": "Track calories, macros, nutrition plans, and workouts privately without MyFitnessPal ads or paywalls."
     }
   ],
-  "tags": ["myfitnesspal", "fitness", "nutrition", "calories", "self-hosted"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["Python", "Django", "Docker", "PostgreSQL"],
+  "tags": [
+    "myfitnesspal",
+    "fitness",
+    "nutrition",
+    "calories",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Python",
+    "Django",
+    "Docker",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "wger Project",
     "handle": "wger-project",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-09",
-  "stars": 7460,
+  "stars": 7475,
   "featured": false,
   "placeholder": false
 }

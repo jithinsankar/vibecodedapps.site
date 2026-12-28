@@ -12,9 +12,23 @@
       "note": "Self-hosted daily Google keyword position tracking and GSC integration without $130/month SEO subscriptions."
     }
   ],
-  "tags": ["semrush", "seo", "rank-tracker", "gsc", "self-hosted"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Next.js", "SQLite", "Docker"],
+  "tags": [
+    "semrush",
+    "seo",
+    "rank-tracker",
+    "gsc",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "SQLite",
+    "Docker"
+  ],
   "maker": {
     "name": "Towfiq I.",
     "handle": "towfiqi",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-09",
-  "stars": 2235,
+  "stars": 2237,
   "featured": false,
   "placeholder": false
 }

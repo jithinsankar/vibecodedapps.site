@@ -22,9 +22,23 @@
       "note": "Customizable work boards, workflows, and cross-team tracking with full open-source control."
     }
   ],
-  "tags": ["asana", "clickup", "monday", "project-management", "self-hosted"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Svelte", "Docker", "PostgreSQL"],
+  "tags": [
+    "asana",
+    "clickup",
+    "monday",
+    "project-management",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Svelte",
+    "Docker",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Hardcore Engineering",
     "handle": "hcengineering",
@@ -34,7 +48,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 28374,
+  "stars": 28396,
   "featured": false,
   "placeholder": false
 }

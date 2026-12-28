@@ -12,9 +12,20 @@
       "note": "Distraction-free, offline habit streaks and analytics without gamified microtransactions."
     }
   ],
-  "tags": ["habitica", "habits", "streaks", "android", "offline-first"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["Kotlin", "SQLite"],
+  "tags": [
+    "habitica",
+    "habits",
+    "streaks",
+    "android",
+    "offline-first"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Kotlin",
+    "SQLite"
+  ],
   "maker": {
     "name": "Alinson S Xavier",
     "handle": "iSoron",
@@ -24,7 +35,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-09",
-  "stars": 10550,
+  "stars": 10560,
   "featured": false,
   "placeholder": false
 }

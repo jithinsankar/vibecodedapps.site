@@ -12,9 +12,23 @@
       "note": "Clean, modern cross-platform SQL GUI with tabbed queries, inline cell editing, and SSH tunnels."
     }
   ],
-  "tags": ["tableplus", "sql", "database", "postgres", "sqlite"],
-  "builtWith": ["GitHub Copilot", "Cursor"],
-  "stack": ["TypeScript", "Vue", "Electron", "SQLite"],
+  "tags": [
+    "tableplus",
+    "sql",
+    "database",
+    "postgres",
+    "sqlite"
+  ],
+  "builtWith": [
+    "GitHub Copilot",
+    "Cursor"
+  ],
+  "stack": [
+    "TypeScript",
+    "Vue",
+    "Electron",
+    "SQLite"
+  ],
   "maker": {
     "name": "Beekeeper Studio",
     "handle": "beekeeper-studio",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 24001,
+  "stars": 24016,
   "featured": false,
   "placeholder": false
 }

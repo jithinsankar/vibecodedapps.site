@@ -12,9 +12,22 @@
       "note": "Full double-entry accounting, invoicing, expense tracking, and financial reports you can self-host."
     }
   ],
-  "tags": ["xero", "accounting", "invoicing", "bookkeeping", "self-hosted"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["PHP", "Vue", "Tailwind CSS", "Docker"],
+  "tags": [
+    "xero",
+    "accounting",
+    "invoicing",
+    "bookkeeping",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "PHP",
+    "Vue",
+    "Tailwind CSS",
+    "Docker"
+  ],
   "maker": {
     "name": "Akaunting",
     "handle": "akaunting",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 10410,
+  "stars": 10413,
   "featured": false,
   "placeholder": false
 }

@@ -12,9 +12,22 @@
       "note": "Cross-platform Windows, Ubuntu and macOS Skydive alternative compatible with any AI model."
     }
   ],
-  "tags": ["skydive", "cross-platform", "desktop-agent", "voice-ai", "open-source"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["Python", "TypeScript", "Electron"],
+  "tags": [
+    "skydive",
+    "cross-platform",
+    "desktop-agent",
+    "voice-ai",
+    "open-source"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "Electron"
+  ],
   "maker": {
     "name": "Anil Chandra Naidu Matcha",
     "handle": "Anil-matcha",
@@ -25,5 +38,6 @@
   "pricing": "open-source",
   "launchedAt": "2026-12-19",
   "featured": false,
-  "placeholder": false
+  "placeholder": false,
+  "stars": 4998
 }

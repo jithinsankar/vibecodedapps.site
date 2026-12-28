@@ -12,9 +12,20 @@
       "note": "Self-hosted bio link pages with custom themes, analytics, and your own domain."
     }
   ],
-  "tags": ["linktree", "bio-links", "self-hosted", "creator-tools"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["PHP", "Docker", "SQLite"],
+  "tags": [
+    "linktree",
+    "bio-links",
+    "self-hosted",
+    "creator-tools"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "PHP",
+    "Docker",
+    "SQLite"
+  ],
   "maker": {
     "name": "LinkStackOrg",
     "handle": "LinkStackOrg",
@@ -24,7 +35,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 4000,
+  "stars": 4003,
   "featured": false,
   "placeholder": false
 }

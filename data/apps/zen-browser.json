@@ -12,9 +12,23 @@
       "note": "Vertical tabs, Workspaces, Split View, and Compact Mode on an open-source Firefox engine across Windows, macOS, and Linux."
     }
   ],
-  "tags": ["arc-browser", "browser", "vertical-tabs", "firefox", "privacy"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "C++", "CSS", "Rust"],
+  "tags": [
+    "arc-browser",
+    "browser",
+    "vertical-tabs",
+    "firefox",
+    "privacy"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "C++",
+    "CSS",
+    "Rust"
+  ],
   "maker": {
     "name": "Zen Browser Team",
     "handle": "zen-browser",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 46522,
+  "stars": 46652,
   "featured": false,
   "placeholder": false
 }

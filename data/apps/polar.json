@@ -17,9 +17,23 @@
       "note": "Open-source checkout, subscriptions, and usage-based billing with global tax compliance handled out of the box."
     }
   ],
-  "tags": ["gumroad", "stripe", "payments", "saas", "billing"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["Python", "TypeScript", "Next.js", "PostgreSQL"],
+  "tags": [
+    "gumroad",
+    "stripe",
+    "payments",
+    "saas",
+    "billing"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "Next.js",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Polar Software",
     "handle": "polarsource",
@@ -29,7 +43,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 10579,
+  "stars": 10590,
   "featured": false,
   "placeholder": false
 }

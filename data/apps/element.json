@@ -17,9 +17,21 @@
       "note": "Self-hosted enterprise chat, video meetings, and file sharing with end-to-end encryption."
     }
   ],
-  "tags": ["discord", "microsoft-teams", "matrix", "chat", "encrypted"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["TypeScript", "React", "Electron"],
+  "tags": [
+    "discord",
+    "microsoft-teams",
+    "matrix",
+    "chat",
+    "encrypted"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Electron"
+  ],
   "maker": {
     "name": "Element HQ",
     "handle": "element-hq",
@@ -29,7 +41,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 13720,
+  "stars": 13737,
   "featured": false,
   "placeholder": false
 }

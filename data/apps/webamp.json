@@ -12,9 +12,21 @@
       "note": "Exact browser-based Winamp 2.9 reimplementation supporting classic .wsz skins and Milkdrop visuals."
     }
   ],
-  "tags": ["winamp", "audio-player", "retro", "web-audio", "skins"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["TypeScript", "React", "Web Audio"],
+  "tags": [
+    "winamp",
+    "audio-player",
+    "retro",
+    "web-audio",
+    "skins"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Web Audio"
+  ],
   "maker": {
     "name": "Jordan Eldredge",
     "handle": "captbaritone",
@@ -24,7 +36,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 11413,
+  "stars": 11421,
   "featured": false,
   "placeholder": false
 }

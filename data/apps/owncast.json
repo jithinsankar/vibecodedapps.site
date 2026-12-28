@@ -12,9 +12,22 @@
       "note": "Self-hosted live streaming server and broadcast web studio with built-in chat and HLS delivery."
     }
   ],
-  "tags": ["obs-studio", "live-streaming", "video", "self-hosted", "hls"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["Go", "TypeScript", "Next.js", "Docker"],
+  "tags": [
+    "obs-studio",
+    "live-streaming",
+    "video",
+    "self-hosted",
+    "hls"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Go",
+    "TypeScript",
+    "Next.js",
+    "Docker"
+  ],
   "maker": {
     "name": "Gabe Kangas",
     "handle": "owncast",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 11778,
+  "stars": 11786,
   "featured": false,
   "placeholder": false
 }

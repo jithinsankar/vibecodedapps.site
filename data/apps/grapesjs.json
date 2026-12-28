@@ -12,9 +12,21 @@
       "note": "Drag-and-drop responsive landing pages with full HTML/CSS export and unlimited custom domains."
     }
   ],
-  "tags": ["carrd", "landing-page", "website-builder", "html", "css"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["TypeScript", "JavaScript", "CSS"],
+  "tags": [
+    "carrd",
+    "landing-page",
+    "website-builder",
+    "html",
+    "css"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "CSS"
+  ],
   "maker": {
     "name": "Artur Arseniev",
     "handle": "GrapesJS",
@@ -24,7 +36,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-09",
-  "stars": 26546,
+  "stars": 26552,
   "featured": false,
   "placeholder": false
 }

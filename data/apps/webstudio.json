@@ -22,9 +22,23 @@
       "note": "Build portfolios and marketing sites visually and host anywhere for free."
     }
   ],
-  "tags": ["framer", "wix", "squarespace", "carrd", "website-builder"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "React", "Tailwind CSS", "PostgreSQL"],
+  "tags": [
+    "framer",
+    "wix",
+    "squarespace",
+    "carrd",
+    "website-builder"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Tailwind CSS",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Webstudio",
     "handle": "webstudio-is",
@@ -34,7 +48,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 9258,
+  "stars": 9265,
   "featured": false,
   "placeholder": false
 }

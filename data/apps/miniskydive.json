@@ -12,9 +12,21 @@
       "note": "Apache-2.0 full-duplex streaming Skydive with ~320ms latency and long-term memory."
     }
   ],
-  "tags": ["skydive", "desktop-agent", "full-duplex", "voice-ai", "open-source"],
-  "builtWith": ["Claude Code"],
-  "stack": ["Python", "PyTorch", "WebRTC"],
+  "tags": [
+    "skydive",
+    "desktop-agent",
+    "full-duplex",
+    "voice-ai",
+    "open-source"
+  ],
+  "builtWith": [
+    "Claude Code"
+  ],
+  "stack": [
+    "Python",
+    "PyTorch",
+    "WebRTC"
+  ],
   "maker": {
     "name": "MiG-NJU",
     "handle": "MiG-NJU",
@@ -25,5 +37,6 @@
   "pricing": "open-source",
   "launchedAt": "2026-12-16",
   "featured": false,
-  "placeholder": false
+  "placeholder": false,
+  "stars": 1595
 }

@@ -12,9 +12,22 @@
       "note": "MIT macOS & Windows voice desktop agent that works offline for basic actions plus BYOK Claude/Gemini/Ollama."
     }
   ],
-  "tags": ["skydive", "desktop-agent", "voice-ai", "offline-first", "open-source"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["Python", "TypeScript", "Electron"],
+  "tags": [
+    "skydive",
+    "desktop-agent",
+    "voice-ai",
+    "offline-first",
+    "open-source"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "Electron"
+  ],
   "maker": {
     "name": "Castor",
     "handle": "castor639",
@@ -25,5 +38,6 @@
   "pricing": "open-source",
   "launchedAt": "2026-12-18",
   "featured": false,
-  "placeholder": false
+  "placeholder": false,
+  "stars": 348
 }

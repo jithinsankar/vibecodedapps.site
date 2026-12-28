@@ -12,9 +12,20 @@
       "note": "Unlimited browser Wordle with adjustable word length, custom seed sharing, and zero paywalls."
     }
   ],
-  "tags": ["wordle", "word-game", "puzzle", "browser-game"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["TypeScript", "React", "CSS"],
+  "tags": [
+    "wordle",
+    "word-game",
+    "puzzle",
+    "browser-game"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "CSS"
+  ],
   "maker": {
     "name": "Lynn",
     "handle": "lynn",

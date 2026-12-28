@@ -17,9 +17,21 @@
       "note": "Non-destructive filter masks, PSD support, RAW editing, and color-managed raster workflows."
     }
   ],
-  "tags": ["clip-studio-paint", "affinity-photo", "digital-painting", "illustration", "animation"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["C++", "Python", "Qt"],
+  "tags": [
+    "clip-studio-paint",
+    "affinity-photo",
+    "digital-painting",
+    "illustration",
+    "animation"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "C++",
+    "Python",
+    "Qt"
+  ],
   "maker": {
     "name": "KDE Community",
     "handle": "KDE",
@@ -29,7 +41,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 11043,
+  "stars": 11087,
   "featured": false,
   "placeholder": false
 }

@@ -17,9 +17,20 @@
       "note": "Clean plain-text documents with instant live PDF preview and publication-grade typography."
     }
   ],
-  "tags": ["indesign", "microsoft-word", "rust", "publishing", "pdf"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["Rust", "WebAssembly"],
+  "tags": [
+    "indesign",
+    "microsoft-word",
+    "rust",
+    "publishing",
+    "pdf"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "Rust",
+    "WebAssembly"
+  ],
   "maker": {
     "name": "Typst",
     "handle": "typst",
@@ -29,7 +40,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-07",
-  "stars": 58042,
+  "stars": 58127,
   "featured": false,
   "placeholder": false
 }

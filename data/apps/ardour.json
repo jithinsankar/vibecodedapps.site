@@ -22,9 +22,20 @@
       "note": "Cross-platform multi-track recording and MIDI sequencing on macOS, Windows, and Linux."
     }
   ],
-  "tags": ["adobe-audition", "audacity", "garageband", "daw", "audio"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["C++", "Lua"],
+  "tags": [
+    "adobe-audition",
+    "audacity",
+    "garageband",
+    "daw",
+    "audio"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "C++",
+    "Lua"
+  ],
   "maker": {
     "name": "Paul Davis",
     "handle": "Ardour",
@@ -34,7 +45,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 5552,
+  "stars": 5567,
   "featured": false,
   "placeholder": false
 }

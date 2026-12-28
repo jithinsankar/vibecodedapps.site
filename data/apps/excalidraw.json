@@ -12,9 +12,22 @@
       "note": "Instant cross-platform UI sketching, wireframing, and vector diagramming right in the browser."
     }
   ],
-  "tags": ["sketch", "wireframing", "whiteboard", "diagrams", "svg"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "React", "Canvas"],
+  "tags": [
+    "sketch",
+    "wireframing",
+    "whiteboard",
+    "diagrams",
+    "svg"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Canvas"
+  ],
   "maker": {
     "name": "Excalidraw",
     "handle": "excalidraw",
@@ -24,7 +37,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-09",
-  "stars": 138096,
+  "stars": 138242,
   "featured": false,
   "placeholder": false
 }

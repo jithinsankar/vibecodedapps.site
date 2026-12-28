@@ -12,9 +12,23 @@
       "note": "Combine docs, relational collections, and custom object types in an offline-first encrypted workspace."
     }
   ],
-  "tags": ["coda", "local-first", "knowledge-base", "encrypted", "p2p"],
-  "builtWith": ["Cursor", "GitHub Copilot"],
-  "stack": ["TypeScript", "Go", "React", "Electron"],
+  "tags": [
+    "coda",
+    "local-first",
+    "knowledge-base",
+    "encrypted",
+    "p2p"
+  ],
+  "builtWith": [
+    "Cursor",
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "TypeScript",
+    "Go",
+    "React",
+    "Electron"
+  ],
   "maker": {
     "name": "Any Association",
     "handle": "anyproto",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 9241,
+  "stars": 9245,
   "featured": false,
   "placeholder": false
 }

@@ -12,9 +12,21 @@
       "note": "Parametric 3D CAD and engineering-grade solid modeling with Python extensibility."
     }
   ],
-  "tags": ["blender", "3d", "cad", "parametric", "modeling"],
-  "builtWith": ["GitHub Copilot"],
-  "stack": ["C++", "Python", "Qt"],
+  "tags": [
+    "blender",
+    "3d",
+    "cad",
+    "parametric",
+    "modeling"
+  ],
+  "builtWith": [
+    "GitHub Copilot"
+  ],
+  "stack": [
+    "C++",
+    "Python",
+    "Qt"
+  ],
   "maker": {
     "name": "FreeCAD",
     "handle": "FreeCAD",
@@ -24,7 +36,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-09",
-  "stars": 36985,
+  "stars": 37092,
   "featured": false,
   "placeholder": false
 }

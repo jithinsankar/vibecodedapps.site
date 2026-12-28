@@ -12,9 +12,22 @@
       "note": "MIT macOS voice & screen assistant with local voice processing and bring-your-own AI."
     }
   ],
-  "tags": ["skydive", "macos", "voice-ai", "local-first", "open-source"],
-  "builtWith": ["Claude Code", "Cursor"],
-  "stack": ["Swift", "SwiftUI", "macOS"],
+  "tags": [
+    "skydive",
+    "macos",
+    "voice-ai",
+    "local-first",
+    "open-source"
+  ],
+  "builtWith": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "stack": [
+    "Swift",
+    "SwiftUI",
+    "macOS"
+  ],
   "maker": {
     "name": "Sumit Teli",
     "handle": "SumitTeli",
@@ -25,5 +38,6 @@
   "pricing": "open-source",
   "launchedAt": "2026-12-21",
   "featured": false,
-  "placeholder": false
+  "placeholder": false,
+  "stars": 1
 }

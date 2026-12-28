@@ -12,9 +12,23 @@
       "note": "Keyboard-first AI email triage, command menu, and blazing-fast inbox without the $30/month subscription."
     }
   ],
-  "tags": ["superhuman", "email", "ai-inbox", "keyboard-first", "self-hosted"],
-  "builtWith": ["Cursor", "Claude Code"],
-  "stack": ["TypeScript", "Next.js", "Tailwind CSS", "PostgreSQL"],
+  "tags": [
+    "superhuman",
+    "email",
+    "ai-inbox",
+    "keyboard-first",
+    "self-hosted"
+  ],
+  "builtWith": [
+    "Cursor",
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "Tailwind CSS",
+    "PostgreSQL"
+  ],
   "maker": {
     "name": "Mail-0",
     "handle": "Mail-0",
@@ -24,7 +38,7 @@
   "status": "live",
   "pricing": "open-source",
   "launchedAt": "2026-01-08",
-  "stars": 10940,
+  "stars": 10947,
   "featured": false,
   "placeholder": false
 }
