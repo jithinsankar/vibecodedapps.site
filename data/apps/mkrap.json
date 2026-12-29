@@ -1,0 +1,32 @@
+{
+  "name": "MKRap",
+  "tagline": "Generate a free 48kHz AI rap song and beat from custom lyrics in the browser without signing in",
+  "description": "A browser-based AI rap song and beat studio that turns your custom lyrics into a playable 48kHz track with zero sign-up required for 1 free track per day.\n\nFor longer tracks and 12-second rap videos, optional one-time packs start at $4.90 with no recurring subscription.",
+  "url": "https://mkrap.com/",
+  "category": "AI & Agents",
+  "replaces": [],
+  "tags": [
+    "ai-music",
+    "rap-generator",
+    "audio",
+    "free-tier",
+    "no-login"
+  ],
+  "builtWith": [
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "Web Audio"
+  ],
+  "maker": {
+    "name": "tengbot",
+    "handle": "tengbot",
+    "url": "https://github.com/tengbot"
+  },
+  "status": "live",
+  "pricing": "freemium",
+  "launchedAt": "2026-12-01",
+  "featured": false,
+  "placeholder": false
+}
