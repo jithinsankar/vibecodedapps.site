@@ -1,0 +1,32 @@
+{
+  "name": "AI Video Call",
+  "tagline": "Start a free 30s live AI voice or HD video call in browser for language practice and mock interviews",
+  "description": "AI Video Call lets you jump into a free 30-second live AI voice or FaceTime-style HD video call right in your browser with zero sign-up.\n\nPractice languages, rehearse job mock interviews, or chat face-to-face with natural conversational AI avatars without installing an app.",
+  "url": "https://aivideocall.org/",
+  "category": "Education",
+  "replaces": [],
+  "tags": [
+    "ai-voice",
+    "video-call",
+    "language-practice",
+    "mock-interviews",
+    "no-login"
+  ],
+  "builtWith": [
+    "Claude Code"
+  ],
+  "stack": [
+    "TypeScript",
+    "WebRTC"
+  ],
+  "maker": {
+    "name": "tengbot",
+    "handle": "tengbot",
+    "url": "https://github.com/tengbot"
+  },
+  "status": "live",
+  "pricing": "freemium",
+  "launchedAt": "2026-12-29",
+  "featured": false,
+  "placeholder": false
+}
