@@ -1,0 +1,20 @@
+{
+  "name": "AIVideoCall.org \u2014 Free AI Video Call",
+  "tagline": "Live 1-on-1 browser AI video and voice calls with camera off by default and a daily 30s free voice trial",
+  "description": "A browser-based 1-on-1 live AI video and voice calling studio with zero biometric training and no subscriptions.\n\nKeep your camera off by default, try a daily 30-second live voice call with a breathing portrait for free, or choose specialized callers for English speaking practice, mock interviews, and calm listening.",
+  "url": "https://aivideocall.org/",
+  "category": "AI & Agents",
+  "replaces": [],
+  "tags": [
+    "ai-video",
+    "voice-call",
+    "no-signup",
+    "browser-app",
+    "freemium"
+  ],
+  "pricing": "Freemium",
+  "twitter": "",
+  "github": "",
+  "submittedBy": "tengbot",
+  "dateAdded": "2026-12-29"
+}
